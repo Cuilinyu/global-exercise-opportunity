@@ -1,0 +1,9 @@
+﻿Region,Distribution_type,Composite_median,Deficit_total_pct,Near_1_pct,Surplus_total_pct,Strong_inequality_pct,Below_0_50_pct,Above_2_00_pct,Polarization_pct,Deficit_surplus_gap_pct,Main_deficit_component,Main_advantage_component
+Sub-Saharan Africa,Deficit-dominated,0.000826,99.718217,0.142112,0.139671,99.534732,99.500189,0.034543,99.639860,99.578546,High intensity,High intensity
+South Asia,Deficit-dominated,0.000826,98.937270,0.504336,0.558394,98.428816,98.277081,0.151735,98.835475,98.378876,High intensity,High intensity
+Rest of Australia,Deficit-dominated,0.000826,98.655084,0.544183,0.800733,98.028000,97.670436,0.357564,98.471169,97.854352,High intensity,High intensity
+Western China,Deficit-dominated,0.000826,97.748921,0.935585,1.315494,97.058559,96.574743,0.483816,97.890237,96.433428,High intensity,High intensity
+Central Asia,Deficit-dominated,0.000826,97.868685,1.026151,1.105164,96.576527,96.284940,0.291587,97.390104,96.763521,High intensity,High intensity
+Eastern China,Deficit-dominated,0.000826,97.828922,1.089924,1.081154,96.574690,96.301292,0.273398,97.382446,96.747768,High intensity,High intensity
+Southeast Asia,Deficit-dominated,0.000826,97.608434,1.206864,1.184703,96.339078,96.058620,0.280458,97.243323,96.423731,High intensity,High intensity
+North Africa,Deficit-dominated,0.000826,97.632835,1.114960,1.252205,96.308048,95.844261,0.463787,97.096466,96.380630,High intensity,High intensity

@@ -1,0 +1,13 @@
+﻿Access_Type,Subset,Variable,R2_against_others,VIF,N
+Composite,All_Countries,Composite Sports Accessibility,0.9684048993022158,31.650476748445136,166
+Composite,All_Countries,Development-adjusted Composite accessibility,0.9239125777637677,13.142776698299112,166
+Composite,All_Countries,Development-PC1,0.948738190453133,19.507699959084217,166
+High,All_Countries,High-Intensity Sports Accessibility,0.985091195979046,67.07446141182918,166
+High,All_Countries,Development-adjusted High accessibility,0.9734994310284192,37.73503886170893,166
+High,All_Countries,Development-PC1,0.9670395834721545,30.339422414616106,166
+Medium,All_Countries,Medium-Intensity Sports Accessibility,0.9758278091164552,41.36985368093994,166
+Medium,All_Countries,Development-adjusted Medium accessibility,0.9548229737511593,22.135144409281736,166
+Medium,All_Countries,Development-PC1,0.9505799667740265,20.234709180131283,166
+Low,All_Countries,Low-Intensity Sports Accessibility,0.9952788852658001,211.81438204752166,166
+Low,All_Countries,Development-adjusted Low accessibility,0.9887278167751747,88.71395896028844,166
+Low,All_Countries,Development-PC1,0.9919420097070362,124.10042251765816,166

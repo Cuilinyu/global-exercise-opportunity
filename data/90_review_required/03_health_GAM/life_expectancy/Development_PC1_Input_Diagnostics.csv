@@ -1,0 +1,13 @@
+﻿Section,Variable,Variable_Role,N,Pearson_r_with_LifeExpectancy,Spearman_r_with_LifeExpectancy,Pearson_r_with_Development_PC1_basic,Spearman_r_with_Development_PC1_basic,Mean,SD,Note,R2_against_other_inputs,VIF
+Development_PC1_Basic_Input_and_UHC_Sensitivity,Log_GDP,Basic_PC1_input,151,0.855396917693639,0.8717669427809384,0.9300280626717923,0.9448170094109446,8.781879869546726,1.4076982309715862,UHC is not part of Development-PC1_basic; it is evaluated as a sensitivity covariate.,,
+Development_PC1_Basic_Input_and_UHC_Sensitivity,Urbanization_Rate,Basic_PC1_input,151,0.6444782846602615,0.6939857807229387,0.8257910227983792,0.8397724292199329,60.825165562913895,21.221178316461902,UHC is not part of Development-PC1_basic; it is evaluated as a sensitivity covariate.,,
+Development_PC1_Basic_Input_and_UHC_Sensitivity,Nutrition_Adequacy,Basic_PC1_input,151,0.6988015065993829,0.7723750080093617,0.8114195261949223,0.8629535962309325,90.13576158940397,10.442651926088896,UHC is not part of Development-PC1_basic; it is evaluated as a sensitivity covariate.,,
+Development_PC1_Basic_Input_and_UHC_Sensitivity,Development_PC1,Basic_PC1_score,151,0.8591035785629966,0.88609077394832,1.0,1.0,-0.007589900324516428,1.4918272598443552,UHC is not part of Development-PC1_basic; it is evaluated as a sensitivity covariate.,,
+Development_PC1_Basic_Input_and_UHC_Sensitivity,UHC_Index,UHC_sensitivity_variable,151,0.8884730959807107,0.8900406015706368,0.8573639351075667,0.8886816403085764,64.90066225165563,15.34655443061511,UHC is not part of Development-PC1_basic; it is evaluated as a sensitivity covariate.,,
+Development_PC1_Basic_Input_VIF,Log_GDP,Basic_PC1_input,151,,,,,,,VIF calculated among basic PC1 inputs only.,0.6579945215413276,2.9239297700923794
+Development_PC1_Basic_Input_VIF,Urbanization_Rate,Basic_PC1_input,151,,,,,,,VIF calculated among basic PC1 inputs only.,0.4897863614194363,1.9599632867166057
+Development_PC1_Basic_Input_VIF,Nutrition_Adequacy,Basic_PC1_input,151,,,,,,,VIF calculated among basic PC1 inputs only.,0.4552593732227499,1.8357360381143557
+Basic_Inputs_plus_UHC_VIF,Log_GDP,UHC_sensitivity_set,151,,,,,,,VIF calculated after adding UHC to the basic development inputs.,0.7453108280829381,3.9263545932201804
+Basic_Inputs_plus_UHC_VIF,Urbanization_Rate,UHC_sensitivity_set,151,,,,,,,VIF calculated after adding UHC to the basic development inputs.,0.5168349219266348,2.069686004600186
+Basic_Inputs_plus_UHC_VIF,Nutrition_Adequacy,UHC_sensitivity_set,151,,,,,,,VIF calculated after adding UHC to the basic development inputs.,0.549979800459923,2.2221224758844276
+Basic_Inputs_plus_UHC_VIF,UHC_Index,UHC_sensitivity_set,151,,,,,,,VIF calculated after adding UHC to the basic development inputs.,0.7483425238885921,3.973655046740211

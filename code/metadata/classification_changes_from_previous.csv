@@ -1,0 +1,12 @@
+﻿key,value,Before,After,Action
+landuse,grass,,Low_Intensity_Sports,added
+leisure,fitness_centre,High_Intensity_Sports,Medium_Intensity_Sports,moved
+leisure,fitness_station,High_Intensity_Sports,Medium_Intensity_Sports,moved
+sport,10pin,,Low_Intensity_Sports,added
+sport,9pin,,Low_Intensity_Sports,added
+sport,dragon_boat,,Medium_Intensity_Sports,added
+sport,pes?pallo,,High_Intensity_Sports,added
+sport,surfing,,Medium_Intensity_Sports,added
+sport,wakeboarding,,Low_Intensity_Sports,added
+sport,water_ski,,Low_Intensity_Sports,added
+sport,windsurfing,,Medium_Intensity_Sports,added

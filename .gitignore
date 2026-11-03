@@ -1,0 +1,15 @@
+# Local environments and generated work
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.log
+.env
+.env.*
+!*.example
+outputs/
+tmp/

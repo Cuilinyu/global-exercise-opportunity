@@ -1,0 +1,15 @@
+# Dependency names inferred from source imports; NOT a tested version lock.
+cartopy
+geopandas
+matplotlib
+numpy
+openpyxl
+pandas
+pygam
+pyogrio
+rasterio
+requests
+scikit-learn
+scipy
+shapely
+scikit-image

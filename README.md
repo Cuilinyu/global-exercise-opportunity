@@ -1,69 +1,52 @@
-# Global inequalities in exercise opportunity and their implications for health equity
+# Global exercise opportunity and health
 
-This repository contains the computational workflow used for assessing global exercise opportunity accessibility, spatial inequalities, and health associations.
-
-## Overview
-
-Exercise opportunity is defined as population-relative accessibility to sports facilities supporting different levels of physical activity intensity.
-
-This repository provides the analysis framework used to quantify global exercise opportunity, evaluate spatial inequalities, and examine associations with population health outcomes.
+Code and data for geospatial and country-level analyses of sports-facility accessibility, spatial inequality, development context and health associations.
 
 ## Repository contents
 
-The repository will contain the following components:
+| Directory | Contents |
+|---|---|
+| [code](code/README.md) | Preprocessing, 2SFCA accessibility, PCA composites, spatial statistics, CPHI, GAMs and figures |
+| [data](data/README.md) | Main Results data, source inputs and labelled historical alternatives |
+| [docs](docs/UPLOAD.md) | Upload, retrieval and reuse instructions |
+| metadata | Unified file manifest, checksums and large-file inventory |
+| tools | Lightweight package validation |
 
-- `accessibility/`
-  - Calculation of sports-facility accessibility using spatial accessibility models.
+## Results data
 
-- `inequality/`
-  - Population-weighted inequality assessment and spatial deviation analysis.
+1. [Global SEO patterns](data/01_publication_candidates/01_global_SEO_patterns/README.md)
+2. [Within-country inequality](data/01_publication_candidates/02_within_country_inequality/README.md)
+3. [SEOA and development](data/01_publication_candidates/03_SEOA_and_development/README.md)
+4. [SEOA and health](data/01_publication_candidates/04_SEOA_and_health/README.md)
 
-- `health_analysis/`
-  - Development-adjusted associations between exercise opportunity and health outcomes.
+## Download
 
-- `visualization/`
-  - Code for generating manuscript figures.
+Install Git and Git LFS before cloning. Spatial files and archives are stored through Git LFS; downloading only Git pointer files does not retrieve the data.
 
-## Data availability
+```bash
+git lfs install
+git clone https://github.com/asnoer-bot/global-exercise-opportunity.git
+cd global-exercise-opportunity
+git lfs pull
+```
 
-The original datasets used in this study are obtained from publicly available sources, including:
+Repository availability depends on the actual upload; this local distribution alone does not establish that the remote files are available.
 
-- OpenStreetMap sports-facility data
-- WorldPop population datasets
-- WHO health indicators
-- Global socioeconomic datasets
+## Use
 
-Third-party datasets are not redistributed in this repository. Detailed data sources, preprocessing procedures, and access instructions will be provided before publication.
+Read [code/README.md](code/README.md) for dependencies, execution stages and path configuration. Original scripts retain local/server paths and require configuration; this package does not provide a one-command reproduction. [data/metadata/DATA_DICTIONARY.md](data/metadata/DATA_DICTIONARY.md) describes common fields and statistical scales. [data/DATA_STATUS.md](data/DATA_STATUS.md) and [code/KNOWN_ISSUES.md](code/KNOWN_ISSUES.md) document material analytical distinctions and implementation limitations.
 
-## Software environment
+Validate the packaged files without fitting models:
 
-The analysis was conducted using Python.
+```bash
+python tools/validate_package.py
+python tools/validate_package.py --hash
+```
 
-Main packages include:
+The first check verifies file presence, byte sizes and Python syntax. The second additionally reads all files to verify SHA-256 checksums and may take substantially longer.
 
-- numpy
-- pandas
-- geopandas
-- rasterio
-- scipy
-- scikit-learn
-- statsmodels
-- pygam
-- matplotlib
+## Attribution and reuse
 
-A complete environment specification will be provided in `environment.yml`.
+Original source identifiers and data provenance are retained in the nested metadata and unified manifest. Raw third-party labels and source encodings are preserved. See [LICENSE_NOTES.md](LICENSE_NOTES.md): no new code or third-party data licence is assigned by this packaging step. Release DOI, author/contact metadata and the final manuscript citation must be added when established.
 
-## Reproducibility
-
-The analysis workflow will be organized as sequential scripts covering:
-
-1. Sports-facility data preprocessing
-2. Accessibility calculation
-3. Composite accessibility construction
-4. Spatial inequality analysis
-5. Health association modelling
-6. Figure generation
-
-## License
-
-The code license will be specified before public release.
+This collection includes existing no-grass facility outputs and a separate 137-entry extraction standard. These definitions are not interchangeable. Packaging and documentation changes do not regenerate scientific results or establish that all data were produced under the current code settings.

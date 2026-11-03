@@ -1,0 +1,9 @@
+﻿Region,Distribution_type,Composite_median,Surplus_total_pct,Above_1_20_pct,Above_2_00_pct,Near_1_pct,Deficit_total_pct,Strong_inequality_pct,Deficit_surplus_gap_pct,Main_advantage_component
+Western Europe,Deficit-dominated,0.620869,11.603231,11.603231,1.123906,22.259785,66.136984,39.610543,54.533753,High intensity
+Southern Europe,Deficit-dominated,0.421697,10.999287,10.999287,1.552959,15.836947,73.163766,56.565969,62.164480,High intensity
+Japan and South Korea,Deficit-dominated,0.119399,6.251751,6.251751,1.599998,7.769384,85.978864,76.007664,79.727113,Low intensity
+Eastern Europe,Deficit-dominated,0.013274,4.451746,4.451746,0.676229,6.657275,88.890979,80.808152,84.439233,Low intensity
+Eastern United States,Deficit-dominated,0.005000,4.063779,4.063779,0.716273,5.407173,90.529048,83.771092,86.465270,Medium intensity
+Northern Europe,Deficit-dominated,0.030130,3.815113,3.815113,0.416078,7.487761,88.697125,78.964987,84.882012,High intensity
+Caribbean,Deficit-dominated,0.006745,3.307249,3.307249,0.614798,4.239463,92.453288,87.909806,89.146039,High intensity
+New Zealand and Pacific Islands,Deficit-dominated,0.005821,2.609619,2.609619,0.473173,3.354496,94.035885,90.342704,91.426266,Low intensity

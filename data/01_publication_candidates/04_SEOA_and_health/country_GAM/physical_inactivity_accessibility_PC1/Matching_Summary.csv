@@ -1,0 +1,5 @@
+﻿Section,Item,Match_Rate,Matched_N,Missing_N,Missing_Countries
+Matching,Physical inactivity,0.9032258064516129,168,18,Cape Verde; Central African Republic; Comores; East Timor; Faroe Islands; Ireland And Northern Ireland; Isle Of Man; Laos; Liechtenstein; Macedonia; Micronesia; Monaco; Netherlands; New Caledonia; North Korea; Republic of the Congo; Sao Tome And Principe; South Africa
+Matching,GDP,0.9516129032258065,177,9,Central African Republic; Cook Islands; Cuba; Eritrea; Niue; North Korea; South Africa; South Sudan; Yemen
+Matching,Urbanization,0.978494623655914,182,4,Central African Republic; Cook Islands; Niue; South Africa
+Matching,Vehicle ownership,0.9086021505376344,169,17,Central African Republic; China; Cook Islands; East Timor; Equatorial Guinea; Faroe Islands; Isle Of Man; Libya; Macedonia; Marshall Islands; Mauritius; New Caledonia; Niue; Palau; Sao Tome And Principe; South Africa; South Sudan
