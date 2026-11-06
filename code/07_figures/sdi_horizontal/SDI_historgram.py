@@ -21,7 +21,7 @@ from matplotlib.lines import Line2D
 # =========================================================
 # 1. Paths and parameters
 # =========================================================
-INPUT_CSV = r"\continent_settlement_sdi_statistics.csv"
+INPUT_CSV = "continent_settlement_sdi_statistics.csv"
 
 OUTPUT_DIR = 'sdi_horizontal_final'
 

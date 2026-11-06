@@ -18,9 +18,9 @@ import cartopy.feature as cfeature
 
 # Paths
 BASE_DIR = Path('fyz_zrh')
-BOUNDARY_GPKG = BASE_DIR / r"\global_country_boundaries1.gpkg"
-LABELS_CSV = BASE_DIR / r"\global_national_accessibility_labels_by_country.csv"
-COUNTS_CSV = BASE_DIR / r"\global_national_accessibility_label_counts.csv"
+BOUNDARY_GPKG = BASE_DIR / "global_country_boundaries1.gpkg"
+LABELS_CSV = BASE_DIR / "global_national_accessibility_labels_by_country.csv"
+COUNTS_CSV = BASE_DIR / "global_national_accessibility_label_counts.csv"
 OUTPUT_DIR = Path('test')
 OUTPUT_SVG = (
     OUTPUT_DIR

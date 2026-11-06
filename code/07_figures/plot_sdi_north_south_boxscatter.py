@@ -12,11 +12,11 @@ import matplotlib.pyplot as plt
 # ============================================================
 
 INPUT_CSV = Path(
-    r"\FigD_National_Weighted_Deviation.csv"
+    "FigD_National_Weighted_Deviation.csv"
 )
 
 GDP_CSV = Path(
-    r"\GDP 数据(OSM).csv"
+    "GDP 数据(OSM).csv"
 )
 
 OUTPUT_DIR = Path('north_south_SDI_GDP2022')

@@ -19,11 +19,11 @@ import os
 # Input files.
 # ------------------------------------------------------------
 
-LIFE_EXPECTANCY_FILE = r"\hale_data.csv"
+LIFE_EXPECTANCY_FILE = "hale_data.csv"
 
-OBESITY_FILE = r"\obesity_data.csv"
+OBESITY_FILE = "obesity_data.csv"
 
-INACTIVITY_FILE = r"\insufficient physical activity data.csv"
+INACTIVITY_FILE = "insufficient physical activity data.csv"
 
 
 # ------------------------------------------------------------

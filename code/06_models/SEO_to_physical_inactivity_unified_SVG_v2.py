@@ -48,21 +48,21 @@ warnings.filterwarnings("ignore")
 
 # Input files.
 PATH_ACTIVITY = (
-    r"\insufficient physical activity data.csv"
+    "insufficient physical activity data.csv"
 )
 PATH_ACCESS = (
-    r"\global_national_accessibility_combined(no grass).csv"
+    "global_national_accessibility_combined(no grass).csv"
 )
-PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
+PATH_CSEOA = "national_accessibility_with_CSEOA.xlsx"
 PATH_GDP = (
-    r"\GDP 数据(OSM).csv"
+    "GDP 数据(OSM).csv"
 )
 PATH_URBAN = (
-    r"\2022年城市化率.csv"
+    "2022年城市化率.csv"
 )
 # Accept a CSV path or a vehicle_data directory; search the directory for a suitable CSV.
 PATH_VEHICLE = (
-    r"\2022年人均机动车拥有量.csv"
+    "2022年人均机动车拥有量.csv"
 )
 
 # Output directory.

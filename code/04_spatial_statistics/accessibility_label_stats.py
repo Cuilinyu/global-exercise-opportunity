@@ -11,7 +11,7 @@ from collections import Counter, defaultdict
 from itertools import product
 from pathlib import Path
 
-INPUT_CSV = Path(r"\global_national_accessibility_combined(no grass).csv")
+INPUT_CSV = Path("global_national_accessibility_combined(no grass).csv")
 OUTPUT_DIR = Path('accessibility_colour')
 
 INTENSITY_ORDER = [

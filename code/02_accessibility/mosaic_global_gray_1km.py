@@ -37,7 +37,7 @@ from mpl_toolkits.axes_grid1.inset_locator import inset_axes
 # Folder configuration (put at the top for quick editing).
 DEFAULT_INPUT_ROOT = Path('Global')
 DEFAULT_OUTPUT_DIR = Path('distribution_map_corrected')
-BOUNDARY_GPKG = Path(r"\global_country_boundaries1.gpkg")
+BOUNDARY_GPKG = Path("global_country_boundaries1.gpkg")
 
 DEFAULT_PATTERN_LOW_INTENSITY = "Low_Intensity_Sports_accessibility.tif"
 DEFAULT_PATTERN_MEDIUM_INTENSITY = "Medium_Intensity_Sports_accessibility.tif"

@@ -17,15 +17,15 @@ from rasterio.windows import Window
 # ------------------------------------------------------------
 
 ACCESS_HIGH = Path(
-    r"\global_no_grass_high_intensity_1km_gray_float32.tif"
+    "global_no_grass_high_intensity_1km_gray_float32.tif"
 )
 
 ACCESS_MEDIUM = Path(
-    r"\global_no_grass_medium_intensity_1km_gray_float32.tif"
+    "global_no_grass_medium_intensity_1km_gray_float32.tif"
 )
 
 ACCESS_LOW = Path(
-    r"\global_no_grass_low_intensity_1km_gray_float32.tif"
+    "global_no_grass_low_intensity_1km_gray_float32.tif"
 )
 
 
@@ -34,15 +34,15 @@ ACCESS_LOW = Path(
 # ------------------------------------------------------------
 
 SDI_HIGH = Path(
-    r"\Global_Deviation_High_Intensity_Sports_accessibility.tif"
+    "Global_Deviation_High_Intensity_Sports_accessibility.tif"
 )
 
 SDI_MEDIUM = Path(
-    r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
+    "Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
 )
 
 SDI_LOW = Path(
-    r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif"
+    "Global_Deviation_Low_Intensity_Sports_accessibility.tif"
 )
 
 
@@ -53,7 +53,7 @@ SDI_LOW = Path(
 # Use population counts, not population density.
 
 POPULATION_RAW = Path(
-    r"\global_pop_2022_CN_1km_R2025A_UA_v1.tif"
+    "global_pop_2022_CN_1km_R2025A_UA_v1.tif"
 )
 
 
@@ -63,11 +63,11 @@ POPULATION_RAW = Path(
 # These files are generated automatically if needed.
 
 POP_ALIGNED_ACCESS = Path(
-    r"\population_aligned_accessibility.tif"
+    "population_aligned_accessibility.tif"
 )
 
 POP_ALIGNED_SDI = Path(
-    r"\population_aligned_sdi.tif"
+    "population_aligned_sdi.tif"
 )
 
 

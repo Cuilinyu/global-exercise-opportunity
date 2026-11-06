@@ -10,7 +10,7 @@ from pathlib import Path
 from check_CSEOA_country_population import BASE,SOURCE_CSV,WORK_DIR,read_source,roster,write_csv,norm
 
 # Create a separate results directory for each run; retain the source table.
-CSEOA_TIF=r"\Global_Composite_Accessibility_raw.tif"
+CSEOA_TIF="Global_Composite_Accessibility_raw.tif"
 TYPE_LABEL='Composite_Accessibility'
 BLOCK_SIZE=1024
 # Compute estimates wherever valid population exists; report coverage without a 99% cutoff.

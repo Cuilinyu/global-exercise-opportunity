@@ -47,15 +47,15 @@ warnings.filterwarnings("ignore")
 
 # Input files.
 # Country-level distance-to-ideal CPHI table.
-PATH_CPHI = r"\01_composite_health_indices_by_country.csv"
+PATH_CPHI = "01_composite_health_indices_by_country.csv"
 PATH_ACCESS = (
-    r"\global_national_accessibility_combined(no grass).csv"
+    "global_national_accessibility_combined(no grass).csv"
 )
-PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
+PATH_CSEOA = "national_accessibility_with_CSEOA.xlsx"
 
-PATH_GDP = r"\GDP 数据(OSM).csv"
-PATH_URBAN = r"\2022年城市化率.csv"
-PATH_VEHICLE = r"\2022年人均机动车拥有量.csv"
+PATH_GDP = "GDP 数据(OSM).csv"
+PATH_URBAN = "2022年城市化率.csv"
+PATH_VEHICLE = "2022年人均机动车拥有量.csv"
 
 # Output directory.
 OUTPUT_DIR = 'CPHI_distance_GAM'

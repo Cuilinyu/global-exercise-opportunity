@@ -12,11 +12,11 @@ import matplotlib.pyplot as plt
 # ============================================================
 
 ACCESS_CSV = Path(
-    r"\global_national_accessibility_combined(no grass).csv"
+    "global_national_accessibility_combined(no grass).csv"
 )
 
 GDP_CSV = Path(
-    r"\GDP 数据(OSM).csv"
+    "GDP 数据(OSM).csv"
 )
 
 OUTPUT_DIR = (

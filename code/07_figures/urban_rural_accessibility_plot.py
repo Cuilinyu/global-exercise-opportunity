@@ -15,11 +15,11 @@ plt.rcParams['pdf.fonttype'] = 42
 plt.rcParams['axes.linewidth'] = 0.8
 
 # Input path.
-CSV_PATH = r"\region_accessibility_contribution_for_plot.csv"
+CSV_PATH = "region_accessibility_contribution_for_plot.csv"
 
 # Output path.
-OUTPUT_SVG = r"\SEOA_mean_stacked_bars.svg"
-OUTPUT_PNG = r"\SEOA_mean_stacked_bars.png"
+OUTPUT_SVG = "SEOA_mean_stacked_bars.svg"
+OUTPUT_PNG = "SEOA_mean_stacked_bars.png"
 
 # Region order.
 REGION_ORDER = [

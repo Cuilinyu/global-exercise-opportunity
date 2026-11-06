@@ -12,17 +12,17 @@ BASE = Path('experience_new')
 
 GLOBAL_GPKG = (
     BASE /
-    r"\global_country_boundaries1.gpkg"
+    "global_country_boundaries1.gpkg"
 )
 
 CHINA_GEOJSON = (
     BASE /
-    r"\China_city.geojson"
+    "China_city.geojson"
 )
 
 OUT_GPKG = (
     BASE /
-    r"\global_country_boundaries_china_replaced.gpkg"
+    "global_country_boundaries_china_replaced.gpkg"
 )
 
 

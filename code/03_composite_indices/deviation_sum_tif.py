@@ -14,19 +14,19 @@ from shapely.ops import unary_union
 # 1. Paths and parameters
 # ============================================================
 PATH_HIGH = Path(
-    r"\Global_Deviation_High_Intensity_Sports_accessibility.tif"
+    "Global_Deviation_High_Intensity_Sports_accessibility.tif"
 )
 
 PATH_MEDIUM = Path(
-    r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
+    "Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
 )
 
 PATH_LOW = Path(
-    r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif"
+    "Global_Deviation_Low_Intensity_Sports_accessibility.tif"
 )
 
 BOUNDARY_GPKG = Path(
-    r"\global_country_boundaries1.gpkg"
+    "global_country_boundaries1.gpkg"
 )
 
 OUT_DIR = Path('Regional_Composite_Analysis')

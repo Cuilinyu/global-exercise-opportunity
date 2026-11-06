@@ -7,17 +7,17 @@ BASE = Path('experience_new')
 
 WORLD_SVG = (
     BASE
-    / r"\Total_Sports_Facility_Area_Ratio.svg"
+    / "Total_Sports_Facility_Area_Ratio.svg"
 )
 
 CHINA_SVG = (
     BASE
-    / r"\china_standard_converted.svg"
+    / "china_standard_converted.svg"
 )
 
 OUTPUT_SVG = (
     BASE
-    / r"\Total_Sports_Facility_Area_Ratio_ChinaStandard.svg"
+    / "Total_Sports_Facility_Area_Ratio_ChinaStandard.svg"
 )
 
 

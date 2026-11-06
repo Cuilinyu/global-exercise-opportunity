@@ -10,7 +10,7 @@ import unicodedata
 
 # Resolve relative paths against BASE.
 BASE = Path('experience_new')
-SOURCE_CSV = r"\global_national_accessibility_combined(no grass).csv"
+SOURCE_CSV = "global_national_accessibility_combined(no grass).csv"
 POP_ROOT = 'pop_data'
 WORK_DIR = 'CSEOA_country_population'
 # Map table continents to population directories; Central America uses North America.

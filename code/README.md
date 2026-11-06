@@ -20,7 +20,7 @@ This repository contains preprocessing, accessibility, composite-index, spatial-
 
 requirements.txt lists dependencies inferred from imports; it is not a tested version lock. Geospatial libraries require compatible GDAL, PROJ and GEOS installations. Some scripts use fcntl and require Linux. No tested environment or runtime benchmark is supplied.
 
-Continent-batch scripts use relative input/output roots and a separate continent parameter; see the batch instructions below. Other scripts retain shortened path settings that should be configured before execution. Set input and output locations, spatial scope and source years explicitly. Do not batch-import scripts: some execute analyses or create files at module scope. Configure renamed source inputs using the accompanying data package's metadata/path_renaming.csv. Keep the model scripts together, and keep calculate_cseoa_country_population.py with check_CSEOA_country_population.py.
+Continent-batch scripts use relative input/output roots and a separate continent parameter; see the batch instructions below. Other scripts retain shortened path settings that should be configured before execution. Bare file settings use filenames such as `input.csv`, without a leading slash, and resolve relative to the working directory or the configured parent directory. Set input and output locations, spatial scope and source years explicitly. Do not batch-import scripts: some execute analyses or create files at module scope. Configure renamed source inputs using the accompanying data package's metadata/path_renaming.csv. Keep the model scripts together, and keep calculate_cseoa_country_population.py with check_CSEOA_country_population.py.
 
 ## Continent batches
 

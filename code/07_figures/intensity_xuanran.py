@@ -11,11 +11,11 @@ import cartopy.feature as cfeature
 
 
 # Configuration
-PATH_HIGH = Path(r"\Global_High_Intensity_Sports_accessibility.tif")
-PATH_MEDIUM = Path(r"\Global_Medium_Intensity_Sports_accessibility.tif")
-PATH_LOW = Path(r"\Global_Low_Intensity_Sports_accessibility.tif")
+PATH_HIGH = Path("Global_High_Intensity_Sports_accessibility.tif")
+PATH_MEDIUM = Path("Global_Medium_Intensity_Sports_accessibility.tif")
+PATH_LOW = Path("Global_Low_Intensity_Sports_accessibility.tif")
 
-BOUNDARY_GPKG = Path(r"\global_country_boundaries1.gpkg")
+BOUNDARY_GPKG = Path("global_country_boundaries1.gpkg")
 
 OUT_DIR = Path('global_nature_vivid')
 OUT_DIR.mkdir(parents=True, exist_ok=True)

@@ -42,27 +42,27 @@ warnings.filterwarnings("ignore")
 
 # Input files.
 PATH_LIFE = (
-    r"\hale_data.csv"
+    "hale_data.csv"
 )
 PATH_ACCESS = (
-    r"\global_national_accessibility_combined(no grass).csv"
+    "global_national_accessibility_combined(no grass).csv"
 )
-PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
+PATH_CSEOA = "national_accessibility_with_CSEOA.xlsx"
 PATH_GDP = (
-    r"\GDP 数据(OSM).csv"
+    "GDP 数据(OSM).csv"
 )
 PATH_URBAN = (
-    r"\2022年城市化率.csv"
+    "2022年城市化率.csv"
 )
 PATH_VEHICLE = (
-    r"\2022年人均机动车拥有量.csv"
+    "2022年人均机动车拥有量.csv"
 )
 # Nutrition and UHC are sensitivity covariates only; exclude them from the primary Development-PC1.
 PATH_NUTRITION = (
-    r"\2022年营养不足率.csv"
+    "2022年营养不足率.csv"
 )
 PATH_UHC = (
-    r"\2022-UHC数据.csv"
+    "2022-UHC数据.csv"
 )
 
 # Output directory.

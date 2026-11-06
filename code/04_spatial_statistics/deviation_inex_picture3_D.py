@@ -20,10 +20,10 @@ OTSU_ROOT = 'Output_UrbanRural_Accessibility'
 # Population data root directory.
 BASE_POP_DIR = 'pop_data'
 # Country boundaries.
-BOUNDARIES_GPKG = os.path.join(BASE_DIR, r"\global_country_boundaries1.gpkg")
+BOUNDARIES_GPKG = os.path.join(BASE_DIR, "global_country_boundaries1.gpkg")
 
 # Final CSV output path.
-OUTPUT_CSV = os.path.join(BASE_DIR, r"\FigD_National_Weighted_Deviation.csv")
+OUTPUT_CSV = os.path.join(BASE_DIR, "FigD_National_Weighted_Deviation.csv")
 
 INTENSITIES = [
     "High_Intensity_Sports",

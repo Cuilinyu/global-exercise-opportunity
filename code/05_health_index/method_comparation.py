@@ -41,31 +41,31 @@ from pygam import LinearGAM, s
 
 
 PATH_HEALTH = (
-    r"\01_composite_health_indices_by_country.csv"
+    "01_composite_health_indices_by_country.csv"
 )
 
 PATH_HALE = (
-    r"\Healthy life expectancy (HALE) data.csv"
+    "Healthy life expectancy (HALE) data.csv"
 )
 
 PATH_NCD = (
-    r"\Dying between the exact ages 30 and 70 years from cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases, probability data.csv"
+    "Dying between the exact ages 30 and 70 years from cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases, probability data.csv"
 )
 
 PATH_ACCESS = (
-    r"\global_national_accessibility_combined(no grass).csv"
+    "global_national_accessibility_combined(no grass).csv"
 )
 
 PATH_GDP = (
-    r"\GDP 数据(OSM).csv"
+    "GDP 数据(OSM).csv"
 )
 
 PATH_URBAN = (
-    r"\2022年城市化率.csv"
+    "2022年城市化率.csv"
 )
 
 PATH_MOTOR = (
-    r"\2022年人均机动车拥有量.csv"
+    "2022年人均机动车拥有量.csv"
 )
 
 OUTPUT_DIR = (

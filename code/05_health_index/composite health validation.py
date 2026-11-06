@@ -14,17 +14,17 @@ indicate better health; higher premature NCD mortality indicates poorer health.
 import os
 
 # Three source health indicators.
-LIFE_EXPECTANCY_FILE = r"\hale_data.csv"
+LIFE_EXPECTANCY_FILE = "hale_data.csv"
 
-OBESITY_FILE = r"\obesity_data.csv"
+OBESITY_FILE = "obesity_data.csv"
 
-INACTIVITY_FILE = r"\insufficient physical activity data.csv"
+INACTIVITY_FILE = "insufficient physical activity data.csv"
 
 
 # External validation data.
-HALE_VALIDATION_FILE = r"\Healthy life expectancy (HALE) data.csv"
+HALE_VALIDATION_FILE = "Healthy life expectancy (HALE) data.csv"
 
-NCD_MORTALITY_FILE = r"\Dying between the exact ages 30 and 70 years from cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases, probability data.csv"
+NCD_MORTALITY_FILE = "Dying between the exact ages 30 and 70 years from cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases, probability data.csv"
 
 
 # Output directory.

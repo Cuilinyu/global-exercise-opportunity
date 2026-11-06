@@ -13,7 +13,7 @@ BASE_DIR = 'experience_new'
 OTSU_ROOT = 'Output_UrbanRural_Accessibility'
 ACC_ROOT  = 'Global(no grass)'
 OUTPUT_ROOT = 'UrbanRural_Deviation_Index_Global' # Global output path.
-BOUNDARIES_GPKG = os.path.join(BASE_DIR, r"\global_country_boundaries1.gpkg")
+BOUNDARIES_GPKG = os.path.join(BASE_DIR, "global_country_boundaries1.gpkg")
 
 INTENSITIES = [
     "High_Intensity_Sports_accessibility.tif",

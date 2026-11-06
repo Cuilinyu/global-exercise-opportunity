@@ -10,7 +10,7 @@ import argparse,csv,json,os
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     root=Path(__file__).resolve().parents[2]
-    parser.add_argument('--input',type=Path,default=root/r"\ns_plotting_values.csv")
+    parser.add_argument('--input',type=Path,default=root/"ns_plotting_values.csv")
     parser.add_argument('--output-dir',type=Path,default=Path('GDP2022_insets'))
     parser.add_argument('--language',choices=['zh','en'],default='en')
     args=parser.parse_args()

@@ -18,7 +18,7 @@ BASE_DIR = Path('fyz_zrh')
 
 COUNTS_CSV = (
     BASE_DIR /
-    r"\global_national_accessibility_label_counts.csv"
+    "global_national_accessibility_label_counts.csv"
 )
 
 OUTPUT_DIR = (

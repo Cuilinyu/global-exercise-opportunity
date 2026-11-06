@@ -11,8 +11,8 @@ import matplotlib.colors as mcolors
 # 1. Paths
 # =============================================================================
 
-GDP_CSV = r"\GDP 数据(OSM).csv"
-VEHICLE_CSV = r"\2022年人均机动车拥有量.csv"
+GDP_CSV = "GDP 数据(OSM).csv"
+VEHICLE_CSV = "2022年人均机动车拥有量.csv"
 
 OUTPUT_DIR = '统一画图'
 

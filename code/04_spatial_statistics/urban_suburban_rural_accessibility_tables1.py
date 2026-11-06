@@ -16,9 +16,9 @@ from rasterio.windows import Window, from_bounds, transform as window_transform
 ROOT = Path('experience_new')
 
 MASK_ROOT = Path('Output_UrbanRural_Accessibility')
-POP_TIF = ROOT / r"\population_aligned_Global_accessibility.tif"
+POP_TIF = ROOT / "population_aligned_Global_accessibility.tif"
 
-GDP_CSV = ROOT / r"\GDP 数据(OSM).csv"
+GDP_CSV = ROOT / "GDP 数据(OSM).csv"
 GDP_YEAR = 2022
 GDP_THRESHOLD = 13845.0   # Economic classification of the Global North and Global South.
 
@@ -26,14 +26,14 @@ OUT_DIR = Path('urban_suburban_rural_accessibility_tables_logscale')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 TIFS = {
-    "High": ROOT / r"\Global_High_Intensity_Sports_accessibility.tif",
-    "Medium": ROOT / r"\Global_Medium_Intensity_Sports_accessibility.tif",
-    "Low": ROOT / r"\Global_Low_Intensity_Sports_accessibility.tif",
+    "High": ROOT / "Global_High_Intensity_Sports_accessibility.tif",
+    "Medium": ROOT / "Global_Medium_Intensity_Sports_accessibility.tif",
+    "Low": ROOT / "Global_Low_Intensity_Sports_accessibility.tif",
 }
 
 COMPOSITE_TIF = (
     ROOT
-    / r"\Global_Composite_Accessibility_raw.tif"
+    / "Global_Composite_Accessibility_raw.tif"
 )
 
 MASK_NAME = "UrbanRural_OTSU_High_Intensity_Sports_accessibility.tif"

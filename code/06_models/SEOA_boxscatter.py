@@ -10,7 +10,7 @@ import matplotlib.colors as mcolors
 # Paths.
 # ============================================================
 
-INPUT_CSV = r"\global_national_accessibility_combined(no grass).csv"
+INPUT_CSV = "global_national_accessibility_combined(no grass).csv"
 OUTPUT_DIR = 'SEO_histogram_palettes'
 
 HIST_BINS = 35

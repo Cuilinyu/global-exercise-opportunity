@@ -13,13 +13,13 @@ from rasterio.windows import Window, from_bounds, transform as window_transform
 ROOT = Path('experience_new')
 
 SDI_TIFS = {
-    "High": ROOT / r"\Global_Deviation_High_Intensity_Sports_accessibility.tif",
-    "Medium": ROOT / r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif",
-    "Low": ROOT / r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif",
-    "Composite": ROOT / r"\Global_Composite_Deviation_Index_raw.tif",
+    "High": ROOT / "Global_Deviation_High_Intensity_Sports_accessibility.tif",
+    "Medium": ROOT / "Global_Deviation_Medium_Intensity_Sports_accessibility.tif",
+    "Low": ROOT / "Global_Deviation_Low_Intensity_Sports_accessibility.tif",
+    "Composite": ROOT / "Global_Composite_Deviation_Index_raw.tif",
 }
 
-POP_TIF = ROOT / r"\population_aligned_Global_accessibility.tif"
+POP_TIF = ROOT / "population_aligned_Global_accessibility.tif"
 MASK_ROOT = Path('Output_UrbanRural_Accessibility')
 
 OUT_DIR = Path('Global_Result')
