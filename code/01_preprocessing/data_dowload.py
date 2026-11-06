@@ -27,13 +27,13 @@ VARIABLES = {
         "indicator": "IS.VEH.NVEH.P3",
         "name": "Motor vehicles (per 1000 people)",
         "source": "World Bank",
-        "year": "2021",  # Data for 2022 may be unavailable.
+        "year": "2021",  # Use the 2021 estimate.
     },
     "schooling_years": {
         "indicator": "SE.XDT.TOTL.IN.ZS",
         "name": "Mean years of schooling, age 25+, total",
         "source": "World Bank",
-        "year": "2020",  # Education data may lag behind the target year.
+        "year": "2020",  # Use the 2020 education estimate.
     },
 }
 

@@ -826,9 +826,7 @@ def update_histogram(hist, values, weights):
 
 
 def classify_distribution_type(row):
-    """Classify regional patterns from the full SDI distribution. This descriptive
-    classification is not an additional statistical model.
-    """
+    """Classify regional patterns from the full SDI distribution."""
 
     deficit = row["Deficit_total_pct"]       # SDI < 0.8
     near = row["Near_1_pct"]                 # 0.8 <= SDI <= 1.2

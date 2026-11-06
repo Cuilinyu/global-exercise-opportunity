@@ -73,9 +73,8 @@ parser.add_argument('--outline', choices=['black', 'none'], default='black',
                     help='black 为 0.3 pt 黑色外框及城乡分界线')
 args = parser.parse_args()
 if args.palette == 'nature':
-    # Use accessibility-oriented design principles; these are not journal-prescribed colours.
+    # Custom palette with ordered lightness and text labels.
     # Retain the requested red/green/blue theme; H/M/L labels provide redundant non-colour encoding.
-    # This custom palette is not an official Nature palette; red-green pairing does not follow its avoidance guidance.
     # Use fixed dark/medium/light shades to avoid unwanted hue shifts across colour-map segments.
     SETTLEMENT_COLORS = {
         'High': dict(zip(SETTLEMENT_ORDER, ['#984B53', '#BD8086', '#DEC0C3'])),

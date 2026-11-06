@@ -10,8 +10,7 @@ counts and country-level model data. Also export development-variable contributi
 update Supplementary Tables 4, 5 (A/B) and 6. Health analyses cover composite and high-,
 medium- and low-intensity accessibility. Diagnose GDP, urbanization and vehicle
 ownership within the original multivariable development model. A trend interval requires
-the derivative's bootstrap 95% confidence interval to exclude zero; this diagnostic
-supplements the fitted GAM.
+the derivative's bootstrap 95% confidence interval to exclude zero.
 """
 
 import os
@@ -98,7 +97,6 @@ BOOTSTRAP_N = 300
 BOOTSTRAP_RANDOM_STATE = 20260927
 
 # Identify supported trend intervals and turning points within P05-P95 of exposure.
-# Restrict inference to limit tail fluctuations driven by sparse observations.
 CORE_Q_LOW = 0.05
 CORE_Q_HIGH = 0.95
 
@@ -834,7 +832,7 @@ def _one_summary(frame, outcome, exposure):
 
 def _interval_text(intervals, summary, outcome, exposure, decimals=2):
     model = _one_summary(summary, outcome, exposure)
-    # Distinguish an unsupported trend from a failed calculation; do not report failures as absent intervals.
+    # Validate calculations before exporting trend intervals.
     if int(model["Bootstrap_Successful"]) != int(model["Bootstrap_Requested"]):
         raise ValueError(f"Incomplete bootstrap: {outcome}/{exposure}")
     selected = intervals[(intervals["Outcome"] == outcome) & (intervals["Exposure"] == exposure)]

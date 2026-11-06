@@ -1054,7 +1054,7 @@ def curve_shape_from_derivative(x, y_curve):
     if not np.isfinite(effect_range) or not np.isfinite(x_range) or x_range <= 0:
         return "unknown", np.nan, np.nan, np.nan
 
-    # Treat negligible curve variation as approximately flat rather than interpreting it as a threshold.
+    # Classify curves with negligible variation as approximately flat.
     if effect_range < 0.05:
         left_slope = float(np.nanmean(derivative[: max(3, len(derivative) // 4)]))
         right_slope = float(np.nanmean(derivative[-max(3, len(derivative) // 4):]))

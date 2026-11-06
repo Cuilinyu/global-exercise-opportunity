@@ -18,7 +18,7 @@ PERCENT = COUNTS / TOTAL * 100
 # Inset dimensions: 48 x 38 mm. Keep near native size to preserve text readability.
 FIGSIZE = (48 / 25.4, 38 / 25.4)
 SELECTED_PALETTE = 'map_muted'
-# Colors in HSEOA, MSEOA, LSEOA order; stylistic options, not journal requirements.
+# Custom colours in HSEOA, MSEOA, LSEOA order.
 PALETTES = {
     'map_muted': ('#5683B5', '#E8BC64', '#D97860'),
     'map_soft': ('#80A8C7', '#EACD91', '#DD9A86'),

@@ -925,7 +925,6 @@ def fit_population_weighted_pca(
         eigenvectors[:, 0]
     )
 
-    # The sign of a principal component is arbitrary.
     # Orient loadings to have a positive sum.
     if pc1_loadings.sum() < 0:
         pc1_loadings *= -1

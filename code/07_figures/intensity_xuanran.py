@@ -143,7 +143,7 @@ def process_raster(path, value_knots):
         transformed = transform_values(data)
         norm = np.zeros(data.shape, dtype=np.float32)
 
-        # Convert positive values to quantile ranks before applying a warm-colour bias.
+        # Map positive quantile ranks to the warm-colour range.
         if np.any(pos_mask):
             qrank = np.interp(
                 transformed[pos_mask],
