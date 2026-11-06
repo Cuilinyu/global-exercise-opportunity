@@ -4,13 +4,18 @@ import pandas as pd
 
 # Configuration
 # 1. Boundary root directory with country subdirectories
-BOUNDARIES_ROOT = 'Africa'
+# This preprocessing case splits the merged Senegal/Gambia facility data.
+CONTINENT = os.environ.get("CONTINENT", "Africa")
+INPUT_ROOT = os.environ.get("INPUT_ROOT", "inputs")
+BOUNDARIES_ROOT = os.path.join(INPUT_ROOT, "city_boundaries", CONTINENT)
 
 # 2. Directory containing merged facility files
-SOURCE_FACILITY_DIR = 'Senegal_And_Gambia'
+SOURCE_FACILITY_DIR = os.path.join(
+    INPUT_ROOT, "merged_facilities", "no_grass", CONTINENT, "Senegal_And_Gambia"
+)
 
 # 3. Output root for split files
-OUTPUT_ROOT = 'Africa(no grass)'
+OUTPUT_ROOT = os.path.join(INPUT_ROOT, "classified_facilities", "no_grass", CONTINENT)
 
 # 4. Facility classes
 TARGET_FACILITIES = [

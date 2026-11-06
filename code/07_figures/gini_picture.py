@@ -14,7 +14,7 @@ import matplotlib as mpl
 # 0. Paths
 # ============================================================
 
-BASE_DIR = Path('result')
+BASE_DIR = Path("outputs") / "accessibility" / "no_grass" / "summary"
 
 GINI_FILES = {
     "Africa": BASE_DIR / "country_gini_Africa_summary_new(no grass).txt",
@@ -26,7 +26,7 @@ GINI_FILES = {
     "South America": BASE_DIR / "country_gini_South America_summary_new(no grass).txt",
 }
 
-OUT_DIR = Path('country_gini_global_nature_figures')
+OUT_DIR = Path("outputs") / "figures" / "gini"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 OUT_FIG_A = OUT_DIR / "Fig_A_global_gini_by_intensity.png"

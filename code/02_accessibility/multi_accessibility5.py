@@ -39,18 +39,43 @@ except ModuleNotFoundError as e:
     VECTOR_ENGINE = None
     IMPORT_ERROR = str(e)
 
-# Global configuration
-# Continent used in input and output paths.
-CONTINENT = "Europe"
-# Append country-level accessibility to the global table.
-GLOBAL_NATIONAL_CSV = r"\global_national_accessibility_new(no grass).csv"
+# Select the continent batch with --continent.
+CONTINENTS = (
+    "Africa", "Asia", "Central America", "Europe",
+    "North America", "Oceania", "South America",
+)
+CONTINENT = None
+FACILITY_VARIANT = "no_grass"
+POPULATION_YEAR = 2022
 
-# Processing configuration.
-BASE_CLASSIFICATION_DIR = 'Europe(no grass)'
-BASE_BOUNDARY_DIR = 'Europe'
-BASE_POP_DIR = 'worldpop_Europe_2022'
-OUTPUT_ROOT = 'Europe'
-COUNTRY_GINI_FILE = r"\country_gini_Europe_summary_new(no grass).txt"
+
+def configure_paths(continent, input_root="inputs", output_root="outputs"):
+    """Set input directories and output files for one continent batch."""
+    global CONTINENT, BASE_CLASSIFICATION_DIR, BASE_BOUNDARY_DIR, BASE_POP_DIR
+    global OUTPUT_ROOT, COUNTRY_GINI_FILE, GLOBAL_NATIONAL_CSV
+    if continent not in CONTINENTS:
+        raise ValueError(f"Unknown continent: {continent}")
+    CONTINENT = continent
+    BASE_CLASSIFICATION_DIR = os.path.join(
+        input_root, "classified_facilities", FACILITY_VARIANT, continent
+    )
+    BASE_BOUNDARY_DIR = os.path.join(input_root, "city_boundaries", continent)
+    # Central American population files are stored with North America.
+    population_continent = "North America" if continent == "Central America" else continent
+    population_folder = population_continent.replace(" ", "_")
+    BASE_POP_DIR = os.path.join(
+        input_root, "population", f"worldpop_{population_folder}_{POPULATION_YEAR}"
+    )
+    OUTPUT_ROOT = os.path.join(output_root, "accessibility", FACILITY_VARIANT, continent)
+    summary_dir = os.path.join(output_root, "accessibility", FACILITY_VARIANT, "summary")
+    COUNTRY_GINI_FILE = os.path.join(
+        summary_dir, f"country_gini_{continent}_summary_new(no grass).txt"
+    )
+    # Append continent batches to a shared country-level table.
+    GLOBAL_NATIONAL_CSV = os.path.join(
+        summary_dir, "global_national_accessibility_new(no grass).csv"
+    )
+
 
 POP_NAME_OVERRIDES = {
     "Turkey":"Turkey_TUR",
@@ -172,7 +197,7 @@ def calculate_gini(values, population):
 def normalize_name(text):
     return re.sub(r"[^a-z0-9]", "", str(text).lower())
 
-def list_south_america_countries():
+def list_countries():
     if not os.path.isdir(BASE_CLASSIFICATION_DIR):
         return []
     return sorted([d for d in os.listdir(BASE_CLASSIFICATION_DIR) if os.path.isdir(os.path.join(BASE_CLASSIFICATION_DIR, d))])
@@ -578,15 +603,24 @@ def process_country(country_name):
     return True
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="可达性逐国运行脚本 | 全国预计算+城市切割+国家汇总")
-    parser.add_argument("--country", type=str, help="单个国家目录名")
-    parser.add_argument("--all", action="store_true", help="批量处理全部国家")
-    parser.add_argument("--list", action="store_true", help="仅列出可用国家")
+    parser = argparse.ArgumentParser(description="Run sports-facility accessibility by continent.")
+    parser.add_argument("--continent", required=True, choices=CONTINENTS,
+                        help="Continent batch; quote names containing spaces.")
+    parser.add_argument("--input-root", default="inputs",
+                        help="Root for classified facilities, city boundaries and population.")
+    parser.add_argument("--output-root", default="outputs",
+                        help="Root for accessibility rasters and summary files.")
+    parser.add_argument("--country", type=str, help="Country directory name within the selected continent.")
+    parser.add_argument("--all", action="store_true", help="Process all countries in the selected continent.")
+    parser.add_argument("--list", action="store_true", help="List country directories in the selected continent.")
     return parser.parse_args()
 
 def main():
     args = parse_args()
-    countries = list_south_america_countries()
+    configure_paths(args.continent, args.input_root, args.output_root)
+    countries = list_countries()
+    print(f"Continent batch: {CONTINENT}")
+    print(f"Accessibility output: {OUTPUT_ROOT}")
     print("=" * 70)
     print("脚本启动：全国预计算+城市切割+内置国家级汇总版")
     print("✅ 坐标系统一为EPSG:4326 | ✅ 内置国家加权平均 | ✅ 全球CSV自动追加")
@@ -598,6 +632,9 @@ def main():
         for c in countries:
             print(c)
         return
+
+    if args.all or args.country:
+        os.makedirs(os.path.dirname(GLOBAL_NATIONAL_CSV), exist_ok=True)
 
     if args.all:
         print("运行模式：--all（逐个国家批处理）")

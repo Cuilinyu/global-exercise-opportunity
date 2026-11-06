@@ -9,8 +9,13 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # 1. Paths
-input_folder = 'try'
-base_output_dir = 'Europe(no grass)'
+# Europe is an example batch; set CONTINENT to process another continent.
+CONTINENT = os.environ.get("CONTINENT", "Europe")
+INPUT_ROOT = os.environ.get("INPUT_ROOT", "inputs")
+input_folder = os.path.join(INPUT_ROOT, "osm", CONTINENT)
+base_output_dir = os.path.join(
+    INPUT_ROOT, "classified_facilities", "no_grass", CONTINENT
+)
 
 # Output CRS; WGS84 is recommended for GeoJSON.
 GLOBAL_OUTPUT_CRS = "EPSG:4326"

@@ -14,11 +14,18 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # 1. File paths
-VIIRS_GLOBAL_PATH = r"\LongNTL_2022.tif"
-
-# Verify that this directory contains the city-level TIF files.
-INPUT_ROOT_DIR = 'Turkey'
-OUTPUT_ROOT_DIR = 'Turkey'
+# Select the continent and country batch; defaults show the Turkey example.
+CONTINENT = os.environ.get("CONTINENT", "Europe")
+COUNTRY = os.environ.get("COUNTRY", "Turkey")
+INPUT_ROOT = os.environ.get("INPUT_ROOT", "inputs")
+OUTPUT_BASE = os.environ.get("OUTPUT_ROOT", "outputs")
+VIIRS_GLOBAL_PATH = os.path.join(INPUT_ROOT, "nightlights", "LongNTL_2022.tif")
+INPUT_ROOT_DIR = os.path.join(
+    OUTPUT_BASE, "accessibility", "no_grass", CONTINENT, COUNTRY
+)
+OUTPUT_ROOT_DIR = os.path.join(
+    OUTPUT_BASE, "settlement_classification", "no_grass", CONTINENT, COUNTRY
+)
 
 INTENSITIES = [
     "High_Intensity_Sports_accessibility.tif",
