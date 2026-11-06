@@ -8,23 +8,21 @@ import pandas as pd
 # Paths.
 # ============================================================
 
-BASE = Path(
-    "/mnt/orico2/fyz_zrh/experience_new"
-)
+BASE = Path('experience_new')
 
 GLOBAL_GPKG = (
     BASE /
-    "data/global_country_boundaries1.gpkg"
+    r"\global_country_boundaries1.gpkg"
 )
 
 CHINA_GEOJSON = (
     BASE /
-    "data/China_city.geojson"
+    r"\China_city.geojson"
 )
 
 OUT_GPKG = (
     BASE /
-    "data/global_country_boundaries_china_replaced.gpkg"
+    r"\global_country_boundaries_china_replaced.gpkg"
 )
 
 

@@ -16,37 +16,26 @@ from shapely.ops import unary_union
 # 1. Paths and parameters
 # ============================================================
 PATH_HIGH = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "distribution_map_corrected/"
-    "Global_High_Intensity_Sports_accessibility.tif"
+    r"\Global_High_Intensity_Sports_accessibility.tif"
 )
 
 PATH_MEDIUM = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "distribution_map_corrected/"
-    "Global_Medium_Intensity_Sports_accessibility.tif"
+    r"\Global_Medium_Intensity_Sports_accessibility.tif"
 )
 
 PATH_LOW = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "distribution_map_corrected/"
-    "Global_Low_Intensity_Sports_accessibility.tif"
+    r"\Global_Low_Intensity_Sports_accessibility.tif"
 )
 
 PATH_POP = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/data/"
-    "population_data/population_aligned_Global_accessibility.tif"
+    r"\population_aligned_Global_accessibility.tif"
 )
 
 BOUNDARY_GPKG = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/data/"
-    "global_country_boundaries1.gpkg"
+    r"\global_country_boundaries1.gpkg"
 )
 
-OUT_DIR = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "accessibility_colour/global_regional_statistics"
-)
+OUT_DIR = Path('global_regional_statistics')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 COMPOSITE_TIF = OUT_DIR / "Global_Composite_Accessibility_raw.tif"

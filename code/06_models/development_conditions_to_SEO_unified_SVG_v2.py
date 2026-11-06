@@ -22,12 +22,12 @@ warnings.filterwarnings("ignore")
 # =============================================================================
 # 1. Configuration
 # =============================================================================
-PATH_ACCESS_DATA = r"D:\科研小组\数据\数据来源\global_national_accessibility_combined(no grass).csv"
-PATH_CSEOA = r"D:\科研小组\数据\数据来源\national_accessibility_with_CSEOA.xlsx"
-PATH_GDP_DATA = r"D:\科研小组\数据\数据来源\GDP 数据(OSM).csv"
-PATH_URBANIZATION_DATA = r"D:\科研小组\数据\数据来源\2022年城市化率.csv"
-PATH_VEHICLE_DATA = r"D:\科研小组\数据\数据来源\2022年人均机动车拥有量.csv"
-OUTPUT_DIR = r"D:\科研小组\代码\画图\统一画图\accessibility_16plots_GAM"
+PATH_ACCESS_DATA = r"\global_national_accessibility_combined(no grass).csv"
+PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
+PATH_GDP_DATA = r"\GDP 数据(OSM).csv"
+PATH_URBANIZATION_DATA = r"\2022年城市化率.csv"
+PATH_VEHICLE_DATA = r"\2022年人均机动车拥有量.csv"
+OUTPUT_DIR = 'accessibility_16plots_GAM'
 
 TARGET_YEAR = "2022"
 GDP_THRESHOLDS = [4466, 13845]

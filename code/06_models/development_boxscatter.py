@@ -11,10 +11,10 @@ import matplotlib.colors as mcolors
 # 1. Paths
 # =============================================================================
 
-GDP_CSV = r"D:\科研小组\数据\数据来源\GDP 数据(OSM).csv"
-VEHICLE_CSV = r"D:\科研小组\数据\数据来源\2022年人均机动车拥有量.csv"
+GDP_CSV = r"\GDP 数据(OSM).csv"
+VEHICLE_CSV = r"\2022年人均机动车拥有量.csv"
 
-OUTPUT_DIR = r"D:\科研小组\代码\画图\统一画图"
+OUTPUT_DIR = '统一画图'
 
 GDP_OUTPUT = os.path.join(OUTPUT_DIR, "GDP_histogram.svg")
 VEHICLE_OUTPUT = os.path.join(OUTPUT_DIR, "vehicle_histogram.svg")

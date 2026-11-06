@@ -14,11 +14,11 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # 1. File paths
-VIIRS_GLOBAL_PATH = r"/mnt/orico2/fyz_zrh/experience_new/data/LongNTL_2022.tif"
+VIIRS_GLOBAL_PATH = r"\LongNTL_2022.tif"
 
 # Verify that this directory contains the city-level TIF files.
-INPUT_ROOT_DIR = r"/mnt/orico2/fyz_zrh/experience_new/result/Population accessibility_gray_new(no grass)/Global(no grass)/Europe/Turkey"
-OUTPUT_ROOT_DIR = r"/mnt/orico2/fyz_zrh/experience_new/result/Output_UrbanRural_Accessibility/Europe/Turkey"
+INPUT_ROOT_DIR = 'Turkey'
+OUTPUT_ROOT_DIR = 'Turkey'
 
 INTENSITIES = [
     "High_Intensity_Sports_accessibility.tif",

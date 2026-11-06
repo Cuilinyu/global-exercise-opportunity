@@ -17,21 +17,15 @@ from rasterio.windows import Window
 # ------------------------------------------------------------
 
 ACCESS_HIGH = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "distribution_map_corrected/"
-    "global_no_grass_high_intensity_1km_gray_float32.tif"
+    r"\global_no_grass_high_intensity_1km_gray_float32.tif"
 )
 
 ACCESS_MEDIUM = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "distribution_map_corrected/"
-    "global_no_grass_medium_intensity_1km_gray_float32.tif"
+    r"\global_no_grass_medium_intensity_1km_gray_float32.tif"
 )
 
 ACCESS_LOW = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "distribution_map_corrected/"
-    "global_no_grass_low_intensity_1km_gray_float32.tif"
+    r"\global_no_grass_low_intensity_1km_gray_float32.tif"
 )
 
 
@@ -40,21 +34,15 @@ ACCESS_LOW = Path(
 # ------------------------------------------------------------
 
 SDI_HIGH = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_High_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_High_Intensity_Sports_accessibility.tif"
 )
 
 SDI_MEDIUM = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
 )
 
 SDI_LOW = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Low_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif"
 )
 
 
@@ -65,8 +53,7 @@ SDI_LOW = Path(
 # Use population counts, not population density.
 
 POPULATION_RAW = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "population_data/global_pop_2022_CN_1km_R2025A_UA_v1.tif"
+    r"\global_pop_2022_CN_1km_R2025A_UA_v1.tif"
 )
 
 
@@ -76,13 +63,11 @@ POPULATION_RAW = Path(
 # These files are generated automatically if needed.
 
 POP_ALIGNED_ACCESS = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "population_data/population_aligned_accessibility.tif"
+    r"\population_aligned_accessibility.tif"
 )
 
 POP_ALIGNED_SDI = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "population_data/population_aligned_sdi.tif"
+    r"\population_aligned_sdi.tif"
 )
 
 
@@ -90,10 +75,7 @@ POP_ALIGNED_SDI = Path(
 # 1.5 Output paths
 # ------------------------------------------------------------
 
-OUTPUT_DIR = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "composite_weights"
-)
+OUTPUT_DIR = Path('composite_weights')
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 

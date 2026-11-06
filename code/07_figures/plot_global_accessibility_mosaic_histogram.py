@@ -14,18 +14,15 @@ import matplotlib.colors as mcolors
 # Paths.
 # ==========================
 
-BASE_DIR = Path("/home/storageSDA1/fyz_zrh")
+BASE_DIR = Path('fyz_zrh')
 
 COUNTS_CSV = (
     BASE_DIR /
-    "experience_new/result/accessibility_colour/"
-    "global_national_accessibility_label_counts.csv"
+    r"\global_national_accessibility_label_counts.csv"
 )
 
 OUTPUT_DIR = (
-    BASE_DIR /
-    "experience_new/result/accessibility_colour/"
-    "global_distribution_map/test"
+    Path('test')
 )
 
 OUTPUT_DIR.mkdir(

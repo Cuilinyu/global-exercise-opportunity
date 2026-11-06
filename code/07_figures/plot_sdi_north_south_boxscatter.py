@@ -12,17 +12,14 @@ import matplotlib.pyplot as plt
 # ============================================================
 
 INPUT_CSV = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/"
-    "FigD_National_Weighted_Deviation.csv"
+    r"\FigD_National_Weighted_Deviation.csv"
 )
 
 GDP_CSV = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/data/economy_data/"
-    "GDP 数据(OSM).csv"
+    r"\GDP 数据(OSM).csv"
 )
 
-OUTPUT_DIR = INPUT_CSV.parent / "north_south_SDI_GDP2022"
+OUTPUT_DIR = Path('north_south_SDI_GDP2022')
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

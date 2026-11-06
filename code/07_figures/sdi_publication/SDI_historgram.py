@@ -21,9 +21,9 @@ from matplotlib.lines import Line2D
 # =========================================================
 # 1. Paths and parameters
 # =========================================================
-INPUT_CSV = r"D:\科研小组\数据\偏离指数总图数据\continent_settlement_sdi_statistics.csv"
+INPUT_CSV = r"\continent_settlement_sdi_statistics.csv"
 
-OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sdi_horizontal_final")
+OUTPUT_DIR = 'sdi_horizontal_final'
 
 # =========================================================
 # 2. Adjustable parameters

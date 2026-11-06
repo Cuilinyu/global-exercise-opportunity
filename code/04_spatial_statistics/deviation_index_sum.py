@@ -10,19 +10,19 @@ from rasterio.windows import Window, from_bounds, transform as window_transform
 
 # 1. Paths
 
-ROOT = Path("/mnt/orico2/fyz_zrh/experience_new")
+ROOT = Path('experience_new')
 
 SDI_TIFS = {
-    "High": ROOT / "result/UrbanRural_Deviation_Index_Global/Global_Result/Global_Deviation_High_Intensity_Sports_accessibility.tif",
-    "Medium": ROOT / "result/UrbanRural_Deviation_Index_Global/Global_Result/Global_Deviation_Medium_Intensity_Sports_accessibility.tif",
-    "Low": ROOT / "result/UrbanRural_Deviation_Index_Global/Global_Result/Global_Deviation_Low_Intensity_Sports_accessibility.tif",
-    "Composite": ROOT / "result/UrbanRural_Deviation_Index_Global/Regional_Composite_Analysis/Global_Composite_Deviation_Index_raw.tif",
+    "High": ROOT / r"\Global_Deviation_High_Intensity_Sports_accessibility.tif",
+    "Medium": ROOT / r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif",
+    "Low": ROOT / r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif",
+    "Composite": ROOT / r"\Global_Composite_Deviation_Index_raw.tif",
 }
 
-POP_TIF = ROOT / "data/population_data/population_aligned_Global_accessibility.tif"
-MASK_ROOT = ROOT / "result/Output_UrbanRural_Accessibility"
+POP_TIF = ROOT / r"\population_aligned_Global_accessibility.tif"
+MASK_ROOT = Path('Output_UrbanRural_Accessibility')
 
-OUT_DIR = ROOT / "result/UrbanRural_Deviation_Index_Global/Global_Result"
+OUT_DIR = Path('Global_Result')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 OUT_CSV = OUT_DIR / "continent_settlement_sdi_statistics.csv"

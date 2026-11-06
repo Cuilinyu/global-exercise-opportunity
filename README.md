@@ -34,7 +34,7 @@ Repository availability depends on the actual upload; this local distribution al
 
 ## Use
 
-Read [code/README.md](code/README.md) for dependencies, execution stages and path configuration. Original scripts retain local/server paths and require configuration; this package does not provide a one-command reproduction. [data/metadata/DATA_DICTIONARY.md](data/metadata/DATA_DICTIONARY.md) describes common fields and statistical scales. [data/DATA_STATUS.md](data/DATA_STATUS.md) and [code/KNOWN_ISSUES.md](code/KNOWN_ISSUES.md) document material analytical distinctions and implementation limitations.
+Read [code/README.md](code/README.md) for dependencies, execution stages and path configuration. Analysis scripts use shortened file paths and final-level directory names. Configure input and output locations before execution. [data/metadata/DATA_DICTIONARY.md](data/metadata/DATA_DICTIONARY.md) describes common fields and statistical scales. [data/DATA_STATUS.md](data/DATA_STATUS.md) and [code/KNOWN_ISSUES.md](code/KNOWN_ISSUES.md) document material analytical distinctions and implementation limitations.
 
 Validate the packaged files without fitting models:
 

@@ -8,12 +8,12 @@ from rasterio.vrt import WarpedVRT
 import traceback
 
 # 1. Paths
-BASE_DIR = "/home/storageSDA1/fyz_zrh/experience_new"
+BASE_DIR = 'experience_new'
 
-OTSU_ROOT = os.path.join(BASE_DIR, "result/Output_UrbanRural_Accessibility")
-ACC_ROOT  = os.path.join(BASE_DIR, "result/Population accessibility_gray_new(no grass)/Global(no grass)")
-OUTPUT_ROOT = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global") # Global output path.
-BOUNDARIES_GPKG = os.path.join(BASE_DIR, "data/global_country_boundaries1.gpkg")
+OTSU_ROOT = 'Output_UrbanRural_Accessibility'
+ACC_ROOT  = 'Global(no grass)'
+OUTPUT_ROOT = 'UrbanRural_Deviation_Index_Global' # Global output path.
+BOUNDARIES_GPKG = os.path.join(BASE_DIR, r"\global_country_boundaries1.gpkg")
 
 INTENSITIES = [
     "High_Intensity_Sports_accessibility.tif",

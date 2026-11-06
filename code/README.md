@@ -20,7 +20,7 @@ This repository contains preprocessing, accessibility, composite-index, spatial-
 
 requirements.txt lists dependencies inferred from imports; it is not a tested version lock. Geospatial libraries require compatible GDAL, PROJ and GEOS installations. Some scripts use fcntl and require Linux. No tested environment or runtime benchmark is supplied.
 
-Scripts retain original local/server paths and region-specific defaults. Set input and output paths, spatial scope and source years before execution. Do not batch-import scripts: some execute analyses or create files at module scope. Configure renamed source inputs using the accompanying data package's metadata/path_renaming.csv. Keep the model scripts together, and keep calculate_cseoa_country_population.py with check_CSEOA_country_population.py.
+File-path settings retain only the filename and extension with a leading backslash (for example, `r"\input.csv"`); directory settings retain only the final directory name. On Windows, a leading backslash resolves from the current drive root. Set input and output locations, spatial scope and source years before execution. Do not batch-import scripts: some execute analyses or create files at module scope. Configure renamed source inputs using the accompanying data package's metadata/path_renaming.csv. Keep the model scripts together, and keep calculate_cseoa_country_population.py with check_CSEOA_country_population.py.
 
 ## Workflow
 

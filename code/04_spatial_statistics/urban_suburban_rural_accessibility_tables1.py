@@ -13,28 +13,27 @@ from rasterio.windows import Window, from_bounds, transform as window_transform
 # 1. Paths and parameters
 # ============================================================
 
-ROOT = Path("/mnt/orico2/fyz_zrh/experience_new")
+ROOT = Path('experience_new')
 
-MASK_ROOT = ROOT / "result/Output_UrbanRural_Accessibility"
-POP_TIF = ROOT / "data/population_data/population_aligned_Global_accessibility.tif"
+MASK_ROOT = Path('Output_UrbanRural_Accessibility')
+POP_TIF = ROOT / r"\population_aligned_Global_accessibility.tif"
 
-GDP_CSV = ROOT / "data/economy_data/GDP 数据(OSM).csv"
+GDP_CSV = ROOT / r"\GDP 数据(OSM).csv"
 GDP_YEAR = 2022
 GDP_THRESHOLD = 13845.0   # Economic classification of the Global North and Global South.
 
-OUT_DIR = ROOT / "result/urban_suburban_rural_accessibility_tables_logscale"
+OUT_DIR = Path('urban_suburban_rural_accessibility_tables_logscale')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 TIFS = {
-    "High": ROOT / "result/distribution_map_corrected/Global_High_Intensity_Sports_accessibility.tif",
-    "Medium": ROOT / "result/distribution_map_corrected/Global_Medium_Intensity_Sports_accessibility.tif",
-    "Low": ROOT / "result/distribution_map_corrected/Global_Low_Intensity_Sports_accessibility.tif",
+    "High": ROOT / r"\Global_High_Intensity_Sports_accessibility.tif",
+    "Medium": ROOT / r"\Global_Medium_Intensity_Sports_accessibility.tif",
+    "Low": ROOT / r"\Global_Low_Intensity_Sports_accessibility.tif",
 }
 
 COMPOSITE_TIF = (
     ROOT
-    / "result/accessibility_colour/global_regional_statistics/"
-      "Global_Composite_Accessibility_raw.tif"
+    / r"\Global_Composite_Accessibility_raw.tif"
 )
 
 MASK_NAME = "UrbanRural_OTSU_High_Intensity_Sports_accessibility.tif"

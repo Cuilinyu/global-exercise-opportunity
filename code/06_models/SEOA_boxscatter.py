@@ -10,8 +10,8 @@ import matplotlib.colors as mcolors
 # Paths.
 # ============================================================
 
-INPUT_CSV = r"D:\科研小组\数据\数据来源\global_national_accessibility_combined(no grass).csv"
-OUTPUT_DIR = r"D:\科研小组\代码\画图\统一画图\SEO_histogram_palettes"
+INPUT_CSV = r"\global_national_accessibility_combined(no grass).csv"
+OUTPUT_DIR = 'SEO_histogram_palettes'
 
 HIST_BINS = 35
 DPI = 300

@@ -14,33 +14,22 @@ from shapely.ops import unary_union
 # 1. Paths and parameters
 # ============================================================
 PATH_HIGH = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_High_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_High_Intensity_Sports_accessibility.tif"
 )
 
 PATH_MEDIUM = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
 )
 
 PATH_LOW = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Low_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif"
 )
 
 BOUNDARY_GPKG = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "global_country_boundaries1.gpkg"
+    r"\global_country_boundaries1.gpkg"
 )
 
-OUT_DIR = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/"
-    "Regional_Composite_Analysis"
-)
+OUT_DIR = Path('Regional_Composite_Analysis')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 COMPOSITE_TIF = OUT_DIR / "Global_Composite_Deviation_Index_raw.tif"

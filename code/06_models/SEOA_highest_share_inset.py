@@ -10,7 +10,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-OUTPUT_DIR = Path(__file__).resolve().parent / 'SEOA_highest_share_inset'
+OUTPUT_DIR = Path('SEOA_highest_share_inset')
 LABELS = ('HSEOA', 'MSEOA', 'LSEOA')
 COUNTS = np.array([11, 21, 154])
 TOTAL = 186

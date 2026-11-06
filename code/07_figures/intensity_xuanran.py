@@ -11,13 +11,13 @@ import cartopy.feature as cfeature
 
 
 # Configuration
-PATH_HIGH = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_High_Intensity_Sports_accessibility.tif")
-PATH_MEDIUM = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_Medium_Intensity_Sports_accessibility.tif")
-PATH_LOW = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_Low_Intensity_Sports_accessibility.tif")
+PATH_HIGH = Path(r"\Global_High_Intensity_Sports_accessibility.tif")
+PATH_MEDIUM = Path(r"\Global_Medium_Intensity_Sports_accessibility.tif")
+PATH_LOW = Path(r"\Global_Low_Intensity_Sports_accessibility.tif")
 
-BOUNDARY_GPKG = Path("/home/storageSDA1/fyz_zrh/experience_new/data/global_country_boundaries1.gpkg")
+BOUNDARY_GPKG = Path(r"\global_country_boundaries1.gpkg")
 
-OUT_DIR = Path("/home/storageSDA1/fyz_zrh/experience_new/result/accessibility_colour/global_nature_vivid")
+OUT_DIR = Path('global_nature_vivid')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 PNG_DPI = 300

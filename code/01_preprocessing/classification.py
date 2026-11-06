@@ -9,8 +9,8 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # 1. Paths
-input_folder = r"/home/storageSDA1/fyz_zrh/experience/data/OSM数据/try/"
-base_output_dir = r"/home/storageSDA1/fyz_zrh/experience_new/classification_137_with_grass/Europe"
+input_folder = 'try'
+base_output_dir = 'Europe'
 
 # Output CRS; WGS84 is recommended for GeoJSON.
 GLOBAL_OUTPUT_CRS = "EPSG:4326"

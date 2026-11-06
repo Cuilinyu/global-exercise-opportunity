@@ -9,10 +9,10 @@ import re
 import unicodedata
 
 # Resolve relative paths against BASE.
-BASE = Path('/mnt/orico2/fyz_zrh/experience_new')
-SOURCE_CSV = 'result/accessibility_colour/global_national_accessibility_combined(no grass).csv'
-POP_ROOT = 'data/pop_data'
-WORK_DIR = 'Codex工作区/CSEOA_country_population'
+BASE = Path('experience_new')
+SOURCE_CSV = r"\global_national_accessibility_combined(no grass).csv"
+POP_ROOT = 'pop_data'
+WORK_DIR = 'CSEOA_country_population'
 # Map table continents to population directories; Central America uses North America.
 POP_CONTINENT_DIRS = {
     'Africa': 'worldpop_Africa_2022',

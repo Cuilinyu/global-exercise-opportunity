@@ -19,18 +19,18 @@ import os
 # Input files.
 # ------------------------------------------------------------
 
-LIFE_EXPECTANCY_FILE = r"D:\科研小组\数据\数据来源\hale_data.csv"
+LIFE_EXPECTANCY_FILE = r"\hale_data.csv"
 
-OBESITY_FILE = r"D:\科研小组\数据\数据来源\obesity_data.csv"
+OBESITY_FILE = r"\obesity_data.csv"
 
-INACTIVITY_FILE = r"D:\科研小组\数据\数据来源\insufficient physical activity data.csv"
+INACTIVITY_FILE = r"\insufficient physical activity data.csv"
 
 
 # ------------------------------------------------------------
 # Output directory.
 # ------------------------------------------------------------
 
-OUTPUT_DIR = r"D:\科研小组\数据\数据来源\Composite_Health_Index"
+OUTPUT_DIR = 'Composite_Health_Index'
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 

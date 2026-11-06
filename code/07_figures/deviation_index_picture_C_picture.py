@@ -18,33 +18,22 @@ RENDER_EXTENT = [-180.0, -90.0, 180.0, 90.0]  # Global test extent.
 
 # 2. File paths
 PATH_HIGH = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_High_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_High_Intensity_Sports_accessibility.tif"
 )
 
 PATH_MEDIUM = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
 )
 
 PATH_LOW = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Low_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif"
 )
 
 BOUNDARY_GPKG = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "global_country_boundaries1.gpkg"
+    r"\global_country_boundaries1.gpkg"
 )
 
-OUT_DIR = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/"
-    "Global_Rendered_With_Boundaries"
-)
+OUT_DIR = Path('Global_Rendered_With_Boundaries')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

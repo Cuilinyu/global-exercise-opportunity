@@ -6,7 +6,7 @@ import requests
 import time
 
 # Configuration
-OUTPUT_DIR = "/home/storageSDA1/fyz_zrh/experience_new/data/control_variables"
+OUTPUT_DIR = 'control_variables'
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 YEAR = "2022"  # Target year.

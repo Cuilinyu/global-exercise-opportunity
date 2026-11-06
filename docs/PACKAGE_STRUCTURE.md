@@ -6,4 +6,4 @@ The main file manifest indexes the actual files in this combined distribution. N
 
 Git LFS handles spatial files and archives. Files remain ordinary complete files in the working directory; Git records LFS pointers and uploads their objects separately. Do not edit pointer files as if they were scientific data.
 
-Python scripts are preserved unchanged. Some script filenames contain spaces and some source comments retain their original language. Quote these filenames when invoking them. All repository-level navigation and user documentation are in English.
+Analysis scripts use English comments and shortened input/output path settings. File names and extensions are retained. Some script filenames contain spaces; quote these filenames when invoking them. Repository navigation and user documentation are in English.

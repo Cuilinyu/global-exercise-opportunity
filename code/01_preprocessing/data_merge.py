@@ -4,12 +4,12 @@ import pandas as pd
 
 # Paths
 # China data directories.
-CHINA_BOUNDARY_DIR = r"/home/storageSDA1/fyz_zrh/experience_new/data/city_boundary/Asia/China"  # Set the local path.
-CHINA_FACILITY_DIR = r"/home/storageSDA1/fyz_zrh/experience_new/classification(no grass)/Asia(no grass)/China/" # Set the local path.
+CHINA_BOUNDARY_DIR = 'China'  # Set the local path.
+CHINA_FACILITY_DIR = 'China' # Set the local path.
 
 # Taiwan data directories.
-TAIWAN_BOUNDARY_DIR = r"/home/storageSDA1/fyz_zrh/experience_new/data/city_boundary/Asia/Taiwan" # Set the local path.
-TAIWAN_FACILITY_DIR = r"/home/storageSDA1/fyz_zrh/experience_new/classification(no grass)/Asia(no grass)/Taiwan/" # Set the local path.
+TAIWAN_BOUNDARY_DIR = 'Taiwan' # Set the local path.
+TAIWAN_FACILITY_DIR = 'Taiwan' # Set the local path.
 
 # Facility classes used in the main workflow.
 TARGET_FACILITIES = [

@@ -16,25 +16,18 @@ from shapely.ops import unary_union
 
 # Use the existing composite accessibility TIF.
 COMPOSITE_TIF = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "accessibility_colour/global_regional_statistics/"
-    "Global_Composite_Accessibility_raw.tif"
+    r"\Global_Composite_Accessibility_raw.tif"
 )
 
 PATH_POP = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "population_data/population_aligned_accessibility.tif"
+    r"\population_aligned_accessibility.tif"
 )
 
 BOUNDARY_GPKG = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/data/"
-    "global_country_boundaries1.gpkg"
+    r"\global_country_boundaries1.gpkg"
 )
 
-OUT_DIR = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/"
-    "continent_country_population_accessibility_tables"
-)
+OUT_DIR = Path('continent_country_population_accessibility_tables')
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 BLOCK_SIZE = 1024

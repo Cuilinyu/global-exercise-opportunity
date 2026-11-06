@@ -10,11 +10,11 @@ import argparse,csv,json,os
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     root=Path(__file__).resolve().parents[2]
-    parser.add_argument('--input',type=Path,default=root/'数据/可达性总图数据/ns_plotting_values.csv')
-    parser.add_argument('--output-dir',type=Path,default=root/'数据/可达性总图数据/North_South/GDP2022_insets')
+    parser.add_argument('--input',type=Path,default=root/r"\ns_plotting_values.csv")
+    parser.add_argument('--output-dir',type=Path,default=Path('GDP2022_insets'))
     parser.add_argument('--language',choices=['zh','en'],default='en')
     args=parser.parse_args()
-    cache=root/"Codex工作区/2026-10-30_补充表3与南北小图/mplcache"
+    cache=Path('mplcache')
     cache.mkdir(parents=True,exist_ok=True)
     os.environ.setdefault("MPLCONFIGDIR",str(cache))
     import numpy as np

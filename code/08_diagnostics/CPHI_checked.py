@@ -23,44 +23,35 @@ from scipy.stats import pearsonr, spearmanr
 # =============================================================================
 
 CPHI_FILE = (
-    r"D:\科研小组\数据\数据来源\Composite_Health_Index"
     r"\01_composite_health_indices_by_country.csv"
 )
 
 HALE_FILE = (
-    r"D:\科研小组\数据\数据来源"
     r"\Healthy life expectancy (HALE) data.csv"
 )
 
 NCD_FILE = (
-    r"D:\科研小组\数据\数据来源"
-    r"\Dying between the exact ages 30 and 70 years from cardiovascular diseases, "
-    r"cancer, diabetes, or chronic respiratory diseases, probability data.csv"
+    r"\Dying between the exact ages 30 and 70 years from cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases, probability data.csv"
 )
 
 ACCESS_FILE = (
-    r"D:\科研小组\数据\数据来源"
     r"\global_national_accessibility_combined(no grass).csv"
 )
 
 GDP_FILE = (
-    r"D:\科研小组\数据\数据来源"
     r"\GDP 数据(OSM).csv"
 )
 
 URBAN_FILE = (
-    r"D:\科研小组\数据\数据来源"
     r"\2022年城市化率.csv"
 )
 
 MOTOR_FILE = (
-    r"D:\科研小组\数据\数据来源"
     r"\2022年人均机动车拥有量.csv"
 )
 
 OUTPUT_DIR = (
-    r"D:\科研小组\数据\数据来源"
-    r"\CPHI_sample_audit_motorization"
+    'CPHI_sample_audit_motorization'
 )
 
 

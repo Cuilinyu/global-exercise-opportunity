@@ -48,26 +48,26 @@ warnings.filterwarnings("ignore")
 
 # Input files.
 PATH_ACTIVITY = (
-    "D:\\科研小组\\数据\\数据来源\\insufficient physical activity data.csv"
+    r"\insufficient physical activity data.csv"
 )
 PATH_ACCESS = (
-    "D:\\科研小组\\数据\\数据来源\\global_national_accessibility_combined(no grass).csv"
+    r"\global_national_accessibility_combined(no grass).csv"
 )
-PATH_CSEOA = r"D:\科研小组\数据\数据来源\national_accessibility_with_CSEOA.xlsx"
+PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
 PATH_GDP = (
-    "D:\\科研小组\\数据\\数据来源\\GDP 数据(OSM).csv"
+    r"\GDP 数据(OSM).csv"
 )
 PATH_URBAN = (
-    "D:\\科研小组\\数据\\数据来源\\2022年城市化率.csv"
+    r"\2022年城市化率.csv"
 )
 # Accept a CSV path or a vehicle_data directory; search the directory for a suitable CSV.
 PATH_VEHICLE = (
-    "D:\\科研小组\\数据\\数据来源\\2022年人均机动车拥有量.csv"
+    r"\2022年人均机动车拥有量.csv"
 )
 
 # Output directory.
 OUTPUT_DIR = (
-    "D:\\科研小组\\代码\\画图\\统一画图\\physical_inactivity_accessibility_PC1"
+    'physical_inactivity_accessibility_PC1'
 )
 
 # Years and statistical parameters.

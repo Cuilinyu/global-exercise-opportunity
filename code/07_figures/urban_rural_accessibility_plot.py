@@ -15,11 +15,11 @@ plt.rcParams['pdf.fonttype'] = 42
 plt.rcParams['axes.linewidth'] = 0.8
 
 # Input path.
-CSV_PATH = r"D:\科研小组\数据\偏离指数总图数据\region_accessibility_contribution_for_plot.csv"
+CSV_PATH = r"\region_accessibility_contribution_for_plot.csv"
 
 # Output path.
-OUTPUT_SVG = r"D:\科研小组\代码\画图\统一画图\urban_rural_accessibility\SEOA_mean_stacked_bars.svg"
-OUTPUT_PNG = r"D:\科研小组\代码\画图\统一画图\urban_rural_accessibility\SEOA_mean_stacked_bars.png"
+OUTPUT_SVG = r"\SEOA_mean_stacked_bars.svg"
+OUTPUT_PNG = r"\SEOA_mean_stacked_bars.png"
 
 # Region order.
 REGION_ORDER = [
@@ -82,7 +82,7 @@ if args.palette == 'nature':
         'Low': dict(zip(SETTLEMENT_ORDER, ['#3D607F', '#7F9AB2', '#C2D0DD'])),
     }
 elif args.palette != 'previous':
-    palette_root = Path(r'D:\科研小组\ScientificColourMaps8_TXT\palettes')
+    palette_root = Path('palettes')
     SETTLEMENT_COLORS = {}
     for intensity, (name, indices) in SCM_SCHEMES[args.palette].items():
         rgb = np.loadtxt(palette_root / name / f'{name}.txt')

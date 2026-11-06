@@ -3,23 +3,21 @@ import base64
 import re
 
 
-BASE = Path("/mnt/orico2/fyz_zrh/experience_new")
+BASE = Path('experience_new')
 
 WORLD_SVG = (
     BASE
-    / "result/total_sports_facility_ratio/"
-      "Total_Sports_Facility_Area_Ratio.svg"
+    / r"\Total_Sports_Facility_Area_Ratio.svg"
 )
 
 CHINA_SVG = (
     BASE
-    / "data/china_standard_converted.svg"
+    / r"\china_standard_converted.svg"
 )
 
 OUTPUT_SVG = (
     BASE
-    / "result/total_sports_facility_ratio/"
-      "Total_Sports_Facility_Area_Ratio_ChinaStandard.svg"
+    / r"\Total_Sports_Facility_Area_Ratio_ChinaStandard.svg"
 )
 
 

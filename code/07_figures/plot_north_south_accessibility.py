@@ -12,19 +12,15 @@ import matplotlib.pyplot as plt
 # ============================================================
 
 ACCESS_CSV = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "accessibility_colour/"
-    "global_national_accessibility_combined(no grass).csv"
+    r"\global_national_accessibility_combined(no grass).csv"
 )
 
 GDP_CSV = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/data/economy_data/"
-    "GDP 数据(OSM).csv"
+    r"\GDP 数据(OSM).csv"
 )
 
 OUTPUT_DIR = (
-    ACCESS_CSV.parent /
-    "north_south_accessibility_GDP2022"
+    Path('north_south_accessibility_GDP2022')
 )
 
 OUTPUT_DIR.mkdir(

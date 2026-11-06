@@ -23,21 +23,15 @@ RENDER_EXTENT = [-180.0, -90.0, 180.0, 90.0]
 # ------------------------------------------------------------
 
 PATH_HIGH = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_High_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_High_Intensity_Sports_accessibility.tif"
 )
 
 PATH_MEDIUM = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Medium_Intensity_Sports_accessibility.tif"
 )
 
 PATH_LOW = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/Global_Result/"
-    "Global_Deviation_Low_Intensity_Sports_accessibility.tif"
+    r"\Global_Deviation_Low_Intensity_Sports_accessibility.tif"
 )
 
 
@@ -46,8 +40,7 @@ PATH_LOW = Path(
 # ------------------------------------------------------------
 
 BOUNDARY_GPKG = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/data/"
-    "global_country_boundaries1.gpkg"
+    r"\global_country_boundaries1.gpkg"
 )
 
 
@@ -55,11 +48,7 @@ BOUNDARY_GPKG = Path(
 # Output paths.
 # ------------------------------------------------------------
 
-OUT_DIR = Path(
-    "/mnt/orico2/fyz_zrh/experience_new/result/"
-    "UrbanRural_Deviation_Index_Global/"
-    "Global_Composite_Rendered1"
-)
+OUT_DIR = Path('Global_Composite_Rendered1')
 
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

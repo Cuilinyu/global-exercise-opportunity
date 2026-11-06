@@ -43,14 +43,14 @@ except ModuleNotFoundError as e:
 # Continent used in input and output paths.
 CONTINENT = "Europe"
 # Append country-level accessibility to the global table.
-GLOBAL_NATIONAL_CSV = "/home/storageSDA1/fyz_zrh/experience_new/result/accessibility_colour/global_national_accessibility_new(no grass).csv"
+GLOBAL_NATIONAL_CSV = r"\global_national_accessibility_new(no grass).csv"
 
 # Processing configuration.
-BASE_CLASSIFICATION_DIR = r"/mnt/orico2/fyz_zrh/experience_new/classification(no grass)/Europe(no grass)"
-BASE_BOUNDARY_DIR = r"/mnt/orico2/fyz_zrh/experience_new/data/city_boundary/Europe"
-BASE_POP_DIR = r"/mnt/orico2/fyz_zrh/experience_new/data/pop_data/worldpop_Europe_2022"
-OUTPUT_ROOT = r"/mnt/orico2/fyz_zrh/experience_new/result/Population accessibility_gray_new(no grass)/Global(no grass)/Europe"
-COUNTRY_GINI_FILE = r"/mnt/orico2/fyz_zrh/experience_new/result/country_gini_Europe_summary_new(no grass).txt"
+BASE_CLASSIFICATION_DIR = 'Europe(no grass)'
+BASE_BOUNDARY_DIR = 'Europe'
+BASE_POP_DIR = 'worldpop_Europe_2022'
+OUTPUT_ROOT = 'Europe'
+COUNTRY_GINI_FILE = r"\country_gini_Europe_summary_new(no grass).txt"
 
 POP_NAME_OVERRIDES = {
     "Turkey":"Turkey_TUR",

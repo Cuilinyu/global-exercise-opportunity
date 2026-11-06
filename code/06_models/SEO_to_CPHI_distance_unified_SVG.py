@@ -47,20 +47,20 @@ warnings.filterwarnings("ignore")
 
 # Input files.
 # Country-level distance-to-ideal CPHI table.
-PATH_CPHI = r"D:\科研小组\数据\数据来源\Composite_Health_Index\01_composite_health_indices_by_country.csv"
+PATH_CPHI = r"\01_composite_health_indices_by_country.csv"
 PATH_ACCESS = (
-    r"D:\科研小组\数据\数据来源\global_national_accessibility_combined(no grass).csv"
+    r"\global_national_accessibility_combined(no grass).csv"
 )
-PATH_CSEOA = r"D:\科研小组\数据\数据来源\national_accessibility_with_CSEOA.xlsx"
+PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
 
-PATH_GDP = r"D:\科研小组\数据\数据来源\GDP 数据(OSM).csv"
-PATH_URBAN = r"D:\科研小组\数据\数据来源\2022年城市化率.csv"
-PATH_VEHICLE = r"D:\科研小组\数据\数据来源\2022年人均机动车拥有量.csv"
+PATH_GDP = r"\GDP 数据(OSM).csv"
+PATH_URBAN = r"\2022年城市化率.csv"
+PATH_VEHICLE = r"\2022年人均机动车拥有量.csv"
 
 # Output directory.
-OUTPUT_DIR = r"D:\科研小组\代码\画图\统一画图\CPHI_distance_GAM"
-FIG_DIR = os.path.join(OUTPUT_DIR, "figures")
-TABLE_DIR = os.path.join(OUTPUT_DIR, "tables")
+OUTPUT_DIR = 'CPHI_distance_GAM'
+FIG_DIR = 'figures'
+TABLE_DIR = 'tables'
 
 # ---------- CPHI ----------
 # Use the 0-100 version for display; CHI_distance uses the 0-1 scale.

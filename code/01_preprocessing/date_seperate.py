@@ -4,13 +4,13 @@ import pandas as pd
 
 # Configuration
 # 1. Boundary root directory with country subdirectories
-BOUNDARIES_ROOT = r"/home/storageSDA1/fyz_zrh/experience_new/data/city_boundary/Africa/"
+BOUNDARIES_ROOT = 'Africa'
 
 # 2. Directory containing merged facility files
-SOURCE_FACILITY_DIR = r"/home/storageSDA1/fyz_zrh/experience_new/classification(no grass)/Africa(no grass)/Senegal_And_Gambia"
+SOURCE_FACILITY_DIR = 'Senegal_And_Gambia'
 
 # 3. Output root for split files
-OUTPUT_ROOT = r"/home/storageSDA1/fyz_zrh/experience_new/classification(no grass)/Africa(no grass)"
+OUTPUT_ROOT = 'Africa(no grass)'
 
 # 4. Facility classes
 TARGET_FACILITIES = [

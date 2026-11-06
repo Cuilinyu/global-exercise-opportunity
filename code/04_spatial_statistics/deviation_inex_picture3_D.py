@@ -11,19 +11,19 @@ import warnings
 warnings.filterwarnings("ignore")
 
 # 1. Global paths and configuration
-BASE_DIR = "/home/storageSDA1/fyz_zrh/experience_new"
+BASE_DIR = 'experience_new'
 
 # Country-level intermediate SDI rasters.
-DEV_TEMP_ROOT = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global/temp_countries")
+DEV_TEMP_ROOT = 'temp_countries'
 # OTSU classification directory.
-OTSU_ROOT = os.path.join(BASE_DIR, "result/Output_UrbanRural_Accessibility")
+OTSU_ROOT = 'Output_UrbanRural_Accessibility'
 # Population data root directory.
-BASE_POP_DIR = os.path.join(BASE_DIR, "data/pop_data")
+BASE_POP_DIR = 'pop_data'
 # Country boundaries.
-BOUNDARIES_GPKG = os.path.join(BASE_DIR, "data/global_country_boundaries1.gpkg")
+BOUNDARIES_GPKG = os.path.join(BASE_DIR, r"\global_country_boundaries1.gpkg")
 
 # Final CSV output path.
-OUTPUT_CSV = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global/FigD_National_Weighted_Deviation.csv")
+OUTPUT_CSV = os.path.join(BASE_DIR, r"\FigD_National_Weighted_Deviation.csv")
 
 INTENSITIES = [
     "High_Intensity_Sports",

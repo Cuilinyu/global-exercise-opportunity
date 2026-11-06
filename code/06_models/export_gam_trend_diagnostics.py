@@ -67,10 +67,10 @@ SCRIPT_OBESITY = find_source_script("SEO_to_obesity")
 SCRIPT_INACTIVITY = find_source_script("SEO_to_physical_inactivity")
 SCRIPT_DEVELOPMENT = find_source_script("development_conditions_to_SEO")
 
-OUTPUT_ROOT = SCRIPT_DIR.parents[2] / "Codex工作区" / "GAM_trend_diagnostics"
-HEALTH_DIR = OUTPUT_ROOT / "health"
-DEVELOPMENT_DIR = OUTPUT_ROOT / "development"
-TABLE_DIR = SCRIPT_DIR.parents[2] / "论文初稿英语" / "论文表格"
+OUTPUT_ROOT = Path('GAM_trend_diagnostics')
+HEALTH_DIR = Path('health')
+DEVELOPMENT_DIR = Path('development')
+TABLE_DIR = Path('论文表格')
 # Use the continent fixed-effects model for all physical inactivity diagnostics.
 TABLE4_INACTIVITY_OUTCOME = "Physical_Inactivity_Continent_FE"
 

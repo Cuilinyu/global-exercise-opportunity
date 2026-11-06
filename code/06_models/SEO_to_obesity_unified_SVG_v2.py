@@ -41,31 +41,31 @@ warnings.filterwarnings("ignore")
 # =============================================================================
 
 # Input files.
-PATH_OBESITY = "D:\\科研小组\\数据\\数据来源\\obesity_data.csv"
+PATH_OBESITY = r"\obesity_data.csv"
 PATH_ACCESS = (
-    "D:\\科研小组\\数据\\数据来源\\global_national_accessibility_combined(no grass).csv"
+    r"\global_national_accessibility_combined(no grass).csv"
 )
-PATH_CSEOA = r"D:\科研小组\数据\数据来源\national_accessibility_with_CSEOA.xlsx"
+PATH_CSEOA = r"\national_accessibility_with_CSEOA.xlsx"
 PATH_GDP = (
-    "D:\\科研小组\\数据\\数据来源\\GDP 数据(OSM).csv"
+    r"\GDP 数据(OSM).csv"
 )
 PATH_URBAN = (
-    "D:\\科研小组\\数据\\数据来源\\2022年城市化率.csv"
+    r"\2022年城市化率.csv"
 )
 PATH_VEHICLE = (
-    "D:\\科研小组\\数据\\数据来源\\2022年人均机动车拥有量.csv"
+    r"\2022年人均机动车拥有量.csv"
 )
 # Nutrition is a sensitivity covariate only; exclude it from the primary Development-PC1.
 PATH_UNDERNOURISHMENT = (
-    "D:\\科研小组\\数据\\数据来源\\2022年营养不足率.csv"
+    r"\2022年营养不足率.csv"
 )
 
 # Output directory.
 OUTPUT_DIR = (
-    "D:\\科研小组\\代码\\画图\\统一画图\\obesity_unified_PC1_nutrition_sensitivity"
+    'obesity_unified_PC1_nutrition_sensitivity'
 )
-FIG_DIR = os.path.join(OUTPUT_DIR, "figures")
-TABLE_DIR = os.path.join(OUTPUT_DIR, "tables")
+FIG_DIR = 'figures'
+TABLE_DIR = 'tables'
 for directory in [OUTPUT_DIR, FIG_DIR, TABLE_DIR]:
     os.makedirs(directory, exist_ok=True)
 

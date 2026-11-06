@@ -35,13 +35,9 @@ from mpl_toolkits.axes_grid1.inset_locator import inset_axes
 
 
 # Folder configuration (put at the top for quick editing).
-DEFAULT_INPUT_ROOT = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/Population accessibility_gray/Global"
-)
-DEFAULT_OUTPUT_DIR = Path(
-    "/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected"
-)
-BOUNDARY_GPKG = Path("/home/storageSDA1/fyz_zrh/experience_new/data/global_country_boundaries1.gpkg")
+DEFAULT_INPUT_ROOT = Path('Global')
+DEFAULT_OUTPUT_DIR = Path('distribution_map_corrected')
+BOUNDARY_GPKG = Path(r"\global_country_boundaries1.gpkg")
 
 DEFAULT_PATTERN_LOW_INTENSITY = "Low_Intensity_Sports_accessibility.tif"
 DEFAULT_PATTERN_MEDIUM_INTENSITY = "Medium_Intensity_Sports_accessibility.tif"
