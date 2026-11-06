@@ -12,11 +12,11 @@ import warnings
 warnings.filterwarnings("ignore")
 
 def print(*args, **kwargs):
-    """统一强制刷新终端输出，确保运行进度实时可见。"""
+    """Flush terminal output to display progress immediately."""
     kwargs.setdefault("flush", True)
     return builtins.print(*args, **kwargs)
 
-# ========== 加速保留：预导入可选高速矢量读取引擎 ==========
+# Preload optional vector-reading engines.
 try:
     import geopandas as gpd
     import rasterio
@@ -39,13 +39,13 @@ except ModuleNotFoundError as e:
     VECTOR_ENGINE = None
     IMPORT_ERROR = str(e)
 
-# ===================== 【修改1：新增全局配置】 =====================
-# 大洲名称（切换亚洲/欧洲/美洲只需改这里）
+# Global configuration
+# Continent used in input and output paths.
 CONTINENT = "Europe"
-# 全球国家级可达性总表（追加模式，永久保留数据）
+# Append country-level accessibility to the global table.
 GLOBAL_NATIONAL_CSV = "/home/storageSDA1/fyz_zrh/experience_new/result/accessibility_colour/global_national_accessibility_new(no grass).csv"
 
-# 原配置完全不变
+# Processing configuration.
 BASE_CLASSIFICATION_DIR = r"/mnt/orico2/fyz_zrh/experience_new/classification(no grass)/Europe(no grass)"
 BASE_BOUNDARY_DIR = r"/mnt/orico2/fyz_zrh/experience_new/data/city_boundary/Europe"
 BASE_POP_DIR = r"/mnt/orico2/fyz_zrh/experience_new/data/pop_data/worldpop_Europe_2022"
@@ -309,16 +309,16 @@ def calculate_2sfca_point_based(pop_lons, pop_lats, pop_vals, fac_lons, fac_lats
 
     return accessibility
 
-# ===================== 【修改2：坐标系固定为EPSG:4326】 =====================
-# 废弃动态UTM，全局统一投影，彻底解决投影报错
+# Coordinate system: EPSG:4326
+# Use a common CRS rather than country-specific UTM projections.
 def rasterize_accessibility(pop_lons, pop_lats, access_vals, boundary_gdf,  output_path):
-    # 固定使用全球标准坐标系 EPSG:4326 (WGS84)
+    # Global CRS: EPSG:4326 (WGS84).
     output_crs = EPSG_4326_STR
     
     boundary_proj = boundary_gdf.to_crs(output_crs)
     minx, miny, maxx, maxy = boundary_proj.total_bounds
 
-    resolution = 0.009  # 约1km，和你原来的1000米效果一致
+    resolution = 0.009  # Approximately 1 km at the equator.
     width = int(np.ceil((maxx - minx) / resolution))
     height = int(np.ceil((maxy - miny) / resolution))
     transform = from_origin(minx, maxy, resolution, resolution)
@@ -355,7 +355,7 @@ def rasterize_accessibility(pop_lons, pop_lats, access_vals, boundary_gdf,  outp
         dst.write(np.nan_to_num(access_raster, nan=NODATA), 1)
     print(f"      [栅格] 已保存至 {os.path.basename(output_path)}")
 
-# ===================== 【修改3：内置国家级加权平均计算】 =====================
+# Country-level weighted means
 def process_country(country_name):
     ensure_runtime_dependencies()
     country_total_start = time.time()
@@ -542,14 +542,14 @@ def process_country(country_name):
                 pop_all = np.array(national_data[facility_name]["pop"])
                 f.write(f"{country_name},{facility_name},{calculate_gini(access_all, pop_all):.6f}\n")
 
-    # ===================== 【修改4：核心：计算并写入国家加权平均】 =====================
+    # Calculate and save country-level weighted means
     print(f"\n【5/4】计算 {country_name} 国家级人口加权平均可达性...")
     national_rows = []
     total_national_pop = int(np.sum(national_pop_vals))
     
     for fac in TARGET_FACILITIES:
         access_vals = national_access_cache[fac]
-        # 学术标准：人口加权平均
+        # Population-weighted mean.
         weighted_access = np.sum(access_vals * national_pop_vals) / np.sum(national_pop_vals) if np.sum(national_pop_vals) > 0 else 0
         national_rows.append({
             "continent": CONTINENT,
@@ -560,16 +560,16 @@ def process_country(country_name):
         })
         print(f"  {fac:25s} | 国家加权平均: {weighted_access:.6f}")
 
-    # 追加写入全球总表（不覆盖历史数据）
+    # Append to the global table, preserving existing records.
     df = pd.DataFrame(national_rows)
     file_exists = os.path.exists(GLOBAL_NATIONAL_CSV)
     import fcntl
     with open(GLOBAL_NATIONAL_CSV, 'a' if file_exists else 'w', encoding='utf-8-sig', newline='') as f:
-        # 加锁
+        # Acquire the lock.
         fcntl.flock(f, fcntl.LOCK_EX)
-        # 写入
+        # Write records.
         df.to_csv(f, header=not file_exists, index=False)
-        # 解锁
+        # Release the lock.
         fcntl.flock(f, fcntl.LOCK_UN)
     print(f"✅ 国家数据已写入全球总表：{GLOBAL_NATIONAL_CSV}")
 

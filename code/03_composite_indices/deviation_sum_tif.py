@@ -11,7 +11,7 @@ from shapely.ops import unary_union
 
 
 # ============================================================
-# 1. 路径与参数
+# 1. Paths and parameters
 # ============================================================
 PATH_HIGH = Path(
     "/home/storageSDA1/fyz_zrh/experience_new/result/"
@@ -50,31 +50,31 @@ BLOCK_SIZE = 1024
 NODATA = -9999.0
 SDI_EPSILON = 1e-4
 
-# 三种偏离指数权重
+# Weights for the three spatial deviation indices.
 WEIGHTS = np.array(
     [0.338806, 0.334024, 0.327170],
     dtype=np.float64
 )
 
-# ln(SDI)的人口加权均值
+# Population-weighted mean of ln(SDI).
 MEANS = np.array(
     [-0.60080848, -0.99159861, -0.64490887],
     dtype=np.float64
 )
 
-# ln(SDI)的人口加权标准差
+# Population-weighted standard deviation of ln(SDI).
 STDS = np.array(
     [1.11026585, 1.50467378, 1.34217942],
     dtype=np.float64
 )
 
-# 偏离指数固定等级
-# <0.25        极严重不足
-# 0.25–0.50    严重不足
-# 0.50–0.80    中度不足
-# 0.80–1.20    接近本国同类基准
-# 1.20–2.00    相对富余
-# >2.00        高度富余
+# Fixed SDI classes.
+# <0.25: extreme deficit.
+# 0.25-0.50: severe deficit.
+# 0.50-0.80: moderate deficit.
+# 0.80-1.20: near the national settlement-type benchmark.
+# 1.20-2.00: relative surplus.
+# >2.00: high surplus.
 CLASS_BINS = np.array(
     [0.25, 0.50, 0.80, 1.20, 2.00],
     dtype=np.float64
@@ -89,7 +89,7 @@ CLASS_NAMES = [
     "High_surplus_gt_2_00_pct"
 ]
 
-# 用于近似计算区域面积加权中位数
+# Approximate the area-weighted regional median.
 HIST_MIN = 1e-4
 HIST_MAX = 100.0
 HIST_BINS = 3000
@@ -101,8 +101,8 @@ HIST_EDGES = np.geomspace(
 
 
 # ============================================================
-# 2. 区域国家组合
-# 名称严格对应 gaul0_name
+# 2. Regional country groups
+# Names must match gaul0_name exactly.
 # ============================================================
 REGION_COUNTRIES = {
     "Western Europe": [
@@ -338,7 +338,7 @@ REGION_COUNTRIES = {
 
 
 # ============================================================
-# 3. 基础函数
+# 3. Utilities
 # ============================================================
 def normalize_name(value):
     return " ".join(str(value).strip().lower().split())
@@ -407,10 +407,7 @@ def check_alignment(paths):
 
 
 def pixel_area(src, window):
-    """
-    返回窗口内像元面积，单位平方米。
-    经度纬度栅格按纬度修正。
-    """
+    """Return pixel areas in square metres, correcting geographic grids for latitude."""
     h = int(window.height)
     w = int(window.width)
 
@@ -473,17 +470,11 @@ def weighted_hist_median(hist, edges):
 
 
 # ============================================================
-# 4. 综合偏离指数
+# 4. Composite spatial deviation index
 # ============================================================
 def calculate_composite(high, medium, low, valid):
-    """
-    使用原总图公式计算综合偏离指数。
-
-    Composite =
-        exp(PCA_score - ideal_score)
-
-    其中三类偏离指数均为1时，
-    Composite恰好等于1。
+    """Calculate Composite = exp(PCA_score - ideal_score). Composite equals 1 when all
+    three intensity-specific SDIs equal 1.
     """
     result = np.full(
         high.shape,
@@ -612,7 +603,7 @@ def create_composite_tif():
 
 
 # ============================================================
-# 5. 国家边界和区域
+# 5. Country and regional boundaries
 # ============================================================
 def load_world():
     print("\n2/5 读取并检查国家边界……")
@@ -716,7 +707,7 @@ def build_regions(world, lookup, raster_crs):
         for region, countries in REGION_COUNTRIES.items()
     }
 
-    # 美国东西部
+    # Eastern and western United States.
     usa = merge_countries(
         world,
         lookup,
@@ -731,7 +722,7 @@ def build_regions(world, lookup, raster_crs):
         box(-180, 20, -100, 72)
     )
 
-    # 加拿大南北部
+    # Northern and southern Canada.
     canada = merge_countries(
         world,
         lookup,
@@ -746,7 +737,7 @@ def build_regions(world, lookup, raster_crs):
         box(-180, 55, 180, 90)
     )
 
-    # 中国东西部
+    # Eastern and western China.
     china = merge_countries(
         world,
         lookup,
@@ -761,7 +752,7 @@ def build_regions(world, lookup, raster_crs):
         box(-180, -90, 105, 90)
     )
 
-    # 澳大利亚东南部
+    # Southeastern Australia.
     australia = merge_countries(
         world,
         lookup,
@@ -813,12 +804,11 @@ def build_regions(world, lookup, raster_crs):
 
 
 # ============================================================
-# 6. 区域统计：输出完整 SDI 分布结构
+# 6. Regional statistics: full SDI distribution
 # ============================================================
 def update_histogram(hist, values, weights):
-    """
-    0值按照 SDI_EPSILON 放入最低组。
-    超过 HIST_MAX 的值放入最高组。
+    """Assign zero values to the lowest bin using SDI_EPSILON; assign values above HIST_MAX
+    to the highest bin.
     """
     safe_values = np.clip(
         np.maximum(values, SDI_EPSILON),
@@ -836,9 +826,8 @@ def update_histogram(hist, values, weights):
 
 
 def classify_distribution_type(row):
-    """
-    根据完整SDI分布结构判断区域类型。
-    这不是新的统计模型，只是为了帮助 Codex 写作时更容易区分区域特征。
+    """Classify regional patterns from the full SDI distribution. This descriptive
+    classification is not an additional statistical model.
     """
 
     deficit = row["Deficit_total_pct"]       # SDI < 0.8
@@ -907,7 +896,7 @@ def summarize_regions(region_gdf):
 
             total_area = 0.0
 
-            # 六级SDI分布面积：
+            # Areas in the six SDI classes.
             # 0: <0.25
             # 1: 0.25-0.50
             # 2: 0.50-0.80
@@ -1064,7 +1053,7 @@ def summarize_regions(region_gdf):
             )
 
             # --------------------------------------------
-            # 完整SDI结构指标
+            # SDI distribution metrics.
             # --------------------------------------------
             below_0_50 = shares[0] + shares[1]
             below_0_80 = shares[0] + shares[1] + shares[2]
@@ -1077,13 +1066,13 @@ def summarize_regions(region_gdf):
 
             outside_benchmark = 100 - near_1
 
-            # 两端强烈偏离：严重不足 + 高度富余
+            # Strong departures at both tails: severe deficit and high surplus.
             strong_inequality = below_0_50 + above_2
 
-            # 极化：严重不足 + 明显富余
+            # Polarization: severe deficit and marked surplus.
             polarization = below_0_50 + above_1_20
 
-            # 方向性：正值表示不足占主导，负值表示富余占主导
+            # Positive values indicate deficit dominance; negative values indicate surplus dominance.
             deficit_surplus_gap = deficit_total - surplus_total
 
             result = {
@@ -1110,7 +1099,7 @@ def summarize_regions(region_gdf):
                 "Main_advantage_component":
                     main_advantage,
 
-                # 六级完整分布
+                # Full six-class distribution.
                 "Extreme_deficit_lt_0_25_pct":
                     shares[0],
 
@@ -1129,7 +1118,7 @@ def summarize_regions(region_gdf):
                 "High_surplus_gt_2_00_pct":
                     shares[5],
 
-                # 聚合指标
+                # Aggregate metrics.
                 "Below_0_50_pct":
                     below_0_50,
 
@@ -1202,13 +1191,13 @@ def summarize_regions(region_gdf):
     return result
 
 # ============================================================
-# 7. 输出完整分布、区域类型和Codex文字
+# 7. Export distributions, regional types and text summaries
 # ============================================================
 def export_results(result):
     print("\n5/5 输出完整SDI分布分析……")
 
     # --------------------------------------------------------
-    # 1. 完整分布表：最重要，给Codex直接参考
+    # 1. Full distribution table
     # --------------------------------------------------------
     distribution_cols = [
         "Region",
@@ -1246,7 +1235,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 2. 强不平等区域：严重不足 + 高度富余
+    # 2. High-inequality regions: severe deficit and high surplus
     # --------------------------------------------------------
     strong_inequality_rank = result.nlargest(
         8,
@@ -1272,7 +1261,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 3. 不足主导区域：SDI<0.8占比高，且方向明显偏不足
+    # 3. Deficit-dominated regions: high SDI<0.8 share and a deficit-oriented balance
     # --------------------------------------------------------
     deficit_dominated_rank = result.sort_values(
         [
@@ -1302,7 +1291,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 4. 富余主导区域：SDI>1.2占比高
+    # 4. Surplus-dominated regions: high SDI>1.2 share
     # --------------------------------------------------------
     surplus_dominated_rank = result.sort_values(
         [
@@ -1333,7 +1322,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 5. 极化区域：严重不足和明显富余同时存在
+    # 5. Polarized regions: coexisting severe deficit and marked surplus
     # --------------------------------------------------------
     polarization_rank = result.nlargest(
         8,
@@ -1359,7 +1348,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 6. 接近基准区域：SDI集中在0.8-1.2
+    # 6. Near-benchmark regions: SDI concentrated within 0.8-1.2
     # --------------------------------------------------------
     benchmark_rank = result.nlargest(
         8,
@@ -1384,13 +1373,13 @@ def export_results(result):
     )
 
     # ============================================================
-# 7. 输出完整SDI分布、区域类型和Codex文字
+# 7. Export SDI distributions, regional types and text summaries
 # ============================================================
 def export_results(result):
     print("\n5/5 输出完整SDI分布分析……")
 
     # --------------------------------------------------------
-    # 0. 必要字段检查
+    # 0. Check required fields
     # --------------------------------------------------------
     required_cols = [
         "Region",
@@ -1437,7 +1426,7 @@ def export_results(result):
         )
 
     # --------------------------------------------------------
-    # 1. 完整SDI分布表
+    # 1. Full SDI distribution table
     # --------------------------------------------------------
     distribution_cols = [
         "Region",
@@ -1478,10 +1467,10 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 2. 强不平等区域
+    # 2. High-inequality regions
     #
-    # Strong_inequality_pct = SDI < 0.5 或 SDI > 2.0
-    # 表示强烈偏离基准的面积比例。
+    # Strong_inequality_pct = share with SDI < 0.5 or SDI > 2.0.
+    # Area share with strong departures from the benchmark.
     # --------------------------------------------------------
     strong_inequality_rank = result.nlargest(
         8,
@@ -1512,10 +1501,10 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 3. 不足主导区域
+    # 3. Deficit-dominated regions
     #
-    # 不是只看 <0.5，而是看全部 SDI<0.8 的不足区比例，
-    # 同时结合 deficit-surplus gap 判断方向。
+    # Use the full deficit share (SDI<0.8), rather than only SDI<0.5.
+    # Use the deficit-surplus gap to identify direction.
     # --------------------------------------------------------
     deficit_dominated_rank = result.sort_values(
         [
@@ -1546,10 +1535,10 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 4. 富余主导区域
+    # 4. Surplus-dominated regions
     #
-    # 看全部 SDI>1.2 的富余区比例，
-    # 同时结合 deficit-surplus gap 判断方向。
+    # Use the full surplus share (SDI>1.2).
+    # Use the deficit-surplus gap to identify direction.
     # --------------------------------------------------------
     surplus_dominated_rank = result.sort_values(
         [
@@ -1581,10 +1570,10 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 5. 极化区域
+    # 5. Polarized regions
     #
     # Polarization_pct = SDI<0.5 + SDI>1.2
-    # 表示严重不足和相对富余同时存在的程度。
+    # Measure the coexistence of severe deficit and relative surplus.
     # --------------------------------------------------------
     polarization_rank = result.nlargest(
         8,
@@ -1612,10 +1601,10 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 6. 接近基准区域
+    # 6. Near-benchmark regions
     #
     # Near_1_pct = 0.8 <= SDI <= 1.2
-    # 表示区域内多数像元接近本国同类城乡基准。
+    # Most pixels are near the national benchmark for the same settlement type.
     # --------------------------------------------------------
     benchmark_rank = result.nlargest(
         8,
@@ -1641,7 +1630,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 7. 更适合论文写作的区域类型汇总表
+    # 7. Regional classification summary
     # --------------------------------------------------------
     type_summary = (
         result.groupby("Distribution_type", as_index=False)
@@ -1668,7 +1657,7 @@ def export_results(result):
     )
 
     # --------------------------------------------------------
-    # 8. 文字输出使用完整 result，避免列被筛掉后报错
+    # 8. Use the full result table for text output to retain required columns
     # --------------------------------------------------------
     top_inequality = result.nlargest(
         3,
@@ -1702,7 +1691,7 @@ def export_results(result):
     ).copy()
 
     # --------------------------------------------------------
-    # 9. 生成可读文字
+    # 9. Generate readable summaries
     # --------------------------------------------------------
     def line_full_distribution(row):
         return (
@@ -1845,7 +1834,7 @@ direct comparisons of absolute accessibility between regions.
     )
 
     # --------------------------------------------------------
-    # 10. 终端输出摘要
+    # 10. Print a summary
     # --------------------------------------------------------
     print("\n完整SDI分布表已保存：")
     print(OUT_DIR / "regional_sdi_full_distribution.csv")
@@ -1881,7 +1870,7 @@ direct comparisons of absolute accessibility between regions.
     print("\n结果已保存到：")
     print(OUT_DIR)
 # ============================================================
-# 8. 主程序
+# 8. Main workflow
 # ============================================================
 def main():
     required = [
@@ -1901,7 +1890,7 @@ def main():
         PATH_LOW
     ])
 
-    # 已存在时可跳过重新生成
+    # Reuse existing output when available.
     if COMPOSITE_TIF.exists():
         print(
             f"\n综合偏离指数 TIF 已存在，直接使用：\n"

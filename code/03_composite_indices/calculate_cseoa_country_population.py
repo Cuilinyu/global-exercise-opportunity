@@ -9,11 +9,11 @@ from datetime import datetime
 from pathlib import Path
 from check_CSEOA_country_population import BASE,SOURCE_CSV,WORK_DIR,read_source,roster,write_csv,norm
 
-# 用户配置区：不覆盖原表；每次生成独立结果目录。
+# Create a separate results directory for each run; retain the source table.
 CSEOA_TIF='result/accessibility_colour/global_regional_statistics/Global_Composite_Accessibility_raw.tif'
 TYPE_LABEL='Composite_Accessibility'
 BLOCK_SIZE=1024
-# 无 99% 门槛。只要有有效人口就计算，同时完整记录覆盖率。
+# Compute estimates wherever valid population exists; report coverage without a 99% cutoff.
 
 def statistics(pop_path, access, block_size):
     import numpy as np
@@ -28,7 +28,7 @@ def statistics(pop_path, access, block_size):
             raise ValueError('Population TIFF needs explicit CRS and one band')
         if any(v!=1 for v in pop.scales) or any(v!=0 for v in pop.offsets):
             raise ValueError('Decode population scale/offset first')
-        # 保留人口网格和人口数，只将 CSEOA 最近邻映射到人口网格。
+        # Retain population counts and grid; resample only CSEOA using nearest neighbours.
         with WarpedVRT(access,crs=pop.crs,transform=pop.transform,width=pop.width,height=pop.height,
                        resampling=Resampling.nearest,dtype='float64',nodata=float('nan')) as vrt:
             for y in range(0,pop.height,block_size):

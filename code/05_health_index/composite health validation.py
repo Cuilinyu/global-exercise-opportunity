@@ -1,41 +1,19 @@
 # -*- coding: utf-8 -*-
 
-"""
-CPHI 完整验证程序
-========================================================
-
-健康指标：
-1. Life expectancy at birth
-2. Insufficient physical activity
-3. Obesity
-
-综合方法：
-1. Arithmetic mean
-2. Geometric mean
-3. Distance-to-ideal
-
-外部验证：
-1. HALE at birth
-2. Premature NCD mortality, ages 30–70
-
-稳健性：
-1. Normalization sensitivity
-2. Leave-one-indicator-out
-3. Weight sensitivity
-
-方向：
-CPHI 越高 = 越健康
-HALE 越高 = 越健康
-Premature NCD mortality 越高 = 越差
+"""Validate CPHI based on life expectancy at birth, insufficient physical activity and
+obesity. Compare arithmetic, geometric and distance-to-ideal aggregation. Assess
+external validity against HALE at birth and premature NCD mortality (ages 30-70). Test
+normalization, leave-one-indicator-out and weight sensitivity. Higher CPHI and HALE
+indicate better health; higher premature NCD mortality indicates poorer health.
 """
 
 # ============================================================
-# 0. 用户配置
+# 0. Configuration
 # ============================================================
 
 import os
 
-# 原始三个健康数据
+# Three source health indicators.
 LIFE_EXPECTANCY_FILE = r"D:\科研小组\数据\数据来源\hale_data.csv"
 
 OBESITY_FILE = r"D:\科研小组\数据\数据来源\obesity_data.csv"
@@ -43,37 +21,37 @@ OBESITY_FILE = r"D:\科研小组\数据\数据来源\obesity_data.csv"
 INACTIVITY_FILE = r"D:\科研小组\数据\数据来源\insufficient physical activity data.csv"
 
 
-# 新增验证数据
+# External validation data.
 HALE_VALIDATION_FILE = r"D:\科研小组\数据\数据来源\Healthy life expectancy (HALE) data.csv"
 
 NCD_MORTALITY_FILE = r"D:\科研小组\数据\数据来源\Dying between the exact ages 30 and 70 years from cardiovascular diseases, cancer, diabetes, or chronic respiratory diseases, probability data.csv"
 
 
-# 输出文件夹
+# Output directory.
 OUTPUT_DIR = r"D:\科研小组\数据\数据来源\CPHI_validation"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
-# 分析年份
+# Analysis year.
 YEAR = 2021
 
 
-# 主分析归一化：
-# True = 使用2.5%-97.5%分位数作为边界
-# False = 使用真实min-max
+# Normalization for the primary analysis.
+# True: use the 2.5th-97.5th percentiles as bounds.
+# False: use observed min-max bounds.
 USE_ROBUST_BOUNDS = True
 
 LOWER_QUANTILE = 0.025
 UPPER_QUANTILE = 0.975
 
 
-# 避免几何平均遇到0
+# Avoid zeros in the geometric mean.
 EPSILON = 1e-6
 
 
 # ============================================================
-# 1. 导入库
+# 1. Imports
 # ============================================================
 
 import numpy as np
@@ -84,7 +62,7 @@ from scipy.stats import pearsonr, spearmanr
 
 
 # ============================================================
-# 2. 数据读取函数
+# 2. Data readers
 # ============================================================
 
 def load_life_expectancy(path, year):
@@ -199,8 +177,8 @@ def load_hale_validation(path, year):
 
     df = pd.read_csv(path)
 
-    # 非常重要：
-    # 文件同时含 HALE at birth 和 HALE at age 60
+    # Select the required HALE measure explicitly.
+    # The file contains HALE at birth and HALE at age 60.
     df = df[
         (df["IndicatorCode"] == "WHOSIS_000002")
         &
@@ -273,7 +251,7 @@ def load_ncd_mortality(path, year):
 
 
 # ============================================================
-# 3. 读取数据
+# 3. Read data
 # ============================================================
 
 print("=" * 70)
@@ -307,7 +285,7 @@ ncd = load_ncd_mortality(
 
 
 # ============================================================
-# 4. 合并三个CPHI组成指标
+# 4. Merge the three CPHI components
 # ============================================================
 
 df = life.merge(
@@ -346,7 +324,7 @@ print(
 
 
 # ============================================================
-# 5. 归一化函数
+# 5. Normalization functions
 # ============================================================
 
 def normalize_positive(
@@ -414,7 +392,7 @@ def normalize_negative(
 
 
 # ============================================================
-# 6. 构建统一健康方向
+# 6. Orient indicators towards better health
 # ============================================================
 
 df["H_LE"] = normalize_positive(
@@ -434,7 +412,7 @@ df["H_Obesity"] = normalize_negative(
 
 
 # ============================================================
-# 7. 综合指数函数
+# 7. Composite index functions
 # ============================================================
 
 def arithmetic_index(
@@ -530,7 +508,7 @@ def distance_index(
 
 
 # ============================================================
-# 8. 主CPHI
+# 8. Primary CPHI
 # ============================================================
 
 HEALTH_COLS = [
@@ -565,7 +543,7 @@ df["CPHI_distance"] = distance_index(
 
 
 # ============================================================
-# 9. 合并外部验证指标
+# 9. Merge external validation indicators
 # ============================================================
 
 validation = df.merge(
@@ -594,7 +572,7 @@ print(
 
 
 # ============================================================
-# 10. 外部效度
+# 10. External validity
 # ============================================================
 
 CPHI_COLS = [
@@ -721,7 +699,7 @@ df_sensitivity = df[
 ].copy()
 
 
-# 真正min-max版本
+# Observed min-max version.
 df_sensitivity[
     "H_LE_minmax"
 ] = normalize_positive(
@@ -857,7 +835,7 @@ leave_out_df = pd.DataFrame(
 
 
 # ============================================================
-# 13. 权重敏感性
+# 13. Weight sensitivity
 # ============================================================
 
 weight_configs = {
@@ -943,7 +921,7 @@ weight_sensitivity = pd.DataFrame(
 
 
 # ============================================================
-# 14. 排名
+# 14. Rankings
 # ============================================================
 
 validation[
@@ -957,7 +935,7 @@ validation[
 
 
 # ============================================================
-# 15. 输出 CSV
+# 15. Export CSV files
 # ============================================================
 
 validation.to_csv(
@@ -1007,7 +985,7 @@ df_sensitivity.to_csv(
 
 
 # ============================================================
-# 16. 外部验证图
+# 16. External validation figures
 # ============================================================
 
 plot_configs = [
@@ -1087,7 +1065,7 @@ for external_col, ylabel in plot_configs:
 
 
 # ============================================================
-# 17. 综合验证报告
+# 17. Validation report
 # ============================================================
 
 report_path = os.path.join(
@@ -1247,7 +1225,7 @@ with open(
 
 
 # ============================================================
-# 18. 控制台结果
+# 18. Print results
 # ============================================================
 
 print()

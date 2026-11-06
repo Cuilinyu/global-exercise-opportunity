@@ -5,7 +5,7 @@ import pandas as pd
 
 
 # ============================================================
-# 路径
+# Paths.
 # ============================================================
 
 BASE = Path(
@@ -29,12 +29,12 @@ OUT_GPKG = (
 
 
 # ============================================================
-# 设置
+# Settings.
 # ============================================================
 
 COUNTRY_FIELD = "gaul0_name"
 
-# 原全球边界中需要删除、并入中国的名称
+# Boundary names to remove before inserting the replacement China geometry.
 CHINA_NAMES = [
     "China",
     "Taiwan",
@@ -43,7 +43,7 @@ CHINA_NAMES = [
 
 
 # ============================================================
-# 1. 读取全球边界
+# 1. Read global boundaries
 # ============================================================
 
 print("=" * 70)
@@ -74,7 +74,7 @@ if COUNTRY_FIELD not in world.columns:
 
 
 # ============================================================
-# 2. 查看原文件中的中国相关记录
+# 2. Inspect China-related source records
 # ============================================================
 
 china_old_mask = (
@@ -125,7 +125,7 @@ else:
 
 
 # ============================================================
-# 3. 读取中国出版 GeoJSON
+# 3. Read the China publication GeoJSON
 # ============================================================
 
 print("\n" + "=" * 70)
@@ -149,7 +149,7 @@ print(
 
 
 # ============================================================
-# 4. 修复几何
+# 4. Repair geometries
 # ============================================================
 
 china["geometry"] = (
@@ -158,7 +158,7 @@ china["geometry"] = (
 
 
 # ============================================================
-# 5. 仅提取 Polygon / MultiPolygon
+# 5. Retain Polygon/MultiPolygon geometries
 # ============================================================
 
 polygon_mask = (
@@ -190,7 +190,7 @@ if china_polygon.empty:
 
 
 # ============================================================
-# 6. 检查 CRS
+# 6. Check CRS
 # ============================================================
 
 if china_polygon.crs is None:
@@ -205,7 +205,7 @@ if world.crs is None:
 
 
 # ============================================================
-# 7. 中国 GeoJSON 转成全球边界 CRS
+# 7. Reproject the China GeoJSON to the global boundary CRS
 # ============================================================
 
 print(
@@ -223,7 +223,7 @@ china_polygon = (
 
 
 # ============================================================
-# 8. 将 375 个行政区 dissolve 成一个中国
+# 8. Dissolve 375 administrative units into one China geometry
 # ============================================================
 
 print("\n" + "=" * 70)
@@ -243,19 +243,19 @@ print(
 
 
 # ============================================================
-# 9. 创建中国国家级记录
+# 9. Create the country-level China record
 # ============================================================
 #
-# 最稳妥的方法：
-# 从原 China 记录复制字段，
-# 只替换 geometry。
+# Preserve source attributes.
+# Copy fields from the original China record.
+# Replace only the geometry.
 #
-# 这样可以保留原 GPKG 中的其他属性字段。
+# Retain other GPKG attributes.
 # ============================================================
 
 if not china_old.empty:
 
-    # 优先使用原 China 的记录
+    # Prefer the original China record.
     exact_china = china_old[
         china_old[COUNTRY_FIELD]
         .astype(str)
@@ -278,8 +278,8 @@ if not china_old.empty:
 
 else:
 
-    # 如果完全找不到 China，
-    # 创建一个空记录
+    # If no China record exists,
+    # create an empty record.
     template = gpd.GeoDataFrame(
         {
             col: [None]
@@ -291,13 +291,13 @@ else:
     )
 
 
-# 名称统一设置为 China
+# Set the country name to China.
 template.loc[
     template.index[0],
     COUNTRY_FIELD
 ] = "China"
 
-# 替换几何
+# Replace geometry.
 template.loc[
     template.index[0],
     "geometry"
@@ -305,7 +305,7 @@ template.loc[
 
 
 # ============================================================
-# 10. 删除全球文件中原来的 China / Taiwan
+# 10. Remove the original China/Taiwan records
 # ============================================================
 
 print("\n" + "=" * 70)
@@ -331,7 +331,7 @@ print(
 
 
 # ============================================================
-# 11. 将新中国加入全球边界
+# 11. Insert the replacement China geometry
 # ============================================================
 
 world_new = pd.concat(
@@ -350,7 +350,7 @@ world_new = gpd.GeoDataFrame(
 
 
 # ============================================================
-# 12. 修复最终几何
+# 12. Repair final geometries
 # ============================================================
 
 world_new["geometry"] = (
@@ -359,7 +359,7 @@ world_new["geometry"] = (
 
 
 # ============================================================
-# 13. 检查 China 是否只有一个
+# 13. Check that exactly one China record remains
 # ============================================================
 
 china_check = world_new[
@@ -378,7 +378,7 @@ if len(china_check) != 1:
 
 
 # ============================================================
-# 14. 检查台湾是否还作为单独国家存在
+# 14. Check for remaining separate Taiwan records
 # ============================================================
 
 taiwan_check = world_new[
@@ -406,7 +406,7 @@ if not taiwan_check.empty:
 
 
 # ============================================================
-# 15. 使用 EPSG:6933 比较新旧面积
+# 15. Compare source and replacement areas using EPSG:6933
 # ============================================================
 
 AREA_CRS = "EPSG:6933"
@@ -453,7 +453,7 @@ if not china_old.empty:
 
 
 # ============================================================
-# 16. 输出新的 GPKG
+# 16. Export the new GPKG
 # ============================================================
 
 print("\n" + "=" * 70)
@@ -472,7 +472,7 @@ print(
 
 
 # ============================================================
-# 17. 重新读取验证
+# 17. Reload and validate
 # ============================================================
 
 print("\n" + "=" * 70)

@@ -9,11 +9,11 @@ from rasterio.windows import Window
 
 
 # ============================================================
-# 1. 路径配置
+# 1. Paths
 # ============================================================
 
 # ------------------------------------------------------------
-# 1.1 可达性栅格
+# 1.1 Accessibility rasters
 # ------------------------------------------------------------
 
 ACCESS_HIGH = Path(
@@ -36,7 +36,7 @@ ACCESS_LOW = Path(
 
 
 # ------------------------------------------------------------
-# 1.2 SDI栅格
+# 1.2 SDI rasters
 # ------------------------------------------------------------
 
 SDI_HIGH = Path(
@@ -59,10 +59,10 @@ SDI_LOW = Path(
 
 
 # ------------------------------------------------------------
-# 1.3 原始全球人口数量栅格
+# 1.3 Global population-count raster
 # ------------------------------------------------------------
-# 修改为你实际下载的全球1 km人口数量栅格路径。
-# 应使用 Population Count，而不是 Population Density。
+# Set the path to the global 1-km population-count raster.
+# Use population counts, not population density.
 
 POPULATION_RAW = Path(
     "/home/storageSDA1/fyz_zrh/experience_new/data/"
@@ -71,9 +71,9 @@ POPULATION_RAW = Path(
 
 
 # ------------------------------------------------------------
-# 1.4 自动生成的对齐人口栅格
+# 1.4 Generated aligned population rasters
 # ------------------------------------------------------------
-# 这两个文件不需要提前存在，代码会自动生成。
+# These files are generated automatically if needed.
 
 POP_ALIGNED_ACCESS = Path(
     "/home/storageSDA1/fyz_zrh/experience_new/data/"
@@ -87,7 +87,7 @@ POP_ALIGNED_SDI = Path(
 
 
 # ------------------------------------------------------------
-# 1.5 输出路径
+# 1.5 Output paths
 # ------------------------------------------------------------
 
 OUTPUT_DIR = Path(
@@ -104,33 +104,33 @@ OUTPUT_CSV = (
 
 
 # ============================================================
-# 2. 参数
+# 2. Parameters
 # ============================================================
 
-# 分块大小
+# Block size.
 BLOCK_SIZE = 1024
 
-# 稳健截断分位数
-# 去除极少量极端尾部对PCA的控制作用，但不删除像元。
+# Quantiles for robust clipping.
+# Limit extreme-tail influence on PCA without removing pixels.
 LOWER_QUANTILE = 0.001
 UPPER_QUANTILE = 0.999
 
-# 用于估计全球分位数的最大随机样本量
+# Maximum random sample size for global quantile estimation.
 MAX_SAMPLE_SIZE = 2_000_000
 
-# 随机种子，保证结果可重复
+# Random seed for reproducibility.
 RANDOM_SEED = 42
 
-# 重投影线程数量
+# Reprojection thread count.
 REPROJECT_THREADS = 4
 
 
 # ============================================================
-# 3. 文件与栅格检查
+# 3. File and raster checks
 # ============================================================
 
 def check_file_exists(path, name):
-    """检查文件是否存在。"""
+    """Check whether a file exists."""
 
     if not path.exists():
         raise FileNotFoundError(
@@ -139,7 +139,7 @@ def check_file_exists(path, name):
 
 
 def check_all_input_files():
-    """检查所有输入文件。"""
+    """Check all input files."""
 
     files = {
         "高强度可达性栅格": ACCESS_HIGH,
@@ -158,12 +158,7 @@ def check_all_input_files():
 
 
 def rasters_are_aligned(path_1, path_2):
-    """
-    判断两个栅格是否具有完全相同的：
-    - 行列数
-    - CRS
-    - 仿射变换
-    """
+    """Check whether two rasters have identical dimensions, CRS and affine transforms."""
 
     with rasterio.open(path_1) as src1:
         with rasterio.open(path_2) as src2:
@@ -179,7 +174,7 @@ def rasters_are_aligned(path_1, path_2):
 
 
 def print_raster_info(path, name):
-    """打印栅格基本信息，方便检查。"""
+    """Print raster metadata for inspection."""
 
     with rasterio.open(path) as src:
 
@@ -198,9 +193,7 @@ def print_raster_info(path, name):
 
 
 def check_group_alignment(raster_paths, group_name):
-    """
-    检查同一组的高、中、低强度栅格是否完全对齐。
-    """
+    """Check alignment of high-, medium- and low-intensity rasters within a group."""
 
     reference_path = raster_paths[0]
 
@@ -249,7 +242,7 @@ def check_group_alignment(raster_paths, group_name):
 
 
 # ============================================================
-# 4. 人口栅格对齐
+# 4. Align population rasters
 # ============================================================
 
 def align_population_raster(
@@ -257,16 +250,8 @@ def align_population_raster(
     reference_path,
     output_path,
 ):
-    """
-    将原始全球人口数量栅格对齐到参考指标栅格。
-
-    若已经完全对齐：
-        直接返回原人口栅格路径。
-
-    若未对齐：
-        自动生成新的对齐人口栅格。
-
-    人口数据为像元人口数量，因此重采样采用sum。
+    """Align global population counts to the reference raster using sum resampling. Return
+    the source path if grids already match; otherwise create an aligned raster.
     """
 
     if rasters_are_aligned(
@@ -345,7 +330,7 @@ def align_population_raster(
 
 
 # ============================================================
-# 5. 分块遍历
+# 5. Iterate over blocks
 # ============================================================
 
 def iter_windows(
@@ -353,7 +338,7 @@ def iter_windows(
     height,
     block_size=1024,
 ):
-    """分块遍历大型全球栅格。"""
+    """Iterate over large global rasters in blocks."""
 
     for row_off in range(
         0,
@@ -386,7 +371,7 @@ def iter_windows(
 
 
 # ============================================================
-# 6. 读取共同有效像元
+# 6. Read jointly valid pixels
 # ============================================================
 
 def read_common_pixels(
@@ -394,14 +379,8 @@ def read_common_pixels(
     population_source,
     window,
 ):
-    """
-    同时读取：
-    - 高强度指标
-    - 中强度指标
-    - 低强度指标
-    - 人口权重
-
-    仅返回四张栅格共同有效且人口大于0的像元。
+    """Read the three intensity indicators and population weights; retain jointly valid
+    pixels with positive population.
     """
 
     arrays = []
@@ -486,30 +465,16 @@ def read_common_pixels(
 
 
 # ============================================================
-# 7. 指标转换
+# 7. Transform indicators
 # ============================================================
 
 def transform_indicator(
     X,
     indicator_type,
 ):
-    """
-    根据指标含义进行转换。
-
-    accessibility：
-        ln(1 + accessibility)
-
-    sdi：
-        ln(SDI)
-
-    SDI定义：
-        SDI = 像元可达性 /
-              本国同类城乡区域平均可达性
-
-    所以：
-        SDI = 1 -> ln(SDI) = 0
-        SDI > 1 -> 正值
-        SDI < 1 -> 负值
+    """Transform accessibility as ln(1 + accessibility) and SDI as ln(SDI). SDI is pixel
+    accessibility divided by the national mean for the same settlement type. SDI = 1
+    maps to 0; values above/below 1 map to positive/negative values.
     """
 
     X = X.astype(
@@ -519,14 +484,14 @@ def transform_indicator(
 
     if indicator_type == "accessibility":
 
-        # 可达性不能小于0
+        # Accessibility must be non-negative.
         X[X < 0] = np.nan
 
         return np.log1p(X)
 
     if indicator_type == "sdi":
 
-        # SDI取对数要求严格大于0
+        # SDI must be strictly positive before log transformation.
         X[X <= 0] = np.nan
 
         return np.log(X)
@@ -538,7 +503,7 @@ def transform_indicator(
 
 
 # ============================================================
-# 8. 随机抽样估计全局稳健分位数
+# 8. Estimate global clipping quantiles by random sampling
 # ============================================================
 
 def estimate_clip_limits(
@@ -546,13 +511,9 @@ def estimate_clip_limits(
     population_path,
     indicator_type,
 ):
-    """
-    从全球人口所在像元中随机抽样，
-    估计每个强度指标的稳健上下限。
-
-    注意：
-    分位数仅用于截断极端值。
-    PCA均值、方差和相关矩阵仍使用全部有效像元。
+    """Estimate intensity-specific clipping bounds from a random sample of populated
+    pixels. Quantiles define clipping bounds only; PCA moments and correlations use all
+    valid pixels.
     """
 
     rng = np.random.default_rng(
@@ -697,7 +658,7 @@ def estimate_clip_limits(
 
 
 # ============================================================
-# 9. 全球人口加权PCA
+# 9. Global population-weighted PCA
 # ============================================================
 
 def fit_population_weighted_pca(
@@ -705,18 +666,9 @@ def fit_population_weighted_pca(
     population_path,
     indicator_type,
 ):
-    """
-    对三种强度指标进行全球人口加权PCA。
-
-    具体步骤：
-    1. 指标转换；
-    2. 稳健截断；
-    3. 计算人口加权均值；
-    4. 计算人口加权标准差；
-    5. 对三个变量标准化；
-    6. 计算人口加权相关矩阵；
-    7. 提取第一主成分；
-    8. 将PC1载荷绝对值标准化为权重。
+    """Fit global population-weighted PCA: transform and clip indicators, calculate
+    weighted means and standard deviations, standardize variables, form the weighted
+    correlation matrix, and normalize absolute PC1 loadings as weights.
     """
 
     group_name = (
@@ -773,8 +725,8 @@ def fit_population_weighted_pca(
 
     try:
         # ====================================================
-        # 第一遍：
-        # 计算人口加权均值和标准差
+        # First pass.
+        # Calculate population-weighted means and standard deviations.
         # ====================================================
 
         for window in iter_windows(
@@ -812,7 +764,7 @@ def fit_population_weighted_pca(
             X = X[valid]
             population = population[valid]
 
-            # 截断极端值，不删除像元
+            # Clip extreme values without removing pixels.
             X = np.clip(
                 X,
                 lower,
@@ -856,7 +808,7 @@ def fit_population_weighted_pca(
             - weighted_mean ** 2
         )
 
-        # 避免浮点误差产生极小负数
+        # Guard against small negative values from floating-point error.
         weighted_variance = np.maximum(
             weighted_variance,
             0.0,
@@ -873,8 +825,8 @@ def fit_population_weighted_pca(
             )
 
         # ====================================================
-        # 第二遍：
-        # 计算标准化变量的人口加权相关矩阵
+        # Second pass.
+        # Calculate the population-weighted correlation matrix of standardized variables.
         # ====================================================
 
         covariance_sum = np.zeros(
@@ -947,20 +899,20 @@ def fit_population_weighted_pca(
 
         population_source.close()
 
-    # 强制矩阵完全对称
+    # Enforce matrix symmetry.
     correlation_matrix = (
         correlation_matrix
         + correlation_matrix.T
     ) / 2.0
 
-    # PCA特征值分解
+    # PCA eigendecomposition.
     eigenvalues, eigenvectors = (
         np.linalg.eigh(
             correlation_matrix
         )
     )
 
-    # 从大到小排列
+    # Sort in descending order.
     order = np.argsort(
         eigenvalues
     )[::-1]
@@ -968,17 +920,17 @@ def fit_population_weighted_pca(
     eigenvalues = eigenvalues[order]
     eigenvectors = eigenvectors[:, order]
 
-    # 第一主成分载荷
+    # First principal component loadings.
     pc1_loadings = (
         eigenvectors[:, 0]
     )
 
-    # PCA正负方向本身是任意的。
-    # 统一调整为总和为正。
+    # The sign of a principal component is arbitrary.
+    # Orient loadings to have a positive sum.
     if pc1_loadings.sum() < 0:
         pc1_loadings *= -1
 
-    # 将载荷绝对值归一化为权重
+    # Normalize absolute loadings to obtain weights.
     pca_weights = (
         np.abs(pc1_loadings)
         / np.abs(pc1_loadings).sum()
@@ -1029,14 +981,14 @@ def fit_population_weighted_pca(
 
 
 # ============================================================
-# 10. 输出打印
+# 10. Print results
 # ============================================================
 
 def print_pca_result(
     title,
     result,
 ):
-    """打印PCA权重和相关结果。"""
+    """Print PCA weights and diagnostics."""
 
     names = [
         "High",
@@ -1131,7 +1083,7 @@ def print_pca_result(
 
 
 # ============================================================
-# 11. 保存结果
+# 11. Save results
 # ============================================================
 
 def save_results(
@@ -1139,7 +1091,7 @@ def save_results(
     sdi_result,
     output_csv,
 ):
-    """保存可达性与SDI权重结果。"""
+    """Save accessibility and SDI weights."""
 
     intensity_names = [
         "High",
@@ -1241,7 +1193,7 @@ def save_results(
 
 
 # ============================================================
-# 12. 主程序
+# 12. Main workflow
 # ============================================================
 
 def main():
@@ -1249,14 +1201,14 @@ def main():
     print("\n开始计算全球人口加权PCA权重……")
 
     # --------------------------------------------------------
-    # 第一步：检查输入文件
+    # Step 1: check input files.
     # --------------------------------------------------------
 
     check_all_input_files()
 
 
     # --------------------------------------------------------
-    # 第二步：检查两个指标组内部网格
+    # Step 2: check grid alignment within each indicator group.
     # --------------------------------------------------------
 
     accessibility_paths = [
@@ -1283,7 +1235,7 @@ def main():
 
 
     # --------------------------------------------------------
-    # 第三步：人口分别对齐到两个参考网格
+    # Step 3: align population to each reference grid.
     # --------------------------------------------------------
 
     population_access = (
@@ -1304,7 +1256,7 @@ def main():
 
 
     # --------------------------------------------------------
-    # 第四步：可选打印网格信息
+    # Step 4: optionally print grid metadata.
     # --------------------------------------------------------
 
     print_raster_info(
@@ -1329,7 +1281,7 @@ def main():
 
 
     # --------------------------------------------------------
-    # 第五步：可达性人口加权PCA
+    # Step 5: population-weighted PCA for accessibility.
     # --------------------------------------------------------
 
     accessibility_result = (
@@ -1355,7 +1307,7 @@ def main():
 
 
     # --------------------------------------------------------
-    # 第六步：SDI人口加权PCA
+    # Step 6: population-weighted PCA for SDI.
     # --------------------------------------------------------
 
     sdi_result = (
@@ -1381,7 +1333,7 @@ def main():
 
 
     # --------------------------------------------------------
-    # 第七步：保存结果
+    # Step 7: save results.
     # --------------------------------------------------------
 
     save_results(

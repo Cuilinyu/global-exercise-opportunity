@@ -20,7 +20,7 @@ from pygam import LinearGAM, s
 warnings.filterwarnings("ignore")
 
 # =============================================================================
-# 1. 用户配置
+# 1. Configuration
 # =============================================================================
 PATH_ACCESS_DATA = r"D:\科研小组\数据\数据来源\global_national_accessibility_combined(no grass).csv"
 PATH_CSEOA = r"D:\科研小组\数据\数据来源\national_accessibility_with_CSEOA.xlsx"
@@ -49,7 +49,7 @@ SVG_DPI = 300
 HIST_BINS = 35
 FONT_FAMILY = "Arial"
 
-# 主散点 / 下方色带：Urbanization
+# Urbanization colours for the main scatter plot and lower colour bar.
 DEVELOPMENT_CMAP = mcolors.LinearSegmentedColormap.from_list(
     "development",
     [
@@ -64,7 +64,7 @@ DEVELOPMENT_CMAP = mcolors.LinearSegmentedColormap.from_list(
         "#9E1F2D",  # deep red
     ]
 )
-# 顶部 GDP 直方图：蓝 → 青 → 浅绿 → 黄 → 棕
+# Top GDP histogram: blue, cyan, light green, yellow, brown.
 GDP_CMAP = mcolors.LinearSegmentedColormap.from_list(
     "gdp_hist",
     [
@@ -92,14 +92,14 @@ SEO_CMAP = mcolors.LinearSegmentedColormap.from_list(
         "#C63D3D",  # deep red
     ]
 )
-# contribution bar 颜色（可选，但建议同步）
+# Contribution-bar colours.
 CONTRIB_COLORS = {
     "GDP per capita": "#4F7FA8",
     "Urbanization": "#E07A5F",
     "Vehicle ownership": "#6C5B7B",
 }
 # =============================================================================
-# 3. 分析定义
+# 3. Analysis definitions
 # =============================================================================
 ACCESSIBILITY_TARGETS = [
     {"column": "Composite_Accessibility", "short": "Composite",
@@ -196,7 +196,7 @@ plt.rcParams.update({
 })
 
 # =============================================================================
-# 4. SVG工具
+# 4. SVG utilities
 # =============================================================================
 def flatten_svg_groups(svg_path):
     ns = "http://www.w3.org/2000/svg"
@@ -233,7 +233,7 @@ def save_clean_svg(fig, path):
         print(f"SVG cleanup skipped: {exc}")
 
 # =============================================================================
-# 5. 输出文件夹
+# 5. Output directory
 # =============================================================================
 FIG_DIR = os.path.join(OUTPUT_DIR, "figures")
 TABLE_DIR = os.path.join(OUTPUT_DIR, "tables")
@@ -241,7 +241,7 @@ for d in [OUTPUT_DIR, FIG_DIR, TABLE_DIR]:
     os.makedirs(d, exist_ok=True)
 
 # =============================================================================
-# 6. 通用函数
+# 6. Shared utilities
 # =============================================================================
 def robust_read_csv(filepath, **kwargs):
     last_error = None
@@ -294,7 +294,7 @@ def find_column(df, keywords, exclude=()):
     return None
 
 # =============================================================================
-# 7. 数据读取
+# 7. Read data
 # =============================================================================
 def load_world_bank_2022(filepath, value_name):
     df = robust_read_csv(filepath, skiprows=4)
@@ -420,7 +420,7 @@ def load_accessibility():
         z_columns.append(z_col)
         print(f"{column}: weight={weight:.6f}, mean={log_value.mean():.6f}, SD={std:.6f}")
 
-    # 直接读取国家人口加权 CSEOA，保留原始尺度及负值。
+    # Read country-level population-weighted CSEOA directly, retaining its original scale and negative values.
     wide["Composite_Accessibility"] = load_cseoa_from_table(wide["Standard_Country"])
     target_columns.append("Composite_Accessibility")
     return wide[target_columns]
@@ -557,7 +557,7 @@ def term_statistics(gam, subset_name):
     return rows
 
 # =============================================================================
-# 9. 作图辅助
+# 9. Plotting utilities
 # =============================================================================
 def size_map(values, reference_values=None):
     values = np.asarray(values, dtype=float)
@@ -620,7 +620,7 @@ def add_gdp_vehicle_legend(ax, subset_name, vehicle_reference):
     legend.get_frame().set_alpha(0.96)
 
 # =============================================================================
-# 10. 主图
+# 10. Main figure
 # =============================================================================
 def plot_mega_panel(df, subset_name, vehicle_reference, target):
 
@@ -958,7 +958,7 @@ def plot_mega_panel(df, subset_name, vehicle_reference, target):
 
     return summary_row, current_terms, valid, contribution_rows
 # =============================================================================
-# 11. 表格输出
+# 11. Export tables
 # =============================================================================
 def save_dataframe_png(df, title, path, decimals=3):
     if df is None or df.empty:
@@ -1087,7 +1087,7 @@ def save_outputs(summary_rows, term_rows, contribution_rows, model_data_rows, ma
         print(f"Saved: {p}")
 
 # =============================================================================
-# 12. 主程序
+# 12. Main workflow
 # =============================================================================
 def main():
     print("=" * 80)

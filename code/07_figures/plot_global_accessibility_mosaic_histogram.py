@@ -11,7 +11,7 @@ import matplotlib.colors as mcolors
 
 
 # ==========================
-# 路径
+# Paths.
 # ==========================
 
 BASE_DIR = Path("/home/storageSDA1/fyz_zrh")
@@ -39,8 +39,8 @@ OUT_PDF = OUTPUT_DIR / "accessibility_class_composition.pdf"
 
 
 # ==========================
-# 颜色
-# 保持和国家分类地图一致
+# Colours.
+# Use the country-classification map colours.
 # ==========================
 
 COLOR_MAP = {
@@ -67,17 +67,17 @@ COLOR_MAP = {
 
 
 # ==========================
-# 读取数据
+# Read data.
 # ==========================
 
 df = pd.read_csv(COUNTS_CSV)
 
 
-# 只保留非0组合
+# Retain combinations with non-zero counts.
 df = df[df["count"] > 0].copy()
 
 
-# 按数量排序
+# Sort by count.
 df = df.sort_values(
     "count",
     ascending=True
@@ -85,7 +85,7 @@ df = df.sort_values(
 
 
 # ==========================
-# 绘图
+# Plot.
 # ==========================
 
 def plot_accessibility_class_composition(
@@ -93,15 +93,9 @@ def plot_accessibility_class_composition(
     out_png,
     out_pdf
 ):
-    """
-    绘制各可达性类别对应的国家数量水平柱状图。
-
-    针对多面板组合图优化：
-    - 增大文字相对于图面的比例；
-    - 统一为前面统计图的输出尺寸；
-    - 增大分类名称、横轴刻度和柱末数字；
-    - 不设置图内标题；
-    - 保留右侧数字显示空间。
+    """Plot horizontal country counts by accessibility class. Use common figure dimensions,
+    legible category/tick/count labels, no internal title and sufficient space for
+    bar-end counts for multipanel assembly.
     """
     plt.rcParams.update({
         "font.family": "Arial",
@@ -152,7 +146,7 @@ def plot_accessibility_class_composition(
 
     max_count = plot_df["count"].max()
 
-    # 柱末数字
+    # Bar-end counts.
     for bar, value in zip(
         bars,
         plot_df["count"]
@@ -168,7 +162,7 @@ def plot_accessibility_class_composition(
             color="#222222"
         )
 
-    # 横轴标题
+    # Horizontal-axis title.
     ax.set_xlabel(
         "Number of countries",
         fontsize=11.0,
@@ -178,7 +172,7 @@ def plot_accessibility_class_composition(
     ax.set_ylabel("")
     ax.set_title("")
 
-    # 刻度字号
+    # Tick-label font size.
     ax.tick_params(
         axis="x",
         labelsize=9.5,
@@ -195,23 +189,23 @@ def plot_accessibility_class_composition(
         pad=3
     )
 
-    # 边框
+    # Spines.
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
     ax.spines["left"].set_linewidth(0.9)
     ax.spines["bottom"].set_linewidth(0.9)
 
-    # 给柱末数字留空间
+    # Reserve space for bar-end counts.
     ax.set_xlim(
         0,
         max_count * 1.16
     )
 
-    # 不显示网格
+    # Hide the grid.
     ax.grid(False)
 
-    # 统一边距
+    # Use common margins.
     fig.subplots_adjust(
         left=0.22,
         right=0.985,

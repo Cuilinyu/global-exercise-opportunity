@@ -10,7 +10,7 @@ from rasterio.warp import reproject, transform_bounds
 from rasterio.windows import Window, from_bounds, transform as window_transform
 
 # ============================================================
-# 1. 路径与参数
+# 1. Paths and parameters
 # ============================================================
 
 ROOT = Path("/mnt/orico2/fyz_zrh/experience_new")
@@ -20,7 +20,7 @@ POP_TIF = ROOT / "data/population_data/population_aligned_Global_accessibility.t
 
 GDP_CSV = ROOT / "data/economy_data/GDP 数据(OSM).csv"
 GDP_YEAR = 2022
-GDP_THRESHOLD = 13845.0   # 经济意义上的 North / South 分界线
+GDP_THRESHOLD = 13845.0   # Economic classification of the Global North and Global South.
 
 OUT_DIR = ROOT / "result/urban_suburban_rural_accessibility_tables_logscale"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -66,7 +66,7 @@ REGION_ORDER = [
 
 
 # ============================================================
-# 2. GDP 南北国家分组
+# 2. Classify countries by GDP per capita
 # ============================================================
 
 def norm_name(x):
@@ -105,18 +105,13 @@ def clean_numeric(series):
 
 
 def load_gdp_groups():
-    """
-    读取 World Bank WDI 导出的 GDP per capita CSV。
-
-    该文件前4行是元数据，第5行才是真正表头：
-        Country Name, Country Code, Indicator Name, Indicator Code, 1960 ... 2025
-
-    使用 2022 年 GDP per capita (current US$)，按 13,845 美元分组：
-        North: GDP >= 13,845
-        South: GDP < 13,845
+    """Read the World Bank WDI GDP-per-capita CSV: rows 1-4 contain metadata and row 5
+    contains Country Name, Country Code, Indicator Name, Indicator Code and year columns
+    (1960 ... 2025). Classify 2022 GDP per capita (current US$) using US$13,845: North
+    >=13,845; South <13,845.
     """
 
-    # World Bank 下载文件前4行不是数据表头
+    # The first four rows of the World Bank file are metadata.
     gdp = pd.read_csv(
         GDP_CSV,
         skiprows=4,
@@ -140,8 +135,8 @@ def load_gdp_groups():
             f"当前字段：{list(gdp.columns)}"
         )
 
-    # 只保留 GDP per capita (current US$)
-    # 防止以后同一个CSV里出现别的指标
+    # Retain GDP per capita (current US$) only.
+    # Filter the indicator explicitly in case the CSV contains additional indicators.
     if "Indicator Code" in gdp.columns:
         gdp = gdp[
             gdp["Indicator Code"]
@@ -166,8 +161,8 @@ def load_gdp_groups():
         tmp["GDP"]
     )
 
-    # World Bank 的区域汇总行在这份文件里 Country Name 为空，
-    # 这里直接删除；同时删除2022年GDP缺失国家
+    # Regional aggregate rows have missing Country Name values.
+    # Exclude these rows and countries without 2022 GDP data.
     tmp["Country"] = (
         tmp["Country"]
         .astype("string")
@@ -225,7 +220,7 @@ def get_ns_group(country, gdp_groups):
 
 
 # ============================================================
-# 3. 栅格基础函数
+# 3. Raster utilities
 # ============================================================
 
 def read(src, window=None):
@@ -251,10 +246,8 @@ def check_alignment(paths):
 
 
 def clip_limits():
-    """
-    High / Medium / Low:
-    log1p -> P0.1/P99.9 clipping
-    不做 0-1 normalization。
+    """Transform high-, medium- and low-intensity accessibility using log1p and clip at
+    P0.1/P99.9; do not apply 0-1 normalization.
     """
     out = {}
 
@@ -314,9 +307,7 @@ def transform_hml(a, lo, hi):
 
 
 def transform_composite(a):
-    """
-    Composite 已是综合 score，直接使用 raw score。
-    """
+    """Use the raw composite score without further transformation."""
     out = np.full(a.shape, np.nan, dtype=np.float64)
 
     m = np.isfinite(a)
@@ -388,7 +379,7 @@ def align_mask(mask_path, ref):
 
 
 # ============================================================
-# 4. 统计容器
+# 4. Statistical accumulators
 # ============================================================
 
 def new_stat():
@@ -414,7 +405,7 @@ def add(st, x, p, m):
 
 
 # ============================================================
-# 5. 主数据收集
+# 5. Collect data
 # ============================================================
 
 def collect():
@@ -499,7 +490,7 @@ def collect():
 
             pop = read(sp, w)
 
-            # H/M/L 的基础共同有效样本
+            # Jointly valid high-, medium- and low-intensity pixels.
             base_valid = (
                 np.isfinite(arr["High"])
                 & np.isfinite(arr["Medium"])
@@ -515,7 +506,7 @@ def collect():
             if not np.any(base_valid):
                 continue
 
-            # 国家内像元去重
+            # Deduplicate pixels within each country.
             rows = np.arange(
                 int(w.row_off),
                 int(w.row_off + w.height),
@@ -650,7 +641,7 @@ def collect():
 
 
 # ============================================================
-# 6. 国家 / 大洲长表
+# 6. Country and continent long-format tables
 # ============================================================
 
 def to_long(stats, level):
@@ -860,7 +851,7 @@ def plot_table(region_long):
 
 
 # ============================================================
-# 7. North / South 汇总表
+# 7. Global North and Global South summaries
 # ============================================================
 
 def safe_mean(st):
@@ -943,7 +934,7 @@ def build_north_south_table(ns_stats):
 
     out = pd.DataFrame(rows)
 
-    # 另外生成一列，方便直接复制到你截图那类 Table 1
+    # Add a formatted column for Table 1.
     out["Mean_accessibility_North_South"] = (
         out["North_mean_accessibility"].map(
             lambda x: f"{x:.3f}" if pd.notna(x) else "NA"
@@ -986,7 +977,7 @@ def build_north_south_table(ns_stats):
 
 
 # ============================================================
-# 8. 主程序
+# 8. Main workflow
 # ============================================================
 
 def main():

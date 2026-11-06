@@ -1,26 +1,22 @@
-"""
-控制变量数据批量下载脚本
-作者: AI Assistant
-功能: 自动从World Bank和Our World in Data下载控制变量数据
-"""
+"""Download covariate data from the World Bank and Our World in Data. Author: AI Assistant."""
 
 import os
 import pandas as pd
 import requests
 import time
 
-# ====================== 配置 ======================
+# Configuration
 OUTPUT_DIR = "/home/storageSDA1/fyz_zrh/experience_new/data/control_variables"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-YEAR = "2022"  # 目标年份
+YEAR = "2022"  # Target year.
 
-# World Bank API基础URL
+# World Bank API base URL.
 WB_API_BASE = "https://api.worldbank.org/v2/country/all/indicator"
 
-# 定义要下载的变量
+# Variables to download.
 VARIABLES = {
-    # World Bank 变量
+    # World Bank indicators.
     "urbanization_rate": {
         "indicator": "SP.URB.TOTL.IN.ZS",
         "name": "Urban population (% of total)",
@@ -31,17 +27,17 @@ VARIABLES = {
         "indicator": "IS.VEH.NVEH.P3",
         "name": "Motor vehicles (per 1000 people)",
         "source": "World Bank",
-        "year": "2021",  # 可能没有2022
+        "year": "2021",  # Data for 2022 may be unavailable.
     },
     "schooling_years": {
         "indicator": "SE.XDT.TOTL.IN.ZS",
         "name": "Mean years of schooling, age 25+, total",
         "source": "World Bank",
-        "year": "2020",  # 教育数据通常滞后
+        "year": "2020",  # Education data may lag behind the target year.
     },
 }
 
-# Our World in Data 直链 (更稳定)
+# Direct Our World in Data URLs.
 OWID_URLS = {
     "urbanization_owid": {
         "url": "https://ourworldindata.org/grapher/share-of-population-urban.csv",
@@ -57,17 +53,17 @@ OWID_URLS = {
 
 
 def download_world_bank_data(var_code, var_info):
-    """从World Bank API下载数据"""
+    """Download data from the World Bank API."""
     print(f"\n📥 下载 {var_info['name']} ({var_info['source']})...")
     
     url = f"{WB_API_BASE}/{var_info['indicator']}?format=csv&date={var_info['year']}&per_page=300"
     
     try:
-        # 下载
+        # Download data.
         response = requests.get(url, timeout=60)
         
         if response.status_code == 200:
-            # 保存原始CSV
+            # Save the raw CSV.
             filename = f"wb_{var_code}_{var_info['year']}.csv"
             filepath = os.path.join(OUTPUT_DIR, filename)
             
@@ -76,13 +72,13 @@ def download_world_bank_data(var_code, var_info):
             
             print(f"   ✅ 已保存: {filename}")
             
-            # 尝试读取并显示基本信息
+            # Read and summarize the downloaded data.
             try:
-                # 跳过前几行元数据
+                # Skip metadata rows.
                 df = pd.read_csv(filepath, skiprows=3)
                 print(f"   📊 {len(df)} 个国家/地区")
                 
-                # 清理并保存处理后的版本
+                # Clean and save the processed data.
                 df_clean = df[['Country Name', 'Country Code', var_info['year'], 'Value']].dropna()
                 df_clean.columns = ['Country', 'Code', 'Year', 'Value']
                 clean_filename = f"wb_{var_code}_clean.csv"
@@ -100,7 +96,7 @@ def download_world_bank_data(var_code, var_info):
 
 
 def download_owid_data(var_code, var_info):
-    """从Our World in Data下载CSV"""
+    """Download a CSV from Our World in Data."""
     print(f"\n📥 下载 {var_info['name']}...")
     
     try:
@@ -114,7 +110,7 @@ def download_owid_data(var_code, var_info):
             
             print(f"   ✅ 已保存: {var_info['filename']}")
             
-            # 显示预览
+            # Preview data.
             df = pd.read_csv(filepath)
             print(f"   📊 形状: {df.shape}, 列: {list(df.columns)[:5]}...")
             
@@ -126,23 +122,23 @@ def download_owid_data(var_code, var_info):
 
 
 def main():
-    """主函数"""
+    """Run the workflow."""
     print("=" * 70)
     print("🌍 控制变量数据批量下载工具")
     print("=" * 70)
     print(f"\n📁 输出目录: {OUTPUT_DIR}")
     print(f"📅 目标年份: {YEAR}")
     
-    # 1. 下载World Bank数据
+    # 1. Download World Bank data
     print("\n" + "-"*50)
     print("【1/2】World Bank 数据")
     print("-"*50)
     
     for var_code, var_info in VARIABLES.items():
         download_world_bank_data(var_code, var_info)
-        time.sleep(1)  # 礼貌性延迟
+        time.sleep(1)  # Pause between requests.
     
-    # 2. 下载Our World in Data数据
+    # 2. Download Our World in Data data
     print("\n" + "-"*50)
     print("【2/2】Our World in Data 数据")
     print("-"*50)
@@ -151,7 +147,7 @@ def main():
         download_owid_data(var_code, var_info)
         time.sleep(1)
     
-    # 3. 提示手动下载数据
+    # 3. List data requiring manual download
     print("\n" + "="*70)
     print("⚠️ 需要手动下载的数据:")
     print("="*70)
@@ -189,7 +185,7 @@ def main():
     
     print(manual_data)
     
-    # 完成
+    # Complete.
     print("\n✅ 自动下载完成!")
     print(f"\n📁 所有文件位置: {OUTPUT_DIR}")
     print("\n📋 下载清单:")

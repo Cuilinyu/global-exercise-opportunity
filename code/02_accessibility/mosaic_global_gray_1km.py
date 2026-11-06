@@ -51,7 +51,7 @@ DEFAULT_PREFIX_LOW_INTENSITY = "global_no_grass_low_intensity_1km"
 DEFAULT_PREFIX_MEDIUM_INTENSITY = "global_no_grass_medium_intensity_1km"
 DEFAULT_PREFIX_HIGH_INTENSITY = "global_no_grass_high_intensity_1km"
 
-# 修改默认色带为 turbo，以匹配截图中的紫色/彩虹色渐变效果
+# Use turbo as the default colour map.
 DEFAULT_CMAP = "vivid_red" 
 DEFAULT_GAMMA = 0.6
 DEFAULT_VALUE_TRANSFORM = "none"
@@ -97,7 +97,7 @@ def get_preview_cmap(cmap_name: str):
         return LinearSegmentedColormap.from_list(
             "vivid_red",
             [
-                "#a936f1",  # 【新增/修改】 lowest valid: 亮紫色 (Bright Purple) (替换了暗灰色 #8f8f8f)
+                "#a936f1",  # Lowest valid value: bright purple, replacing #8f8f8f.
                 "#f6d58a",  # medium-low: warm yellow
                 "#fdae61",  # medium: orange
                 "#f46d43",  # medium-high: strong orange-red
@@ -106,7 +106,7 @@ def get_preview_cmap(cmap_name: str):
             ],
             N=256,
         )
-    # 对于其他标准色带（如 turbo, rainbow），直接从 matplotlib 获取
+    # Load standard colour maps (e.g. turbo, rainbow) from matplotlib.
     return cm.get_cmap(cmap_name, 256)
 
 
@@ -156,7 +156,7 @@ def load_world_boundary() -> gpd.GeoDataFrame:
     b_ll = parts_ll.bounds
     parts_ll["_w_ll"] = b_ll.maxx - b_ll.minx
     parts_ll["_h_ll"] = b_ll.maxy - b_ll.miny
-    # 计算物理面积时临时转换为等面积投影 EPSG:6933，确保面积过滤准确
+    # Use the equal-area CRS EPSG:6933 for area filtering.
     parts_ll_metric = parts_ll.to_crs("EPSG:6933")
     parts_ll["_a_m2"] = parts_ll_metric.geometry.area
     small_area_threshold_m2 = 2.5e11
@@ -341,7 +341,7 @@ def build_preview_png(color_path: Path, preview_out: Path, cmap_name: str, gamma
             data_u8[valid] = np.round(vv * 254.0 + 1.0).astype(np.uint8)
 
     try:
-        # 直接加载 EPSG:4326 边界，无需专门剔除防伪影
+        # Load EPSG:4326 boundaries directly.
         world = load_world_boundary()
     except Exception as e:
         print(f"矢量边界加载失败: {e}")
@@ -457,7 +457,7 @@ def parse_args() -> argparse.Namespace:
         help="Which intensity to process. 'all' outputs low/medium/high in one run.",
     )
     
-    # 核心修改点：默认切换到 EPSG:4326 和 度数分辨率
+    # Use EPSG:4326 with resolution in degrees.
     parser.add_argument(
         "--dst-crs",
         type=str,
@@ -557,7 +557,7 @@ def run_single_job(args: argparse.Namespace, intensity_label: str, pattern: str,
 
     print(f"找到了 {len(tif_paths)} 个切片文件 ({intensity_label}).")
     
-    # 调整了这里的输出打印，明确单位是度
+    # Report resolution in degrees.
     print(f"目标坐标系 (CRS): {args.dst_crs}")
     print(f"输出分辨率: {args.resolution} 度 (在赤道处约 1km)")
     print(f"数值转换方式: {args.value_transform}")
@@ -712,7 +712,7 @@ def run_single_job(args: argparse.Namespace, intensity_label: str, pattern: str,
             )
 
     print("正在生成全局 PNG 预览图...")
-    # 动态生成包含强度的标题，例如 "Global Accessibility 1km - Low Intensity"
+    # Include intensity in the title, e.g. "Global Accessibility 1km - Low Intensity".
     plot_title = f"Global Accessibility 1km - {intensity_label.capitalize()} Intensity"
     build_preview_png(color_out, preview_out, args.cmap, args.gamma, title=plot_title)
 

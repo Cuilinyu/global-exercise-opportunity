@@ -11,12 +11,12 @@ import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
 
-# ================= 配置区 =================
+# Configuration
 
-# 1. 渲染范围控制
-RENDER_EXTENT = [-180.0, -90.0, 180.0, 90.0]  # 全球范围测试
+# 1. Map extent
+RENDER_EXTENT = [-180.0, -90.0, 180.0, 90.0]  # Global test extent.
 
-# 2. 文件路径配置
+# 2. File paths
 PATH_HIGH = Path(
     "/home/storageSDA1/fyz_zrh/experience_new/result/"
     "UrbanRural_Deviation_Index_Global/Global_Result/"
@@ -48,9 +48,9 @@ OUT_DIR = Path(
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
-# 3. 渲染核心参数
+# 3. Rendering parameters
 # ============================================================
-# Nature Cities 统一输出参数
+# Common figure output settings.
 # ============================================================
 
 PNG_DPI = 300
@@ -82,7 +82,7 @@ BOUNDARY_COLOR = "#FFFFFF"
 BOUNDARY_LINEWIDTH = 0.20
 BOUNDARY_ALPHA = 0.75
 
-# 椭圆形地图底图
+# Elliptical map outline.
 OCEAN_COLOR = "#EEF5FA"
 LAND_COLOR = "#D9D9D9"
 COASTLINE_COLOR = "#8F8F8F"
@@ -95,10 +95,7 @@ FRAME_COLOR = "#777777"
 
 
 def get_custom_cmap(vmin, vmax):
-    """
-    新SDI配色方案（非蓝红体系）
-    紫 → 青绿 → 浅绿 → 黄 → 橙 → 棕褐
-    """
+    """Create an SDI colour map: purple, teal, light green, yellow, orange and brown."""
 
     log_min = np.log10(vmin)
     log_max = np.log10(vmax)
@@ -108,12 +105,12 @@ def get_custom_cmap(vmin, vmax):
     split_pos = np.clip(split_pos, 0.0, 1.0)
 
     colors = [
-        (0.00, "#5E3C99"),                 # 深紫（极低值）
-        (split_pos * 0.35, "#1B9E77"),    # 青绿
-        (split_pos * 0.75, "#A6D854"),    # 浅绿
-        (split_pos, "#FFD92F"),           # 1.0基准（亮黄）
-        (min(split_pos + 0.001, 1.0), "#F39C12"),  # 刚>1（橙）
-        (1.00, "#7B3F00")                 # 高值（深棕）
+        (0.00, "#5E3C99"),                 # Deep purple: very low values.
+        (split_pos * 0.35, "#1B9E77"),    # Teal.
+        (split_pos * 0.75, "#A6D854"),    # Light green.
+        (split_pos, "#FFD92F"),           # Benchmark 1.0: bright yellow.
+        (min(split_pos + 0.001, 1.0), "#F39C12"),  # Values just above 1: orange.
+        (1.00, "#7B3F00")                 # High values: dark brown.
     ]
 
     return mcolors.LinearSegmentedColormap.from_list(
@@ -122,7 +119,7 @@ def get_custom_cmap(vmin, vmax):
     )
 
 def get_window_and_transform(src, extent):
-    """根据地图范围获取栅格读取窗口。"""
+    """Return the raster window for the map extent."""
     if extent == [-180.0, -90.0, 180.0, 90.0]:
         return None, src.transform
 
@@ -161,7 +158,7 @@ def process_data_block(
     vmax: float,
     custom_cmap
 ):
-    """读取、裁剪并转换为RGBA图像。"""
+    """Read, crop and convert the raster to RGBA."""
     with rasterio.open(path) as src:
 
         if src.crs is None or not src.crs.is_geographic:
@@ -235,36 +232,22 @@ def render_map(
     vmax,
     custom_cmap
 ):
-    """
-    输出压缩型混合SVG地图。
-
-    保持矢量：
-    1. Robinson椭圆外框；
-    2. 色度条外框；
-    3. 色度条刻度线；
-    4. 色度条刻度文字；
-    5. SDI=1基准虚线。
-
-    栅格化：
-    1. 海洋和陆地底图；
-    2. SDI颜色栅格；
-    3. 国家边界；
-    4. 海岸线；
-    5. 色度条颜色渐变。
-
-    这样可以显著缩小SVG，并避免导入Visio后图层错位。
+    """Export a compact hybrid SVG. Retain the Robinson outline, colour-bar
+    outline/ticks/labels and SDI=1 reference line as vectors. Rasterize ocean, land, SDI
+    colours, country boundaries, coastlines and the colour-bar gradient to reduce file
+    size and improve Visio import.
     """
     projection = ccrs.Robinson()
     data_crs = ccrs.PlateCarree()
 
     # ========================================================
-    # 压缩参数
+    # Compression settings.
     # ========================================================
-    # 文字和边框仍为矢量，因此降低DPI不会影响文字清晰度。
-    # 150 dpi对应7.087英寸宽时约1063像素。
+    # Text and outlines remain vector elements; reducing DPI affects raster layers only.
+    # At 150 dpi, a 7.087-inch-wide image is approximately 1,063 pixels wide.
     RASTER_DPI = 150
 
-    # 确保SVG中的刻度文字保留为文字
+    # Retain SVG tick labels as text.
     plt.rcParams.update({
         "font.family": "Arial",
         "svg.fonttype": "none",
@@ -272,7 +255,7 @@ def render_map(
     })
 
     # ========================================================
-    # 建立画布
+    # Create the figure.
     # ========================================================
     fig = plt.figure(
         figsize=FIG_SIZE,
@@ -288,7 +271,7 @@ def render_map(
     )
 
     # ========================================================
-    # 地图范围
+    # Map extent.
     # ========================================================
     if RENDER_EXTENT == [
         -180.0,
@@ -304,14 +287,14 @@ def render_map(
         )
 
     # ========================================================
-    # 栅格化层级
+    # Rasterization threshold.
     # ========================================================
-    # zorder低于10的地图内容统一栅格化。
-    # 地图外框设置为20，因此外框仍为矢量。
+    # Rasterize map elements with zorder below 10.
+    # Keep the map outline at zorder 20 to retain vector output.
     ax.set_rasterization_zorder(10)
 
     # ========================================================
-    # 海洋和陆地：栅格化
+    # Rasterize ocean and land.
     # ========================================================
     ax.set_facecolor(
         OCEAN_COLOR
@@ -334,7 +317,7 @@ def render_map(
     minx, maxx, miny, maxy = extent_bounds
 
     # ========================================================
-    # SDI颜色栅格：栅格化
+    # Rasterize SDI colours.
     # ========================================================
     ax.imshow(
         rgba,
@@ -348,15 +331,15 @@ def render_map(
         transform=data_crs,
         interpolation="nearest",
 
-        # 原来为2400，文件体积很大。
-        # 1200足够用于180 mm宽论文地图。
+        # Raster sampling resolution.
+        # Use 1200 samples for the 180-mm-wide map.
         regrid_shape=1200,
 
         zorder=2
     )
 
     # ========================================================
-    # 国家边界：一并栅格化
+    # Rasterize country boundaries.
     # ========================================================
     local_boundaries = boundaries.cx[
         minx:maxx,
@@ -375,7 +358,7 @@ def render_map(
         )
 
     # ========================================================
-    # 海岸线：一并栅格化
+    # Rasterize coastlines.
     # ========================================================
     ax.coastlines(
         resolution="110m",
@@ -385,7 +368,7 @@ def render_map(
     )
 
     # ========================================================
-    # Robinson椭圆外框：保持矢量
+    # Retain the Robinson outline as a vector.
     # ========================================================
     try:
         geo_spine = ax.spines["geo"]
@@ -398,7 +381,7 @@ def render_map(
             0.8
         )
 
-        # 高于栅格化阈值
+        # Above the rasterization threshold.
         geo_spine.set_zorder(
             20
         )
@@ -410,13 +393,13 @@ def render_map(
     except KeyError:
         pass
 
-    # 不显示地图坐标刻度
+    # Hide map coordinate ticks.
     ax.set_xticks([])
     ax.set_yticks([])
     ax.set_title("")
 
     # ========================================================
-    # 色度条
+    # Colour bar.
     # ========================================================
     norm = mcolors.LogNorm(
         vmin=vmin,
@@ -440,7 +423,7 @@ def render_map(
         shrink=0.60
     )
 
-    # 不显示色度条标题
+    # Omit the colour-bar title.
     cbar.set_label("")
 
     colorbar_ticks = [
@@ -483,7 +466,7 @@ def render_map(
     )
 
     # ========================================================
-    # 色度条渐变：栅格化
+    # Rasterize the colour gradient.
     # ========================================================
     if getattr(
         cbar,
@@ -495,7 +478,7 @@ def render_map(
         )
 
     # ========================================================
-    # 色度条外框：保持矢量
+    # Retain the colour-bar outline as a vector.
     # ========================================================
     cbar.outline.set_linewidth(
         COLORBAR_LINEWIDTH
@@ -510,14 +493,14 @@ def render_map(
     )
 
     # ========================================================
-    # 色度条刻度文字：保持矢量
+    # Retain colour-bar tick labels as text.
     # ========================================================
     for label in cbar.ax.get_xticklabels():
         label.set_rasterized(
             False
         )
 
-    # 色度条刻度线保持矢量
+    # Retain colour-bar ticks as vectors.
     for tick in cbar.ax.xaxis.get_major_ticks():
         tick.tick1line.set_rasterized(
             False
@@ -527,7 +510,7 @@ def render_map(
         )
 
     # ========================================================
-    # SDI=1基准虚线：只绘制一次并保持矢量
+    # Draw the SDI=1 reference line once as a vector.
     # ========================================================
     ideal_line = cbar.ax.axvline(
         1.0,
@@ -543,7 +526,7 @@ def render_map(
     )
 
     # ========================================================
-    # 页面布局
+    # Page layout.
     # ========================================================
     fig.subplots_adjust(
         left=0.015,
@@ -553,7 +536,7 @@ def render_map(
     )
 
     # ========================================================
-    # 输出压缩SVG
+    # Save a compressed SVG.
     # ========================================================
     fig.savefig(
         out_path,
@@ -561,7 +544,7 @@ def render_map(
         facecolor="#FFFFFF",
         edgecolor="none",
 
-        # 控制SVG内部嵌入位图的实际分辨率
+        # Set the resolution of embedded raster layers.
         dpi=RASTER_DPI
     )
 

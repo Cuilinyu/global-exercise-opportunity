@@ -19,14 +19,14 @@ from matplotlib.patches import Patch
 from matplotlib.lines import Line2D
 
 # =========================================================
-# 1. 路径参数
+# 1. Paths and parameters
 # =========================================================
 INPUT_CSV = r"D:\科研小组\数据\偏离指数总图数据\continent_settlement_sdi_statistics.csv"
 
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sdi_horizontal_final")
 
 # =========================================================
-# 2. 可调参数
+# 2. Adjustable parameters
 # =========================================================
 TARGET_METRIC = "Composite"   # High / Medium / Low / Composite
 
@@ -42,33 +42,33 @@ REGION_ORDER = [
 
 SETTLEMENT_ORDER = ["Urban", "Suburban", "Rural"]
 
-# 图案：与你之前保持一致
+# Use the existing texture scheme.
 HATCHES = {
     "Urban": None,
     "Suburban": "///",
     "Rural": "xx",
 }
 
-# 右侧 mean SDI 点的 marker（可改）
+# Marker for mean SDI in the right-hand panel.
 MEAN_MARKER = "o"
 
-# 输出文件名前缀
+# Output filename prefix.
 FILE_PREFIX = "scheme1_sdi_distribution_mean"
 
 # =========================================================
-# 3. 固定配色，比较五种横向排版
-#    颜色编码的是 SDI 区间，不是 settlement type
+# 3. Compare five horizontal layouts with fixed colours
+# Colour encodes SDI interval, not settlement type.
 # =========================================================
-# 用户指定四色，按 SDI 区间从低到高；所有排版版本完全相同。
+# Use the same four colours in ascending SDI order across all layouts.
 PALETTES = {"user_fixed": {
     "lt_0_5": "#C6C6FF", "0_5_to_1_0": "#EBBCDA",
     "1_0_to_1_2": "#FFD17D", "gt_1_2": "#FF9898", "mean_dot": "#333333",
 }}
-# 仅输出某版时，例如 LAYOUT_VARIANTS = ["A_clean"]
+# Select a single layout, e.g. LAYOUT_VARIANTS = ["A_clean"].
 LAYOUT_VARIANTS = ["A_clean", "B_light_texture", "C_original_texture", "D_compact", "E_point_labels"]
 
 # =========================================================
-# 4. 全局绘图样式
+# 4. Global plot style
 # =========================================================
 plt.rcParams["font.family"] = "Arial"
 plt.rcParams["font.size"] = 9
@@ -81,7 +81,7 @@ FIG_W = 9.2
 FIG_H = 8.4
 
 # =========================================================
-# 5. 数据读取与整理
+# 5. Read and reshape data
 # =========================================================
 def load_data():
     df = pd.read_csv(INPUT_CSV)
@@ -98,9 +98,7 @@ def load_data():
 
 
 def build_distribution(df):
-    """
-    从累计比例拆分成四段互不重叠的比例
-    """
+    """Convert cumulative proportions into four mutually exclusive interval shares."""
     out = df.copy()
 
     lt05 = out["Population_share_SDI_lt_0.5_pct"].astype(float)
@@ -112,7 +110,7 @@ def build_distribution(df):
     seg4 = gt12
     seg3 = 100.0 - seg1 - seg2 - seg4   # 1.0–1.2
 
-    # 防止浮点误差
+    # Guard against floating-point error.
     seg1 = seg1.clip(lower=0)
     seg2 = seg2.clip(lower=0)
     seg3 = seg3.clip(lower=0)
@@ -127,9 +125,8 @@ def build_distribution(df):
 
 
 def create_layout_positions():
-    """
-    为 21 行（7 regions × 3 settlement）创建 y 位置，
-    每个 region 中间稍微留一点组间距
+    """Create y positions for 21 rows (7 regions × 3 settlement types), with gaps between
+    regions.
     """
     y_positions = []
     region_centers = {}
@@ -155,15 +152,14 @@ def create_layout_positions():
 
 
 # =========================================================
-# 6. 绘图函数
+# 6. Plotting functions
 # =========================================================
 def plot_one_palette(df_plot, palette_name, palette):
-    """横向 SDI 四档占比 + 均值，输出五种排版/纹理对照。
-
-    直接替换原同名函数；保留原三参数接口和数据字段。
-    依赖原全局：OUTPUT_DIR、REGION_ORDER、SETTLEMENT_ORDER、TARGET_METRIC。
-    可选 LAYOUT_VARIANTS = ['A_clean']；默认输出全部五版。
-    所有斜线均为独立矢量线段，不使用 SVG pattern / Matplotlib hatch。
+    """Plot four horizontal SDI interval shares and means in five layout/texture variants.
+    Retain the three-argument interface and data fields. Requires OUTPUT_DIR,
+    REGION_ORDER, SETTLEMENT_ORDER and TARGET_METRIC. Set LAYOUT_VARIANTS = ['A_clean']
+    for one layout; the default exports all five. Draw diagonal textures as individual
+    vector segments rather than SVG patterns or Matplotlib hatches.
     """
     from pathlib import Path
     import json
@@ -195,7 +191,7 @@ def plot_one_palette(df_plot, palette_name, palette):
         raise ValueError('Nonfinite values were not silently removed.')
     if (shares < -1e-6).any() or (means < 0).any() or not np.allclose(shares.sum(axis=1), 100, atol=1e-6, rtol=0):
         raise ValueError('Invalid class shares / mean SDI.')
-    # 再验证原始累积字段，避免上游 clip 掩盖数据错误。
+    # Recheck raw cumulative fields to detect errors hidden by clipping.
     cumulative = ['Population_share_SDI_lt_0.5_pct', 'Population_share_SDI_lt_1.0_pct', 'Population_share_SDI_gt_1.2_pct']
     if all(k in ordered.columns for k in cumulative):
         a,b,c = ordered[cumulative].to_numpy(float).T
@@ -227,7 +223,7 @@ def plot_one_palette(df_plot, palette_name, palette):
         ax.set_axisbelow(True)
 
     def legend(fig, facet=False):
-        order=[0,2,1,3]  # Matplotlib 按列排图例，显示顺序按行从低到高。
+        order=[0,2,1,3]  # Matplotlib fills legends by column; arrange display order by row from low to high.
         handles=[Patch(facecolor=colors[k],edgecolor='none',label=labels[k]) for k in order]
         fig.legend(handles=handles,ncol=2,loc='upper center',bbox_to_anchor=(.53,.995),
                    frameon=False,fontsize=5.8,handlelength=1.25,handleheight=.85,
@@ -236,7 +232,7 @@ def plot_one_palette(df_plot, palette_name, palette):
     def vector_texture(ax, y, height, settlement, strength):
         if settlement == 'Urban' or strength == 'none':
             return
-        # 原密度版保留上传函数的线宽、透明度、间距和 dx；稀疏版只改变纹理。
+        # Retain line width, opacity, spacing and dx in the dense version; change texture only in the sparse version.
         if strength == 'original':
             spacing = 3.8 if settlement == 'Suburban' else 4.6
             linewidth = .24 if settlement == 'Suburban' else .22
@@ -275,7 +271,7 @@ def plot_one_palette(df_plot, palette_name, palette):
         compact=cfg['compact']
         fig=plt.figure(figsize=np.array(cfg['size'])/25.4)
         legend(fig)
-        # 标签列 / 分布列 / 均值点列；不再设置最右侧独立数值列。
+        # Use label, distribution and mean-marker columns without a separate numeric column.
         xbar=.235 if not compact else .195
         wbar=.475 if not compact else .515
         bottom=.090 if not compact else .125
@@ -301,7 +297,7 @@ def plot_one_palette(df_plot, palette_name, palette):
         am.set_ylim(*ylim)
         if cfg.get('labels',False):
             for y,mean in zip(ys,means):
-                # 数字跟随各自数据点：通常放在左侧，近零点改放右侧。
+                # Place values beside their markers: usually left, but right for near-zero values.
                 place_left = mean >= .25
                 am.annotate(f'{mean:.2f}',xy=(mean,y),
                             xytext=(-3.3 if place_left else 3.3,0),textcoords='offset points',
@@ -309,7 +305,7 @@ def plot_one_palette(df_plot, palette_name, palette):
                             color='#444444',annotation_clip=False)
         for i,region in enumerate(region_order):
             mid=ys[3*i+1]
-            # 地区名称与城乡标签分列，不再挤在同一条 y tick 标签中。
+            # Separate region and settlement labels into distinct columns.
             yfig=fig.transFigure.inverted().transform(ax.transData.transform((0,mid)))[1]
             fig.text(.018,yfig,region.replace('North America','North\nAmerica').replace('South America','South\nAmerica'),
                      va='center',ha='left',fontsize=5.6 if compact else 6.0,
@@ -318,7 +314,7 @@ def plot_one_palette(df_plot, palette_name, palette):
                 separator=(ys[3*i+2]+ys[3*i+3])/2
                 for axes in [ax,am]:
                     axes.axhline(separator,color='#E7E7E7',lw=.4,zorder=0)
-        # 分开短表头，底部单位只出现一次，减少长轴标题与数字的冲突。
+        # Use short separate headings and show units once below to avoid label overlap.
         ax.set_title('Population share (%)',fontsize=6.2,pad=5,loc='center')
         am.set_title('Mean SDI',fontsize=6.2,pad=5)
         if compact:
@@ -362,7 +358,7 @@ def plot_one_palette(df_plot, palette_name, palette):
     print('\n'.join(paths))
     return paths
 # =========================================================
-# 7. 主程序
+# 7. Main workflow
 # =========================================================
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)

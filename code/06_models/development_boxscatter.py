@@ -8,7 +8,7 @@ import matplotlib.colors as mcolors
 
 
 # =============================================================================
-# 1. 路径
+# 1. Paths
 # =============================================================================
 
 GDP_CSV = r"D:\科研小组\数据\数据来源\GDP 数据(OSM).csv"
@@ -21,7 +21,7 @@ VEHICLE_OUTPUT = os.path.join(OUTPUT_DIR, "vehicle_histogram.svg")
 
 
 # =============================================================================
-# 2. 参数
+# 2. Parameters
 # =============================================================================
 
 TARGET_YEAR = "2022"
@@ -37,11 +37,11 @@ plt.rcParams.update({
 
 
 # =============================================================================
-# 3. 配色
+# 3. Colours
 # =============================================================================
 
-# GDP：蓝紫单色渐变
-# 重点：比上一版拉大明度差，避免后半段全部发白
+# GDP: blue-purple sequential colours.
+# Use a wider luminance range to retain contrast at high values.
 GDP_COLORS = [
     "#555FC7",
     "#6E76D7",
@@ -58,7 +58,7 @@ GDP_CMAP = mcolors.LinearSegmentedColormap.from_list(
 )
 
 
-# Vehicle：暖橙红单色渐变
+# Vehicle ownership: orange-red sequential colours.
 VEHICLE_COLORS = [
     "#9E3F35",
     "#B95343",
@@ -76,7 +76,7 @@ VEHICLE_CMAP = mcolors.LinearSegmentedColormap.from_list(
 
 
 # =============================================================================
-# 4. 数据读取
+# 4. Read data
 # =============================================================================
 
 def read_csv(path, **kwargs):
@@ -89,14 +89,14 @@ def read_csv(path, **kwargs):
 
 
 def load_gdp(path):
-    """读取 World Bank 2022 GDP，并与 development 图保持一致使用 ln(GDP)。"""
+    """Read 2022 World Bank GDP and apply ln(GDP), as in the development analysis."""
 
     df = read_csv(path, skiprows=4)
 
     if TARGET_YEAR not in df.columns:
         raise ValueError(f"Cannot find {TARGET_YEAR} in GDP file.")
 
-    # 排除 World Bank 聚合区域
+    # Exclude World Bank regional aggregates.
     region_words = [
         "world", "income", "oecd", "euro area", "european union",
         "arab world", "small states", "least developed", "ida", "ibrd",
@@ -120,7 +120,7 @@ def load_gdp(path):
 
 
 def load_vehicle(path):
-    """读取机动车拥有量。"""
+    """Read vehicle ownership data."""
 
     df = read_csv(path)
 
@@ -153,7 +153,7 @@ def load_vehicle(path):
 
 
 # =============================================================================
-# 5. 绘图
+# 5. Plot
 # =============================================================================
 
 def plot_hist(values, cmap, xlabel, output, left=None):
@@ -170,7 +170,7 @@ def plot_hist(values, cmap, xlabel, output, left=None):
         linewidth=0.55
     )
 
-    # 按 bin 中心从左到右渐变
+    # Vary colours from left to right by bin centre.
     centers = (edges[:-1] + edges[1:]) / 2
     norm = mcolors.Normalize(
         vmin=centers.min(),
@@ -220,7 +220,7 @@ def plot_hist(values, cmap, xlabel, output, left=None):
         bbox_inches="tight"
     )
 
-    # 同时输出 PNG，方便快速看效果
+    # Also save PNG previews.
     fig.savefig(
         os.path.splitext(output)[0] + ".png",
         dpi=DPI,

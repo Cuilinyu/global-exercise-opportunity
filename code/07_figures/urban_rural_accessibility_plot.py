@@ -7,40 +7,40 @@ from matplotlib.colors import to_hex, to_rgb
 from matplotlib.patches import Patch, Rectangle
 
 # =========================
-# 1. 基础设置
+# 1. Basic settings
 # =========================
-plt.rcParams['font.family'] = 'Arial'      # 如果系统没有 Arial，会自动回退
+plt.rcParams['font.family'] = 'Arial'      # Fall back to available fonts if Arial is unavailable.
 plt.rcParams['svg.fonttype'] = 'none'
 plt.rcParams['pdf.fonttype'] = 42
 plt.rcParams['axes.linewidth'] = 0.8
 
-# 输入文件路径
+# Input path.
 CSV_PATH = r"D:\科研小组\数据\偏离指数总图数据\region_accessibility_contribution_for_plot.csv"
 
-# 输出文件路径
+# Output path.
 OUTPUT_SVG = r"D:\科研小组\代码\画图\统一画图\urban_rural_accessibility\SEOA_mean_stacked_bars.svg"
 OUTPUT_PNG = r"D:\科研小组\代码\画图\统一画图\urban_rural_accessibility\SEOA_mean_stacked_bars.png"
 
-# 地区顺序
+# Region order.
 REGION_ORDER = [
     'Africa', 'Asia', 'Europe', 'North America',
     'Oceania', 'South America', 'Global'
 ]
 
-# 横轴显示名称（可压缩一点）
+# Horizontal-axis display labels.
 REGION_LABELS = [
     'Africa', 'Asia', 'Europe', 'N America',
     'Oceania', 'S America', 'Global'
 ]
 
-# 强度顺序
+# Intensity order.
 INTENSITY_ORDER = ['High', 'Medium', 'Low']
 
-# 三个区域顺序（决定堆叠顺序）
+# Settlement-type order determines stacking order.
 SETTLEMENT_ORDER = ['Urban', 'Suburban', 'Rural']
 
-# 强度用色系区分，城乡用实色深浅区分（不使用透明度）。
-# 每个色系均为：城市深色、城郊中色、乡村浅色。
+# Encode intensity by hue and settlement type by opaque colour lightness.
+# Use dark, medium and light shades for urban, suburban and rural areas.
 SETTLEMENT_COLORS = {
     'High': {
         'Urban': '#A93636', 'Suburban': '#D87575', 'Rural': '#F0BDBD'
@@ -53,8 +53,8 @@ SETTLEMENT_COLORS = {
     }
 }
 
-# ScientificColourMaps8 原始 RGB 取样；索引均按城市、城郊、乡村排列。
-# 只截取单向明度区段，不将完整发散色图用作城乡顺序色图。
+# Sample original ScientificColourMaps8 RGB values in urban/suburban/rural order.
+# Use a monotonic-lightness segment rather than a full diverging map for ordered settlement types.
 SCM_SCHEMES = {
     'A': {'High': ('berlin', [192, 224, 255]),
           'Medium': ('cork', [224, 192, 160]),
@@ -73,10 +73,10 @@ parser.add_argument('--outline', choices=['black', 'none'], default='black',
                     help='black 为 0.3 pt 黑色外框及城乡分界线')
 args = parser.parse_args()
 if args.palette == 'nature':
-    # 按 Nature 的可访问性原则设计，并非期刊指定色表。
-    # 按用户要求保留红绿蓝主题；H/M/L 标签提供不依赖色觉的冗余编码。
-    # 此自定义色表不是 Nature 官方色表，也不声称红绿组合符合其避用建议。
-    # 固定色系的深、中、浅实色，避免 SCM 跨区取样带来的粉紫、黄绿偏移。
+    # Use accessibility-oriented design principles; these are not journal-prescribed colours.
+    # Retain the requested red/green/blue theme; H/M/L labels provide redundant non-colour encoding.
+    # This custom palette is not an official Nature palette; red-green pairing does not follow its avoidance guidance.
+    # Use fixed dark/medium/light shades to avoid unwanted hue shifts across colour-map segments.
     SETTLEMENT_COLORS = {
         'High': dict(zip(SETTLEMENT_ORDER, ['#984B53', '#BD8086', '#DEC0C3'])),
         'Medium': dict(zip(SETTLEMENT_ORDER, ['#356C58', '#79A08D', '#BED1C6'])),
@@ -88,7 +88,7 @@ elif args.palette != 'previous':
     for intensity, (name, indices) in SCM_SCHEMES[args.palette].items():
         rgb = np.loadtxt(palette_root / name / f'{name}.txt')
         colors = rgb[indices]
-        # 检查实际线性 RGB 相对亮度，确保城市 < 城郊 < 乡村。
+        # Check linear-RGB relative luminance: urban < suburban < rural.
         linear = np.where(colors <= 0.04045, colors / 12.92,
                           ((colors + 0.055) / 1.055) ** 2.4)
         luminance = linear @ np.array([0.2126, 0.7152, 0.0722])
@@ -96,19 +96,19 @@ elif args.palette != 'previous':
             raise ValueError(f'{args.palette}/{intensity}: 明度顺序错误')
         SETTLEMENT_COLORS[intensity] = dict(zip(SETTLEMENT_ORDER, map(to_hex, colors)))
 
-# 所有方案均检查明度递增，使用不透明的 RGB 色值。
+# Verify increasing luminance for all palettes using opaque RGB colours.
 for intensity, shades in SETTLEMENT_COLORS.items():
     rgb = np.array([to_rgb(shades[s]) for s in SETTLEMENT_ORDER])
     linear = np.where(rgb <= 0.04045, rgb / 12.92, ((rgb + 0.055) / 1.055) ** 2.4)
     if not np.all(np.diff(linear @ np.array([0.2126, 0.7152, 0.0722])) > 0):
         raise ValueError(f'{intensity}: 城市、城郊、乡村必须由深至浅')
 
-# 分方案保存，方便并排比较。
+# Save each palette separately for comparison.
 output_stem = f'SEOA_mean_palette_{args.palette}_{args.outline}_outline'
 OUTPUT_SVG = str(Path(OUTPUT_SVG).with_stem(output_stem))
 OUTPUT_PNG = str(Path(OUTPUT_PNG).with_stem(output_stem))
 
-# 图例使用各色系的深色，以及表示城乡明度顺序的实色灰阶。
+# Use dark hue samples for intensity legends and opaque greys for settlement lightness.
 INTENSITY_COLORS = {
     intensity: colors['Urban']
     for intensity, colors in SETTLEMENT_COLORS.items()
@@ -121,29 +121,29 @@ SETTLEMENT_LEGEND_COLORS = {
 
 
 # =========================
-# 2. 读取数据
+# 2. Read data
 # =========================
 df = pd.read_csv(CSV_PATH)
 
-# 只保留 High / Medium / Low
+# Retain High/Medium/Low only.
 df = df[df['Metric'].isin(INTENSITY_ORDER)].copy()
 
-# 各城乡类别的均值；CSV 中 Urban_mean 的 U 为大写。
-# 保留堆叠形式：各段高度为均值，柱顶为三类均值之和，不是地区总体均值。
+# Settlement-specific means; Urban_mean is capitalized in the CSV.
+# Each segment is a category mean; the stacked total is their sum, not the regional mean.
 value_cols = {
     'Urban': 'Urban_mean',
     'Suburban': 'Suburban_mean',
     'Rural': 'Rural_mean'
 }
 
-# 统一排序
+# Apply a common sort order.
 df['Region'] = pd.Categorical(df['Region'], categories=REGION_ORDER, ordered=True)
 df['Metric'] = pd.Categorical(df['Metric'], categories=INTENSITY_ORDER, ordered=True)
 df = df.sort_values(['Region', 'Metric']).copy()
 
 
 # =========================
-# 3. 整理成查找字典
+# 3. Build a lookup dictionary
 # =========================
 lookup = {}
 for _, row in df.iterrows():
@@ -157,13 +157,13 @@ for _, row in df.iterrows():
 
 
 # =========================
-# 4. 开始绘图
+# 4. Plot
 # =========================
 fig, ax = plt.subplots(figsize=(183 / 25.4, 82 / 25.4), dpi=300)
 
 x_base = np.arange(len(REGION_ORDER), dtype=float)
 
-# 每个地区内部 3 根柱子的偏移
+# Offsets for the three intensity bars within each region.
 bar_offsets = {
     'High': -0.23,
     'Medium': 0.00,
@@ -172,7 +172,7 @@ bar_offsets = {
 
 bar_width = 0.18
 
-# 堆叠柱
+# Stacked bars.
 for i, region in enumerate(REGION_ORDER):
     for intensity in INTENSITY_ORDER:
         if (region, intensity) not in lookup:
@@ -200,7 +200,7 @@ for i, region in enumerate(REGION_ORDER):
                 ax.hlines(bottom, x - bar_width / 2, x + bar_width / 2,
                           colors='black', linewidth=0.3, zorder=4)
 
-        # 外框与内部边界各描一次，避免重叠描边加粗。
+        # Draw outer and internal borders once to avoid thick overlapping strokes.
         if args.outline == 'black':
             ax.add_patch(Rectangle(
                 (x - bar_width / 2, 0), bar_width, bottom,
@@ -210,19 +210,19 @@ for i, region in enumerate(REGION_ORDER):
 
 
 # =========================
-# 5. 坐标轴与样式
+# 5. Axes and styling
 # =========================
 ax.set_xticks(x_base)
 ax.set_xticklabels(REGION_LABELS, fontsize=7)
 ax.set_ylabel('Mean SEOA (stacked by settlement)', fontsize=7)
-# 强度同时用文字标识，灰度输出或色觉差异下也可读取。
+# Label intensity with text for greyscale and colour-independent interpretation.
 for i in range(len(REGION_ORDER)):
     for intensity in INTENSITY_ORDER:
         ax.text(x_base[i] + bar_offsets[intensity], -0.027, intensity[0],
                 transform=ax.get_xaxis_transform(), ha='center', va='top',
                 fontsize=5.5, color='black', clip_on=False)
 
-# 自动给一个稍微宽松的上界
+# Add headroom above the largest value.
 max_total = 0
 for region in REGION_ORDER:
     for intensity in INTENSITY_ORDER:
@@ -234,23 +234,23 @@ for region in REGION_ORDER:
 ax.set_ylim(0, max_total * 1.10)
 ax.set_xlim(-0.5, len(REGION_ORDER) - 0.5)
 
-# 网格线
+# Grid lines.
 ax.grid(False)
 ax.set_axisbelow(True)
 
-# 边框
+# Spines.
 ax.spines['top'].set_visible(False)
 ax.spines['right'].set_visible(False)
 
-# 刻度
+# Ticks.
 ax.tick_params(axis='x', labelsize=7, width=0.7, length=3, pad=15)
 ax.tick_params(axis='y', labelsize=7, width=0.7, length=3)
 
 
 # =========================
-# 6. 图例
+# 6. Legends
 # =========================
-# 图例1：强度（颜色）
+# Legend 1: intensity (hue).
 intensity_handles = [
     Patch(
         facecolor=INTENSITY_COLORS[k],
@@ -260,7 +260,7 @@ intensity_handles = [
     for k in INTENSITY_ORDER
 ]
 
-# 图例2：区域（实色深浅）
+# Legend 2: settlement type (lightness).
 settlement_handles = [
     Patch(
         facecolor=SETTLEMENT_LEGEND_COLORS[s],
@@ -301,7 +301,7 @@ ax.legend(
 
 
 # =========================
-# 7. 保存
+# 7. Save
 # =========================
 fig.subplots_adjust(left=0.075, right=0.99, bottom=0.19, top=0.89)
 plt.savefig(OUTPUT_SVG, format='svg')

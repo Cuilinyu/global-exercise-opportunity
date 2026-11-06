@@ -1,69 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Insufficient Physical Activity vs Sports Accessibility
-======================================================
-
-研究对象
---------
-因变量：
-    Prevalence of insufficient physical activity among adults aged 18+ years
-    (age-standardized estimate, both sexes, %)
-
-核心模型
---------
-Baseline GAM:
-    Physical inactivity
-        = s(Accessibility)
-        + s(Development-PC1)
-
-Continent fixed-effects GAM:
-    Physical inactivity
-        = s(Accessibility)
-        + s(Development-PC1)
-        + Continent fixed effects
-
-Development-PC1:
-    PCA[
-        log(GDP per capita),
-        Urbanization rate,
-        log(Vehicle ownership + 1)
-    ]
-
-综合可达性：
-    CSEOA 直接读取 national_accessibility_with_CSEOA.xlsx 的 Composite_Accessibility。
-
-输出
-----
-1. 4 张基础模型图：
-   - Composite / High / Medium / Low
-2. 4 张大洲固定效应图：
-   - Composite / High / Medium / Low
-3. 表格：
-   - Figure_Summary.csv / .png
-   - Model_Comparison_Table.csv / .png
-   - Continent_FE_Robustness_Table.csv / .png
-   - Development_PC1_Loadings.csv / .png
-   - Matching_Summary.csv
-   - Smooth_Term_Diagnostics.csv
-   - Residual_Diagnostics.csv
-   - Country_Residuals.csv
-   - Model_Data.csv
-4. 相关性热图：
-   - Pearson_correlation.png
-   - Spearman_correlation.png
-
-说明
-----
-1. 身体活动不足率文件当前为 2021 年 WHO 年龄标准化估计。
-2. GDP、城市化率和车辆拥有量优先读取 TARGET_SOCIO_YEAR；
-   如该年份缺失，可自动退回不晚于目标年份的最近年份。
-3. 主图风格参照预期寿命代码：
-   上方横轴直方图 + 中央 GAM 散点图 + 右侧纵轴直方图；
-   点颜色表示 Development-PC1，点形表示 GDP 组，点大小表示人口。
-4. 大洲固定效应通过哑变量线性项加入 GAM。
-5. 图中黑线是“控制 Development-PC1 和大洲固定效应后”的
-   Accessibility 平滑项偏效应曲线，并平移到因变量均值附近。
+"""Analyze insufficient physical activity among adults aged 18+ (age-standardized, both
+sexes, %). Baseline GAM: Physical inactivity = s(Accessibility) + s(Development-PC1).
+The fixed-effects GAM adds linear continent dummy terms. Development-PC1 = PCA[log(GDP
+per capita), Urbanization rate, log(Vehicle ownership + 1)]. Read composite
+accessibility from Composite_Accessibility in national_accessibility_with_CSEOA.xlsx.
+Export four baseline and four fixed-effects figures (Composite/High/Medium/Low);
+Figure_Summary, Model_Comparison_Table, Continent_FE_Robustness_Table and
+Development_PC1_Loadings as CSV/PNG; Matching_Summary.csv, Smooth_Term_Diagnostics.csv,
+Residual_Diagnostics.csv, Country_Residuals.csv and Model_Data.csv; and
+Pearson_correlation.png/Spearman_correlation.png. WHO inactivity estimates refer to
+2021. Socioeconomic data use TARGET_SOCIO_YEAR where available, otherwise the latest
+eligible earlier year. Figures combine exposure and outcome histograms with a central
+scatter plot; colour represents Development-PC1, shape GDP group and area population.
+The black curve shows the accessibility partial effect adjusted for development and, in
+fixed-effects figures, continent, shifted to the outcome mean.
 """
 
 import os
@@ -92,10 +43,10 @@ warnings.filterwarnings("ignore")
 
 
 # =============================================================================
-# 1. 用户配置区：输入/输出路径 + 关键参数（通常只需要修改这里）
+# 1. Input/output paths and key parameters
 # =============================================================================
 
-# ---------- 输入文件 ----------
+# Input files.
 PATH_ACTIVITY = (
     "D:\\科研小组\\数据\\数据来源\\insufficient physical activity data.csv"
 )
@@ -109,17 +60,17 @@ PATH_GDP = (
 PATH_URBAN = (
     "D:\\科研小组\\数据\\数据来源\\2022年城市化率.csv"
 )
-# 可填写 CSV 文件，也可填写 vehicle_data 文件夹；填写文件夹时自动寻找最可能的 CSV。
+# Accept a CSV path or a vehicle_data directory; search the directory for a suitable CSV.
 PATH_VEHICLE = (
     "D:\\科研小组\\数据\\数据来源\\2022年人均机动车拥有量.csv"
 )
 
-# ---------- 输出目录 ----------
+# Output directory.
 OUTPUT_DIR = (
     "D:\\科研小组\\代码\\画图\\统一画图\\physical_inactivity_accessibility_PC1"
 )
 
-# ---------- 年份与统计参数 ----------
+# Years and statistical parameters.
 TARGET_ACTIVITY_YEAR = 2021
 TARGET_SOCIO_YEAR = 2022
 GDP_THRESHOLDS = [4466, 13845]
@@ -127,26 +78,26 @@ MIN_SAMPLE_SIZE_OVERALL = 30
 CV_FOLDS = 5
 CV_RANDOM_STATE = 42
 
-# Development-PC1 固定定义：GDP + Urbanization + Vehicle ownership
+# Development-PC1: GDP, urbanization and vehicle ownership.
 DEVELOPMENT_PC1_VARIABLES = [
     "Log_GDP",
     "Urbanization_Rate",
     "Log_Vehicle_Ownership",
 ]
 
-# 综合空间运动机会可达性 PCA 权重（固定）
+# Fixed PCA weights for composite accessibility.
 ACCESS_WEIGHTS = {
     "High_Intensity_Sports_accessibility": 0.337002,
     "Medium_Intensity_Sports_accessibility": 0.333600,
     "Low_Intensity_Sports_accessibility": 0.329398,
 }
 
-# ---------- SVG / 版式参数：c、d、e、f 四图保持完全一致 ----------
+# Common SVG and layout settings for panels c/d/e/f.
 SVG_FIGSIZE = (7.087, 5.20)   # width, height (inch)
-TOP_H = 1.00                  # 上方横轴直方图高度权重
-MAIN_H = 4.25                 # 主曲线图高度权重
-MAIN_W = 5.60                 # 主曲线图宽度权重
-RHIST_W = 1.00                # 右侧纵轴直方图宽度权重
+TOP_H = 1.00                  # Relative height of the top exposure histogram.
+MAIN_H = 4.25                 # Relative height of the main panel.
+MAIN_W = 5.60                 # Relative width of the main panel.
+RHIST_W = 1.00                # Relative width of the right-hand outcome histogram.
 SVG_DPI = 300
 HIST_BINS = 35
 FONT_FAMILY = "Arial"
@@ -280,7 +231,7 @@ plt.rcParams.update({
     "font.family": FONT_FAMILY,
     "axes.unicode_minus": False,
     "font.size": 10,
-    "svg.fonttype": "none",  # 文字保留为可编辑文本
+    "svg.fonttype": "none",  # Retain editable text.
 })
 
 def flatten_svg_groups(svg_path):
@@ -324,7 +275,7 @@ def save_clean_svg(fig, path):
 
 
 # =============================================================================
-# 3. 通用工具
+# 3. Shared utilities
 # =============================================================================
 
 def robust_read_csv(path, **kwargs):
@@ -448,13 +399,12 @@ def choose_csv_from_path(path, preferred_keywords=()):
 
 
 # =============================================================================
-# 4. 数据读取
+# 4. Read data
 # =============================================================================
 
 def load_world_bank(path, value_name, target_year=TARGET_SOCIO_YEAR):
-    """
-    兼容 World Bank 宽表。
-    优先目标年份；如果目标年份不存在，自动使用不晚于目标年份的最近年份。
+    """Read World Bank wide-format data using the target year, or the latest available year
+    not later than it.
     """
     last_columns = None
 
@@ -521,9 +471,8 @@ def load_world_bank(path, value_name, target_year=TARGET_SOCIO_YEAR):
 
 
 def load_physical_inactivity():
-    """
-    读取 WHO 身体活动不足率数据。
-    目标：Both sexes、18+ years、年龄标准化估计、目标年份。
+    """Read WHO insufficient physical activity estimates for both sexes, ages 18+,
+    age-standardized and the target year.
     """
     df = robust_read_csv(PATH_ACTIVITY)
 
@@ -619,11 +568,8 @@ def load_gdp():
 
 
 def load_urbanization():
-    """
-    同时兼容：
-    1. World Bank 宽表；
-    2. 已整理的国家-数值表；
-    3. 长表（Country/Year/Value）。
+    """Read World Bank wide-format, processed country-value or long-format
+    Country/Year/Value data.
     """
     try:
         out = load_world_bank(
@@ -695,18 +641,9 @@ def load_urbanization():
 
 
 def load_vehicle_ownership():
-    """
-    自动识别车辆拥有量数据，并按“每个国家各自最近年份”取值。
-
-    关键修正
-    --------
-    旧版逻辑只要数据中存在 2022 年，就只保留 2022 年记录。
-    如果只有少数国家有 2022 年，就会导致最终完整样本极少。
-
-    新版逻辑：
-    1. 对每个国家分别选择不晚于 TARGET_SOCIO_YEAR 的最近年份；
-    2. 如果没有年份列，则直接使用国家级数值；
-    3. 输出每个国家实际使用的年份，便于检查。
+    """Detect vehicle-ownership data and select each country's latest year not later than
+    TARGET_SOCIO_YEAR. Use country values directly if no year column exists. Export the
+    selected year for each country.
     """
     path = choose_csv_from_path(
         PATH_VEHICLE,
@@ -715,7 +652,7 @@ def load_vehicle_ownership():
         ],
     )
 
-    # 先尝试 World Bank 宽表
+    # Try World Bank wide format first.
     try:
         df = None
         for skiprows in [4, 3, 0]:
@@ -755,7 +692,7 @@ def load_vehicle_ownership():
             work = df[[country_col] + year_cols].copy()
             work["Standard_Country"] = work[country_col].apply(standard_country)
 
-            # 每个国家从目标年向前寻找首个非空值
+            # For each country, select the latest non-null value at or before the target year.
             values = []
             years_used = []
 
@@ -809,7 +746,7 @@ def load_vehicle_ownership():
     except Exception as exc:
         print(f"车辆拥有量宽表读取失败，改用通用长表读取：{exc}")
 
-    # 通用长表/整理表
+    # Standard long-format or processed data.
     df = robust_read_csv(path)
 
     country_col = find_column(
@@ -874,7 +811,7 @@ def load_vehicle_ownership():
             work["Vehicle_Ownership_Data_Year"] <= TARGET_SOCIO_YEAR
         ].copy()
 
-        # 每个国家分别取最近年份
+        # Select the latest eligible year separately for each country.
         work = work.sort_values(
             ["Standard_Country", "Vehicle_Ownership_Data_Year"],
             ascending=[True, False],
@@ -1029,7 +966,7 @@ def load_accessibility():
             raise ValueError(f"可达性文件缺少：{col}")
         wide[f"log_{col}"] = np.log1p(pd.to_numeric(wide[col], errors="coerce"))
 
-    # CSEOA 直接取自国家人口加权结果，不再由三种强度重算。
+    # Read CSEOA from country-level population-weighted results rather than recomputing it.
     wide["Composite_Accessibility"] = load_cseoa_from_table(wide["Standard_Country"])
 
     keep_cols = [
@@ -1049,7 +986,7 @@ def load_accessibility():
 
 
 # =============================================================================
-# 5. PCA 与数据整合
+# 5. PCA and data integration
 # =============================================================================
 
 def create_development_pc1(df):
@@ -1093,7 +1030,7 @@ def create_development_pc1(df):
     scores = all_scores[:, 0]
     loadings = pca.components_[0].copy()
 
-    # 使 GDP 加载方向为正，便于解释“更高发展水平”
+    # Orient GDP loadings positively so that higher scores indicate higher development.
     ref_idx = variables.index("Log_GDP")
     if loadings[ref_idx] < 0:
         scores *= -1
@@ -1177,7 +1114,7 @@ def load_and_prepare():
     ] = np.nan
 
     # ---------------------------------------------------------------------
-    # Development-PC1 国家匹配诊断
+    # Development-PC1 country-matching diagnostics.
     # ---------------------------------------------------------------------
     print("\n" + "=" * 90)
     print("Development-PC1 国家匹配诊断")
@@ -1243,7 +1180,7 @@ def load_and_prepare():
 
 
 # =============================================================================
-# 6. GAM 模型工具
+# 6. GAM utilities
 # =============================================================================
 
 def raw_access_vector(df, access_col):
@@ -1257,9 +1194,8 @@ def raw_access_vector(df, access_col):
 
 
 def mixed_gam_terms(n_predictors, n_smooth=2, n_splines=8):
-    """
-    前 n_smooth 个变量是平滑项；
-    后面的变量是线性项，用于大洲固定效应哑变量。
+    """Use smooth terms for the first n_smooth predictors; remaining linear terms encode
+    continent fixed effects.
     """
     expr = s(0, n_splines=n_splines)
 
@@ -1471,7 +1407,7 @@ def prepare_model_data(df, access_col, include_continent_fe):
 
 
 # =============================================================================
-# 7. 绘图辅助
+# 7. Plotting utilities
 # =============================================================================
 
 def bubble_sizes(values, reference_values=None):
@@ -1608,9 +1544,8 @@ def draw_development_side_panel(
     data,
     gam,
 ):
-    """
-    右侧 Development-PC1 调整效应图：
-    散点颜色表示大洲，黑线为控制可达性和固定效应后的平滑偏效应。
+    """Plot the Development-PC1 partial effect adjusted for accessibility and fixed
+    effects; colour observations by continent.
     """
     for continent, color in CONTINENT_COLORS.items():
         mask = (
@@ -1676,10 +1611,8 @@ def draw_development_side_panel(
 
 
 def extract_continent_effects(gam, dummy_names, y):
-    """
-    提取 GAM 中大洲哑变量的线性系数及近似95%置信区间。
-
-    由于 pd.get_dummies(drop_first=True)，未显示的大洲是参考组。
+    """Extract continent dummy coefficients and approximate 95% confidence intervals. With
+    drop_first=True, the omitted continent is the reference.
     """
     if not dummy_names:
         return pd.DataFrame()
@@ -1695,8 +1628,8 @@ def extract_continent_effects(gam, dummy_names, y):
 
     rows = []
 
-    # 前两个 term 是可达性和 Development-PC1；
-    # 后续 term 对应 continent dummy。
+    # The first two terms represent accessibility and Development-PC1.
+    # Subsequent terms represent continent dummy variables.
     for offset, dummy_name in enumerate(dummy_names):
         term_idx = 2 + offset
         coef_indices = get_term_coef_indices(gam, term_idx)
@@ -1755,10 +1688,8 @@ def draw_continent_effect_panel(
     gam,
     dummy_names,
 ):
-    """
-    右侧大洲固定效应系数图。
-    横轴单位为身体活动不足率的百分点变化；
-    参考大洲由 drop_first=True 自动确定，不显示在图中。
+    """Plot continent fixed-effect coefficients in percentage points of physical
+    inactivity. The reference continent selected by drop_first=True is omitted.
     """
     effects = extract_continent_effects(
         gam,
@@ -1999,13 +1930,13 @@ def plot_mega_panel(
     }
 
 # =============================================================================
-# 8. 模型比较、固定效应与残差诊断
+# 8. Model comparison, fixed effects and residual diagnostics
 # =============================================================================
 
 def model_comparison_rows(df, access_col):
     rows = []
 
-    # 保证基础模型与 FE 模型使用完全相同样本
+    # Use identical samples for baseline and fixed-effects models.
     (
         data_fe,
         X_fe,
@@ -2310,7 +2241,7 @@ def residual_diagnostics(df, access_col):
 
 
 # =============================================================================
-# 9. 相关性热图
+# 9. Correlation heatmaps
 # =============================================================================
 
 def save_correlation_heatmap(
@@ -2431,7 +2362,7 @@ def save_correlation_heatmap(
 
 
 # =============================================================================
-# 10. 表格图片
+# 10. Table figures
 # =============================================================================
 
 def save_basic_table_png(
@@ -2507,7 +2438,7 @@ def save_basic_table_png(
 
 
 # =============================================================================
-# 11. 主程序
+# 11. Main workflow
 # =============================================================================
 
 def main():
@@ -2545,7 +2476,7 @@ def main():
     for index, access_col in enumerate(access_cols):
         short = ACCESS_SHORT_NAME[access_col]
 
-        # 基础模型图
+        # Baseline model figure.
         baseline_path = os.path.join(
             FIG_DIR,
             f"Figure_{index:02d}_{short}_Baseline.svg",
@@ -2559,7 +2490,7 @@ def main():
         if row is not None:
             figure_rows.append(row)
 
-        # 大洲固定效应图
+        # Continent fixed-effects figure.
         fe_path = os.path.join(
             FIG_DIR,
             f"Figure_{index:02d}_{short}_Continent_FE.svg",
@@ -2573,7 +2504,7 @@ def main():
         if row is not None:
             figure_rows.append(row)
 
-        # 表格
+        # Tables.
         comparison_rows.extend(
             model_comparison_rows(df, access_col)
         )
@@ -2604,7 +2535,7 @@ def main():
         country_residual_rows.extend(country_rows)
 
     # -------------------------------------------------------------------------
-    # 保存 CSV
+    # Save CSV files.
     # -------------------------------------------------------------------------
     matching_df = pd.DataFrame(matching_rows)
     pca_df = pd.DataFrame(pca_rows)
@@ -2670,7 +2601,7 @@ def main():
     )
 
     # -------------------------------------------------------------------------
-    # 表格 PNG
+    # Table PNG files.
     # -------------------------------------------------------------------------
     save_basic_table_png(
         figure_df,
@@ -2780,7 +2711,7 @@ def main():
     )
 
     # -------------------------------------------------------------------------
-    # 热图
+    # Heatmaps.
     # -------------------------------------------------------------------------
     save_correlation_heatmap(
         df,

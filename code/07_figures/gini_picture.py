@@ -11,7 +11,7 @@ import matplotlib as mpl
 
 
 # ============================================================
-# 0. 路径设置
+# 0. Paths
 # ============================================================
 
 BASE_DIR = Path("/home/storageSDA1/fyz_zrh/experience_new/result")
@@ -37,7 +37,7 @@ OUT_TABLE = OUT_DIR / "country_gini_summary_for_paper.xlsx"
 
 
 # ============================================================
-# 1. 绘图风格
+# 1. Plot style
 # ============================================================
 
 mpl.rcParams["font.family"] = "Arial"
@@ -69,7 +69,7 @@ REGION_ORDER = [
     "South America",
     "Oceania",
 ]
-# 保留原来三种强度颜色
+# Retain colours for the three intensity classes.
 COLORS = {
     "Low_Intensity_Sports": "#4DA3FF",
     "Medium_Intensity_Sports": "#66BB6A",
@@ -82,7 +82,7 @@ MARKERS = {
     "High_Intensity_Sports": "^",
 }
 
-# D图使用 7 种区域色（Nature 风格友好）
+# Seven regional colours for panel D.
 REGION_COLORS = {
     "Africa": "#4E79A7",           # blue
     "Asia": "#F28E2B",             # orange
@@ -93,10 +93,10 @@ REGION_COLORS = {
     "Oceania": "#EDC948",          # yellow
 }
 
-# Composite 单色（C图）
+# Single composite colour for panel C.
 COMPOSITE_COLOR = "#8F7CC1"
 
-# 综合基尼采用CSEOA的PCA归一化权重（高/中/低）。
+# Weight composite Gini values using normalized CSEOA PCA weights (high/medium/low).
 COMPOSITE_WEIGHTS = {
     "High_Intensity_Sports": 0.337002,
     "Medium_Intensity_Sports": 0.333600,
@@ -105,7 +105,7 @@ COMPOSITE_WEIGHTS = {
 
 
 # ============================================================
-# 2. 读取单个地区文件
+# 2. Read one regional file
 # ============================================================
 
 def read_one_gini_file(region, path):
@@ -131,7 +131,7 @@ def read_one_gini_file(region, path):
 
     df = df.dropna(subset=["国家", "设施类别", "全国基尼系数"])
 
-    # 同一国家 + 同一设施类别重复时，只保留最后一次
+    # Keep the last record for each country-facility combination.
     df = df.drop_duplicates(
         subset=["国家", "设施类别"],
         keep="last"
@@ -141,7 +141,7 @@ def read_one_gini_file(region, path):
 
 
 # ============================================================
-# 3. 合并七个地区文件
+# 3. Merge seven regional files
 # ============================================================
 
 all_df = []
@@ -156,7 +156,7 @@ if len(all_df) == 0:
 
 df = pd.concat(all_df, ignore_index=True)
 
-# 全局再去重一次，防止同一国家出现在多个地区文件中
+# Deduplicate globally to avoid countries appearing in multiple regional files.
 df = df.drop_duplicates(
     subset=["国家", "设施类别"],
     keep="last"
@@ -186,7 +186,7 @@ df = df.sort_values(["Region", "Country", "Intensity"]).reset_index(drop=True)
 
 
 # ============================================================
-# 4. 绘图辅助函数
+# 4. Plotting utilities
 # ============================================================
 
 rng = np.random.default_rng(2026)
@@ -210,14 +210,8 @@ def draw_box_scatter(
     scatter_alpha=0.32,
     label=None
 ):
-    """
-    箱型图 + 散点图。
-
-    统一风格：
-    - 散点较浅，作为背景；
-    - 箱型图颜色更实；
-    - 不显示默认离群点；
-    - 中位线和箱体边界保持清晰。
+    """Plot pale observations behind more saturated boxes. Suppress default outlier markers
+    and retain clear medians and box outlines.
     """
     vals = np.asarray(
         vals,
@@ -231,7 +225,7 @@ def draw_box_scatter(
     if len(vals) == 0:
         return
 
-    # 箱型图
+    # Box plot.
     ax.boxplot(
         vals,
         positions=[pos],
@@ -259,7 +253,7 @@ def draw_box_scatter(
         zorder=1
     )
 
-    # 散点
+    # Scatter plot.
     x = rng.normal(
         pos,
         jitter,
@@ -288,7 +282,7 @@ def q75(x):
 
 
 # ============================================================
-# 5. Fig. A：全球三种强度基尼系数分布（保留）
+# 5. Panel A: global Gini distributions by intensity
 # ============================================================
 
 fig, ax = plt.subplots(figsize=(6.8, 5.0), dpi=300)
@@ -333,7 +327,7 @@ plt.close(fig)
 
 
 # ============================================================
-# 6. Fig. B：地区异质性（保留）
+# 6. Panel B: regional heterogeneity
 # ============================================================
 
 fig, ax = plt.subplots(figsize=(10.5, 5.4), dpi=300)
@@ -398,7 +392,7 @@ plt.close(fig)
 
 
 # ============================================================
-# 7. 生成国家 composite Gini
+# 7. Generate country-level composite Gini values
 # ============================================================
 
 country_wide = (
@@ -416,7 +410,7 @@ for inten in INTENSITY_ORDER:
     if inten not in country_wide.columns:
         country_wide[inten] = np.nan
 
-# 按权重加权汇总
+# Calculate the weighted sum.
 country_wide["Composite_Gini"] = (
     country_wide["High_Intensity_Sports"] * COMPOSITE_WEIGHTS["High_Intensity_Sports"] +
     country_wide["Medium_Intensity_Sports"] * COMPOSITE_WEIGHTS["Medium_Intensity_Sports"] +
@@ -446,22 +440,16 @@ df_composite["Region"] = pd.Categorical(
 
 
 # ============================================================
-# 8. Fig. C：全球 composite Gini（改成与分图一致风格）
+# 8. Panel C: global composite Gini distribution
 # ============================================================
 
 def plot_global_composite_gini(
     dataframe,
     out_path
 ):
-    """
-    全球国家级 Composite Gini 分布：
-    散点 + 箱型图。
-
-    针对正文多面板组合图优化：
-    - 提高字体相对于图面的比例；
-    - 不显示图内标题；
-    - 缩小源画布，避免导入 Visio 后过度缩放；
-    - 保持散点较浅、箱型图突出。
+    """Plot country-level composite Gini values globally using scatter and box plots. Use a
+    compact canvas, legible text, no internal title and pale observations behind the box
+    for multipanel assembly.
     """
     fig, ax = plt.subplots(
         figsize=(4.00, 3.00),
@@ -487,7 +475,7 @@ def plot_global_composite_gini(
     )
 
     # --------------------------------------------------------
-    # 坐标轴
+    # Axes.
     # --------------------------------------------------------
     ax.set_xticks([0])
 
@@ -522,7 +510,7 @@ def plot_global_composite_gini(
     )
 
     # --------------------------------------------------------
-    # 坐标范围与网格
+    # Axis limits and grid.
     # --------------------------------------------------------
     ax.set_ylim(
         0,
@@ -539,7 +527,7 @@ def plot_global_composite_gini(
     ax.set_axisbelow(True)
 
     # --------------------------------------------------------
-    # 边框
+    # Spines.
     # --------------------------------------------------------
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -547,14 +535,14 @@ def plot_global_composite_gini(
     ax.spines["left"].set_linewidth(0.9)
     ax.spines["bottom"].set_linewidth(0.9)
 
-    # 限制横向空白，避免箱型图显得太小
+    # Reduce horizontal whitespace around the box plot.
     ax.set_xlim(
         -0.55,
         0.55
     )
 
     # --------------------------------------------------------
-    # 布局
+    # Layout.
     # --------------------------------------------------------
     fig.subplots_adjust(
         left=0.23,
@@ -579,22 +567,16 @@ plot_global_composite_gini(
     out_path=OUT_FIG_C
 )
 # ============================================================
-# 9. Fig. D：区域 composite Gini（改成与分图一致风格）
+# 9. Panel D: regional composite Gini distributions
 # ============================================================
 
 def plot_regional_composite_gini(
     dataframe,
     out_path
 ):
-    """
-    七个地区的国家级 Composite Gini 分布：
-    每个地区使用散点 + 箱型图。
-
-    针对正文多面板组合图优化：
-    - 提高地区名称、轴标题和刻度字号；
-    - 缩小源画布高度，提高字体相对比例；
-    - 保持横向宽图布局；
-    - 去除图内标题。
+    """Plot country-level composite Gini values across seven regions using scatter and box
+    plots. Use legible labels, a compact wide canvas, pale observations and no internal
+    title for multipanel assembly.
     """
     fig, ax = plt.subplots(
         figsize=(6.40, 3.00),
@@ -629,7 +611,7 @@ def plot_regional_composite_gini(
         )
 
     # --------------------------------------------------------
-    # 坐标轴
+    # Axes.
     # --------------------------------------------------------
     ax.set_xticks(
         region_positions
@@ -669,7 +651,7 @@ def plot_regional_composite_gini(
     )
 
     # --------------------------------------------------------
-    # 坐标范围和网格
+    # Axis limits and grid.
     # --------------------------------------------------------
     ax.set_ylim(
         0,
@@ -686,7 +668,7 @@ def plot_regional_composite_gini(
     ax.set_axisbelow(True)
 
     # --------------------------------------------------------
-    # 边框
+    # Spines.
     # --------------------------------------------------------
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
@@ -695,7 +677,7 @@ def plot_regional_composite_gini(
     ax.spines["bottom"].set_linewidth(0.9)
 
     # --------------------------------------------------------
-    # 布局
+    # Layout.
     # --------------------------------------------------------
     fig.subplots_adjust(
         left=0.12,
@@ -720,10 +702,10 @@ plot_regional_composite_gini(
     out_path=OUT_FIG_D
 )
 # ============================================================
-# 10. 汇总论文可用统计表
+# 10. Export manuscript summary statistics
 # ============================================================
 
-# 10.1 全球三种强度统计
+# 10.1 Global statistics by intensity
 global_by_intensity = (
     df.groupby("Intensity", observed=True)
       .agg(
@@ -741,7 +723,7 @@ global_by_intensity = (
 )
 global_by_intensity["Intensity_Label"] = global_by_intensity["Intensity"].map(INTENSITY_LABELS)
 
-# 10.2 地区 × 强度统计
+# 10.2 Region-by-intensity statistics
 region_by_intensity = (
     df.groupby(["Region", "Intensity"], observed=True)
       .agg(
@@ -759,7 +741,7 @@ region_by_intensity = (
 )
 region_by_intensity["Intensity_Label"] = region_by_intensity["Intensity"].map(INTENSITY_LABELS)
 
-# 10.3 地区整体统计，不区分强度
+# 10.3 Regional statistics pooled across intensities
 region_overall = (
     df.groupby("Region", observed=True)
       .agg(
@@ -777,10 +759,10 @@ region_overall = (
       .sort_values("Mean_Gini", ascending=False)
 )
 
-# 10.4 国家 composite 排序
+# 10.4 Country composite rankings
 top20_countries = country_wide.head(20).copy()
 
-# 10.5 每种强度最高和最低国家
+# 10.5 Highest and lowest countries for each intensity
 extreme_countries = []
 
 for inten in INTENSITY_ORDER:
@@ -812,7 +794,7 @@ for inten in INTENSITY_ORDER:
 
 extreme_countries = pd.DataFrame(extreme_countries)
 
-# 10.6 Composite 全球统计
+# 10.6 Global composite statistics
 composite_global = pd.DataFrame([{
     "N_countries": df_composite["Country"].nunique(),
     "N_records": df_composite["Composite_Gini"].count(),
@@ -825,7 +807,7 @@ composite_global = pd.DataFrame([{
     "Max_Composite_Gini": df_composite["Composite_Gini"].max(),
 }])
 
-# 10.7 Composite 分地区统计
+# 10.7 Regional composite statistics
 composite_by_region = (
     df_composite.groupby("Region", observed=True)
     .agg(
@@ -842,7 +824,7 @@ composite_by_region = (
     .reset_index()
 )
 
-# 10.8 保留四位小数
+# 10.8 Retain four decimal places
 tables = {
     "global_by_intensity": global_by_intensity,
     "region_by_intensity": region_by_intensity,
@@ -860,7 +842,7 @@ for _, table in tables.items():
 
 
 # ============================================================
-# 11. 输出 Excel 汇总表
+# 11. Export Excel summaries
 # ============================================================
 
 with pd.ExcelWriter(OUT_TABLE, engine="openpyxl") as writer:
@@ -875,7 +857,7 @@ with pd.ExcelWriter(OUT_TABLE, engine="openpyxl") as writer:
 
 
 # ============================================================
-# 12. 控制台输出
+# 12. Print results
 # ============================================================
 
 print("\n完成！本次输出四张 PNG 图和一张汇总表。")

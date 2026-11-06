@@ -1,28 +1,11 @@
 # -*- coding: utf-8 -*-
 
-"""
-CPHI sample audit
-=================
-
-正式主模型发展背景：
-
-Development-PC1 =
-PCA[log(GDP), Urbanization, Motorization]
-
-目的：
-1. 直接读取已生成的 Arithmetic / Distance CPHI。
-2. 构建三套样本：
-   A. Health_complete
-   B. Validation_complete
-   C. Formal_GAM_complete
-3. 比较不同样本下：
-   - CPHI vs Life expectancy
-   - CPHI vs Inactivity
-   - CPHI vs Obesity
-   - CPHI vs HALE
-   - CPHI vs premature NCD mortality
-4. 同时输出 Pearson r 和 Spearman rho。
-5. 检查正式 GAM complete-case 样本是否改变 CPHI 的相关结构。
+"""Audit CPHI samples using Development-PC1 = PCA[log(GDP), Urbanization, Motorization].
+Read existing arithmetic and distance-to-ideal CPHI values. Construct Health_complete,
+Validation_complete and Formal_GAM_complete samples. Compare CPHI associations with life
+expectancy, inactivity, obesity, HALE and premature NCD mortality using Pearson r and
+Spearman rho. Assess whether the formal GAM complete-case sample changes the CPHI
+correlation structure.
 """
 
 
@@ -36,7 +19,7 @@ from scipy.stats import pearsonr, spearmanr
 
 
 # =============================================================================
-# 0. 路径
+# 0. Paths
 # =============================================================================
 
 CPHI_FILE = (
@@ -91,7 +74,7 @@ os.makedirs(
 
 
 # =============================================================================
-# 1. 国家名映射
+# 1. Country-name mappings
 # =============================================================================
 
 COUNTRY_MAPPING = {
@@ -337,7 +320,7 @@ FACILITY_MAPPING = {
 
 
 # =============================================================================
-# 2. 通用函数
+# 2. Shared utilities
 # =============================================================================
 
 def robust_read_csv(
@@ -1177,7 +1160,7 @@ def load_motorization():
     )
 
     # -------------------------------------------------------------------------
-    # 用户当前文件真实结构：
+    # Input-file schema.
     #
     # Country_EN
     # Country_EN（Origin）
@@ -1228,7 +1211,7 @@ def load_motorization():
 
         )
 
-    # 首选真实文件中的指标
+    # Prefer the indicator present in the source file.
     preferred_motor_columns = [
 
         "Vehicles per 1,000 people",
@@ -1339,7 +1322,7 @@ def load_motorization():
 
     )
 
-    # Motorization 必须非负
+    # Motorization must be non-negative.
     out.loc[
         out[
             "Motorization_Rate"
@@ -1348,13 +1331,13 @@ def load_motorization():
     ] = np.nan
 
     # -------------------------------------------------------------------------
-    # 注意：
-    # 该文件虽然名为“2022”，但不同国家实际年份并不完全相同。
-    # 因此这里不强制只保留 Year == 2022，
-    # 否则会大规模损失国家。
+    # Year handling.
+    # The filename includes 2022, but observation years vary by country.
+    # Do not restrict all records to Year == 2022.
+    # A global year filter would discard many countries.
     #
-    # 如果同一国家有重复记录：
-    # 优先选择距离 DEV_YEAR 最近的年份。
+    # Resolve duplicate country records.
+    # Prefer the year closest to DEV_YEAR.
     # -------------------------------------------------------------------------
 
     if "Year" in out.columns:
@@ -1923,7 +1906,7 @@ def build_samples():
         ]
     ].copy()
 
-    # 加入外部指标
+    # Add external indicators.
     gam_sample = (
 
         gam_sample

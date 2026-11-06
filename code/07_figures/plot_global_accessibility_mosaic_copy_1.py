@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""绘制全球国家可达性标签图（椭球投影版本）"""
+"""Plot global country-level accessibility labels using an elliptical map projection."""
 
 from __future__ import annotations
 
@@ -12,11 +12,11 @@ import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Patch
 
-# ===================== 新增：Cartopy =====================
+# Cartopy imports
 import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
-# ===================== 路径配置 =====================
+# Paths
 BASE_DIR = Path("/home/storageSDA1/fyz_zrh")
 BOUNDARY_GPKG = BASE_DIR / "experience_new/data/global_country_boundaries1.gpkg"
 LABELS_CSV = BASE_DIR / "experience_new/result/accessibility_colour/global_national_accessibility_labels_by_country.csv"
@@ -26,7 +26,7 @@ OUTPUT_SVG = (
     OUTPUT_DIR
     / "global_accessibility_label_mosaic_map.svg"
 )
-# ===================== 标签顺序 =====================
+# Label order
 LABEL_ORDER = [
     "H-H-H", "H-H-M", "H-H-L",
     "H-M-H", "H-M-M", "H-M-L",
@@ -39,7 +39,7 @@ LABEL_ORDER = [
     "L-L-H", "L-L-M", "L-L-L",
 ]
 
-# ===================== 国家名清洗 =====================
+# Country-name cleaning
 COUNTRY_ALIASES = {
     "bosnia herzegovina": "bosnia and herzegovina",
     "comores": "comoros",
@@ -83,7 +83,7 @@ def normalize_name(value: str) -> str:
     text = " ".join(text.split())
     return COUNTRY_ALIASES.get(text, text)
 
-# ===================== label处理 =====================
+# Label processing
 def label_to_score(label: str) -> int:
     mapping = {"L": 0, "M": 1, "H": 2}
     return sum(mapping.get(x, 0) for x in label.split("-"))
@@ -97,7 +97,7 @@ def label_group(label: str) -> str:
     else:
         return "Class III"
 
-# ===================== 颜色映射（保持你原逻辑） =====================
+# Colour mapping
 def build_color_map():
     cmap_i = plt.get_cmap("RdPu")
     cmap_ii = plt.get_cmap("YlOrRd")
@@ -133,12 +133,9 @@ def grouped_label_order():
         out.extend(labels)
     return out
 
-# ===================== 数据读取 =====================
+# Read data
 def load_and_merge():
-    """
-    读取国家边界与国家可达性组合标签，
-    仅为地图绘制服务。
-    """
+    """Read country boundaries and accessibility-label combinations for mapping."""
     boundary = gpd.read_file(
         BOUNDARY_GPKG
     )
@@ -180,11 +177,10 @@ def load_and_merge():
     )
 
     return merged
-# ===================== 主绘图（核心修改点） =====================
+# Main figure
 def plot():
-    """
-    绘制全球国家可达性组合分类地图。
-    仅输出地图，不绘制右侧柱状图。
+    """Plot country accessibility classes globally; export the map without the companion
+    bar chart.
     """
     merged = load_and_merge()
 
@@ -202,7 +198,7 @@ def plot():
     )
 
     # ========================================================
-    # SVG文字与字体设置
+    # SVG text and font settings.
     # ========================================================
     plt.rcParams.update({
         "font.family": "sans-serif",
@@ -216,8 +212,8 @@ def plot():
     })
 
     # ========================================================
-    # 建立地图画布
-    # 与前面全球地图保持180 mm宽
+    # Create the map figure.
+    # Use 180 mm width, consistent with the other global maps.
     # ========================================================
     fig = plt.figure(
         figsize=(7.087, 3.80),
@@ -235,7 +231,7 @@ def plot():
     ax.set_global()
 
     # ========================================================
-    # 底图颜色
+    # Basemap colours.
     # ========================================================
     ocean_color = "#BFE3FF"
     land_color = "#E6E6E6"
@@ -259,7 +255,7 @@ def plot():
     )
 
     # ========================================================
-    # 国家分类填色
+    # Fill countries by accessibility class.
     # ========================================================
     for _, row in merged.iterrows():
         geometry = row.geometry
@@ -280,7 +276,7 @@ def plot():
         )
 
     # ========================================================
-    # 海岸线
+    # Coastlines.
     # ========================================================
     ax.coastlines(
         resolution="110m",
@@ -290,7 +286,7 @@ def plot():
     )
 
     # ========================================================
-    # Robinson椭球外框
+    # Robinson outline.
     # ========================================================
     try:
         ax.spines["geo"].set_edgecolor(
@@ -302,15 +298,15 @@ def plot():
     except KeyError:
         pass
 
-    # 删除标题
+    # Omit the title.
     ax.set_title("")
 
-    # 删除坐标刻度
+    # Hide coordinate ticks.
     ax.set_xticks([])
     ax.set_yticks([])
 
     # ========================================================
-    # 统一地图边距
+    # Use common map margins.
     # ========================================================
     fig.subplots_adjust(
         left=0.015,
@@ -320,7 +316,7 @@ def plot():
     )
 
     # ========================================================
-    # SVG输出
+    # Export SVG.
     # ========================================================
     fig.savefig(
         OUTPUT_SVG,

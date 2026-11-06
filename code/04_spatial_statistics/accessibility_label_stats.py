@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""按国家生成三种强度可达性标签，并统计标签数量。"""
+"""Assign country-level accessibility labels for each intensity and count label
+combinations.
+"""
 
 from __future__ import annotations
 
@@ -20,7 +22,7 @@ INTENSITY_ORDER = [
 
 
 def classify_accessibility(value: float) -> str:
-    # 归一化后 0-25%: L, 25-75%: M, 75-100%: H
+    # Normalized classes: 0-25% L, 25-75% M, 75-100% H.
     if value < 0.25:
         return "L"
     if value < 0.75:

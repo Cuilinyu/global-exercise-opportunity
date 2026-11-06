@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
 
 # ============================================================
-# 路径
+# Paths.
 # ============================================================
 
 INPUT_CSV = r"D:\科研小组\数据\数据来源\global_national_accessibility_combined(no grass).csv"
@@ -32,8 +32,8 @@ FACILITY_MAP = {
 }
 
 # ============================================================
-# 鲜艳候选色
-# 低 SEOA 深色 → 高 SEOA 浅色
+# Candidate colours.
+# Low SEOA: dark; high SEOA: light.
 # ============================================================
 
 PALETTES = {
@@ -83,7 +83,7 @@ plt.rcParams.update({
 
 
 # ============================================================
-# 数据
+# Data.
 # ============================================================
 
 def read_csv(path):
@@ -140,25 +140,13 @@ def load_data():
 
 
 # ============================================================
-# 与 development 原右侧 histogram 参数一致
+# Use the development figure's right-hand histogram settings.
 # ============================================================
 
 def plot_hist(values, colors, output, gamma=0.45):
-    """
-    右侧 SEOA 横向直方图
-    只改颜色映射，不改分箱数量和画法
-
-    参数
-    ----
-    values : array-like
-        要画直方图的数据
-    colors : list
-        颜色列表，深 -> 浅
-    output : str
-        输出 svg 路径
-    gamma : float
-        < 1 时更快变浅，浅色占比更大
-        推荐 0.45 ~ 0.65
+    """Plot a horizontal SEOA histogram using the existing bins and layout. values contains
+    observations; colors runs from dark to light; output is the SVG path. Gamma <1
+    increases the light-colour share; the suggested range is 0.45-0.65.
     """
     fig, ax = plt.subplots(figsize=(1.0, 4.25), dpi=DPI)
 
@@ -177,10 +165,10 @@ def plot_hist(values, colors, output, gamma=0.45):
         vmax=bins_y.max(),
     )
 
-    # 保持原 development 的赋色逻辑，只增加 gamma 非线性映射
+    # Retain the source colour mapping and add a gamma transformation.
     for value, patch in zip(bins_y, patches_y):
         t = norm_y(value)
-        t = t ** gamma          # 关键：gamma < 1，让颜色更快变浅
+        t = t ** gamma          # Gamma <1 shifts colours towards lighter values.
         patch.set_facecolor(cmap(t))
         patch.set_alpha(1.00)
 
@@ -210,7 +198,7 @@ def plot_hist(values, colors, output, gamma=0.45):
 
 
 # ============================================================
-# 输出
+# Output.
 # ============================================================
 
 def main():

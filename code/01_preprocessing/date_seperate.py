@@ -2,26 +2,26 @@ import os
 import geopandas as gpd
 import pandas as pd
 
-# ================== 配置区 ==================
-# 1. 边界文件根目录（下面包含各个国家文件夹）
+# Configuration
+# 1. Boundary root directory with country subdirectories
 BOUNDARIES_ROOT = r"/home/storageSDA1/fyz_zrh/experience_new/data/city_boundary/Africa/"
 
-# 2. 待拆分的合并设施文件所在目录
+# 2. Directory containing merged facility files
 SOURCE_FACILITY_DIR = r"/home/storageSDA1/fyz_zrh/experience_new/classification(no grass)/Africa(no grass)/Senegal_And_Gambia"
 
-# 3. 拆分后的保存根目录
+# 3. Output root for split files
 OUTPUT_ROOT = r"/home/storageSDA1/fyz_zrh/experience_new/classification(no grass)/Africa(no grass)"
 
-# 4. 设施类型列表
+# 4. Facility classes
 TARGET_FACILITIES = [
     "Medium_Intensity_Sports",
     "High_Intensity_Sports",
     "Low_Intensity_Sports",
 ]
 
-# 5. 指定要处理的国家列表（空列表=自动扫描边界根目录下所有国家）
-TARGET_COUNTRIES = ["Senegal","Gambia"]  # 示例：只处理这几个国家
-# 6. 缓冲距离（单位：米）
+# 5. Countries to process; an empty list scans all boundary subdirectories
+TARGET_COUNTRIES = ["Senegal","Gambia"]  # Example country subset.
+# 6. Buffer distance (m)
 BUFFER_METERS = 50
 # ===========================================
 
@@ -34,7 +34,7 @@ def find_gpkg_files(country_boundary_dir):
     return gpkg_paths
 
 def load_country_boundary(country_name, country_boundary_dir):
-    """加载并合并单个国家边界，只保留必要的列"""
+    """Load and merge one country's boundaries, retaining required columns."""
     print(f"\n▶️  处理国家: {country_name}")
     
     gpkg_files = find_gpkg_files(country_boundary_dir)
@@ -67,18 +67,18 @@ def load_country_boundary(country_name, country_boundary_dir):
         print(f"    ❌  读取失败")
         return None
 
-    # 合并并极简清洗：只保留 geometry 和 country_name
+    # Merge boundaries and retain geometry and country_name.
     combined = gpd.GeoDataFrame(pd.concat(gdf_list, ignore_index=True), crs="EPSG:4326")
     dissolved = combined.dissolve()
     
-    # 新建一个只有两列的纯净 GeoDataFrame，彻底避免列名冲突
+    # Create a two-column GeoDataFrame to avoid column-name conflicts.
     clean_boundary = gpd.GeoDataFrame(
         {'country_name': [country_name]}, 
         geometry=dissolved.geometry, 
         crs="EPSG:4326"
     )
     
-    # 拓扑修复
+    # Repair topology.
     clean_boundary["geometry"] = clean_boundary.geometry.buffer(0)
     clean_boundary = clean_boundary[clean_boundary.geometry.is_valid & ~clean_boundary.geometry.is_empty]
         
@@ -90,13 +90,13 @@ def main():
     print("设施文件拆分 - 最终修复版")
     print("="*70)
 
-    # 1. 确定国家
+    # 1. Identify countries
     countries_to_process = TARGET_COUNTRIES
     if not countries_to_process:
         countries_to_process = [d for d in os.listdir(BOUNDARIES_ROOT) if os.path.isdir(os.path.join(BOUNDARIES_ROOT, d))]
         print(f"自动扫描到 {len(countries_to_process)} 个国家")
 
-    # 2. 加载边界
+    # 2. Load boundaries
     print("\n[第一步] 加载国家边界...")
     country_boundaries = {}
     all_countries_list = []
@@ -118,7 +118,7 @@ def main():
     all_countries_gdf = gpd.GeoDataFrame(pd.concat(all_countries_list, ignore_index=True), crs="EPSG:4326")
     print(f"\n✅  成功加载 {len(country_boundaries)} 个国家")
 
-    # 3. 拆分设施
+    # 3. Split facilities
     print("\n[第二步] 拆分设施...")
     for fac_name in TARGET_FACILITIES:
         source_path = os.path.join(SOURCE_FACILITY_DIR, f"{fac_name}.geojson")
@@ -137,11 +137,11 @@ def main():
         country_results = {c: [] for c in country_boundaries.keys()}
         assigned_ids = set()
 
-        # ========== 第一轮：边界内匹配 ==========
+        # Pass 1: match within boundaries.
         print(f"\n    --- 第一轮：边界内匹配 ---")
         for country, boundary in country_boundaries.items():
             try:
-                # 只取几何列
+                # Retain geometry only.
                 boundary_geom = boundary[['geometry']]
                 clipped = gpd.sjoin(fac_gdf, boundary_geom, how="inner", predicate="intersects")
                 clipped = clipped.drop(columns=['index_right'])
@@ -154,23 +154,23 @@ def main():
             except Exception as e:
                 print(f"    ⚠️ {country} 跳过: {e}")
 
-        # ========== 第二轮：最近邻兜底 ==========
+        # Pass 2: nearest-neighbour fallback.
         unassigned_gdf = fac_gdf[~fac_gdf.index.isin(assigned_ids)].copy()
         if len(unassigned_gdf) > 0:
             print(f"\n    --- 第二轮：最近邻兜底 ({len(unassigned_gdf)} 个) ---")
             try:
-                # 1. 全部转到 Web墨卡托 (EPSG:3857) 做距离计算
+                # 1. Reproject to Web Mercator (EPSG:3857) for distance calculations
                 unassigned_proj = unassigned_gdf.to_crs("EPSG:3857")
                 countries_proj = all_countries_gdf.to_crs("EPSG:3857")
                 
-                # 2. 最近邻匹配
+                # 2. Match nearest neighbours
                 nearest_result = gpd.sjoin_nearest(unassigned_proj, countries_proj, how="left")
                 
-                # 3. 按国家分配
+                # 3. Assign features by country
                 for country in country_boundaries.keys():
                     matched_idx = nearest_result[nearest_result['country_name'] == country].index
                     if len(matched_idx) > 0:
-                        # 回原始数据取几何
+                        # Retrieve geometries from the source data.
                         nearest_for_country = unassigned_gdf.loc[matched_idx].copy()
                         country_results[country].append(nearest_for_country)
                         assigned_ids.update(matched_idx.tolist())
@@ -178,7 +178,7 @@ def main():
             except Exception as e:
                 print(f"    ❌ 兜底失败: {e}")
 
-        # ========== 保存 ==========
+        # Save results.
         print(f"\n    --- 保存文件 ---")
         final_assigned = 0
         for country, dfs_list in country_results.items():

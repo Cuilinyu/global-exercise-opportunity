@@ -11,11 +11,11 @@ import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
 
-# ================= 配置区 =================
+# Configuration
 PATH_HIGH = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_High_Intensity_Sports_accessibility.tif")
 PATH_MEDIUM = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_Medium_Intensity_Sports_accessibility.tif")
 PATH_LOW = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_Low_Intensity_Sports_accessibility.tif")
-# 使用你前面已经生成好的、与可达性栅格对齐的人口栅格
+# Use the existing population raster aligned to the accessibility grid.
 PATH_POP = Path("/home/storageSDA1/fyz_zrh/experience_new/data/population_data/population_aligned_Global_accessibility.tif")
 
 BOUNDARY_GPKG = Path("/home/storageSDA1/fyz_zrh/experience_new/data/global_country_boundaries1.gpkg")
@@ -24,12 +24,12 @@ OUT_DIR = Path("/home/storageSDA1/fyz_zrh/experience_new/result/accessibility_co
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # ============================================================
-# Nature Cities 统一输出参数
+# Common figure output settings.
 # ============================================================
 
 PNG_DPI = 300
 
-# 单张地图统一按 180 mm 宽输出
+# Export individual maps at 180 mm width.
 # 180 / 25.4 = 7.087 inch
 FIG_SIZE = (7.087, 3.80)
 
@@ -49,29 +49,29 @@ plt.rcParams.update({
 })
 
 
-# PCA 得到的综合权重（你已经拟合出的结果）
+# Fitted PCA composite weights.
 WEIGHT_HIGH = 0.337002
 WEIGHT_MEDIUM = 0.333600
 WEIGHT_LOW = 0.329398
 
-# 分块大小（用于人口加权均值/标准差计算）
+# Block size for population-weighted means and standard deviations.
 BLOCK_SIZE = 1024
 
-# 稳健截断参数（与前面权重拟合逻辑保持一致）
+# Robust clipping settings consistent with PCA fitting.
 LOWER_Q = 0.001
 UPPER_Q = 0.999
 
-# 用于估计综合图显示分位数的抽样大小
+# Sample size for estimating composite display quantiles.
 TARGET_SIZE = 1200
 
-# 全局分位节点（用于颜色映射）
+# Global quantile knots for colour mapping.
 Q_LEVELS = np.array([0.00, 0.01, 0.05, 0.15, 0.35, 0.60, 0.82, 0.94, 0.99, 1.00], dtype=np.float32)
 Q_POS = np.linspace(0, 1, len(Q_LEVELS), dtype=np.float32)
 
-# 为了保持整体“偏暖、偏生动”的视觉风格
+# Warm-colour display settings.
 DISPLAY_GAMMA = 0.55
 
-# 底图样式
+# Basemap style.
 OCEAN_COLOR = "#EEF5FA"
 LAND_COLOR = "#D9D9D9"
 COASTLINE_COLOR = "#8F8F8F"
@@ -82,12 +82,12 @@ BORDER_COLOR = "#FFFFFF"
 
 def get_blue_red_cmap():
     colors = [
-        (0.00, "#0A92F3"),  # 蓝
-        (0.18, "#4DD0E1"),  # 青
-        (0.35, "#AED581"),  # 浅绿
-        (0.53, "#FFFF00"),  # 黄
-        (0.72, "#FF9800"),  # 橙
-        (1.00, "#D32F2F")   # 红
+        (0.00, "#0A92F3"),  # Blue.
+        (0.18, "#4DD0E1"),  # Cyan.
+        (0.35, "#AED581"),  # Light green.
+        (0.53, "#FFFF00"),  # Yellow.
+        (0.72, "#FF9800"),  # Orange.
+        (1.00, "#D32F2F")   # Red.
     ]
     return mcolors.LinearSegmentedColormap.from_list("blue_red_unified", colors)
 
@@ -107,9 +107,7 @@ def load_boundaries():
 
 
 def transform_values(arr):
-    """
-    可达性按照方案一，先做 log1p 变换。
-    """
+    """Apply log1p to accessibility before further processing."""
     out = arr.astype(np.float32, copy=True)
     valid = np.isfinite(out) & (out >= 0)
     out[valid] = np.log1p(out[valid])
@@ -118,9 +116,7 @@ def transform_values(arr):
 
 
 def check_alignment(paths):
-    """
-    检查高/中/低强度以及人口栅格是否完全对齐
-    """
+    """Check exact alignment of high-, medium-, low-intensity and population rasters."""
     ref = paths[0]
     with rasterio.open(ref) as src0:
         width0 = src0.width
@@ -150,10 +146,7 @@ def iter_windows(width, height, block_size=1024):
 
 
 def read_common_block(src_high, src_med, src_low, src_pop, window):
-    """
-    读取四张栅格共同有效像元：
-    高强度、中强度、低强度、人口
-    """
+    """Read jointly valid pixels from the three intensity rasters and population raster."""
     h = src_high.read(1, window=window, masked=True).astype(np.float32)
     m = src_med.read(1, window=window, masked=True).astype(np.float32)
     l = src_low.read(1, window=window, masked=True).astype(np.float32)
@@ -184,9 +177,7 @@ def read_common_block(src_high, src_med, src_low, src_pop, window):
 
 
 def sample_transformed_values(path, target_size=1200):
-    """
-    为单个栅格抽样，用于估计每个强度的 log1p 全局分位数上下限
-    """
+    """Sample one raster to estimate global log1p quantile bounds for its intensity."""
     with rasterio.open(path) as src:
         scale = min(target_size / src.width, target_size / src.height, 1.0)
         h = max(1, int(src.height * scale))
@@ -206,9 +197,7 @@ def sample_transformed_values(path, target_size=1200):
 
 
 def build_clip_limits():
-    """
-    为高/中/低三个强度分别计算 log1p 后的稳健上下限
-    """
+    """Estimate robust log1p bounds for each of the three intensities."""
     print("估计高/中/低强度的稳健截断范围...")
     sample_high = sample_transformed_values(PATH_HIGH, TARGET_SIZE)
     sample_med = sample_transformed_values(PATH_MEDIUM, TARGET_SIZE)
@@ -235,12 +224,8 @@ def build_clip_limits():
 
 
 def compute_population_weighted_stats(clip_low, clip_high):
-    """
-    用人口权重计算三种强度的：
-    - log1p 后并经过 clip 的均值
-    - log1p 后并经过 clip 的标准差
-
-    这样与前面 PCA 权重拟合逻辑一致。
+    """Calculate population-weighted means and standard deviations after log1p
+    transformation and clipping, consistent with PCA fitting.
     """
     print("计算三种强度的全球人口加权均值和标准差...")
 
@@ -252,7 +237,7 @@ def compute_population_weighted_stats(clip_low, clip_high):
         width = src_h.width
         height = src_h.height
 
-        # 第一遍：均值
+        # First pass: means.
         total_pop = 0.0
         weighted_sum = np.zeros(3, dtype=np.float64)
         weighted_sq_sum = np.zeros(3, dtype=np.float64)
@@ -295,10 +280,8 @@ def compute_population_weighted_stats(clip_low, clip_high):
 
 
 def sample_composite_values(clip_low, clip_high, means, stds):
-    """
-    用下采样估计综合图的显示分位节点。
-    这里的综合值使用方案一：
-    Composite = 0.337002 * ZH + 0.333600 * ZM + 0.329398 * ZL
+    """Estimate display quantiles from a subsample using Composite = 0.337002 * ZH +
+    0.333600 * ZM + 0.329398 * ZL.
     """
     print("估计综合图的显示分位数节点...")
 
@@ -349,7 +332,7 @@ def sample_composite_values(clip_low, clip_high, means, stds):
 
     knots = np.quantile(values, Q_LEVELS).astype(np.float32)
 
-    # 防止相邻分位点相等
+    # Ensure adjacent quantiles are distinct.
     for i in range(1, len(knots)):
         if knots[i] <= knots[i - 1]:
             knots[i] = knots[i - 1] + np.finfo(np.float32).eps
@@ -361,13 +344,8 @@ def sample_composite_values(clip_low, clip_high, means, stds):
 
 
 def process_composite_raster(clip_low, clip_high, means, stds, display_knots):
-    """
-    生成综合总图：
-    1) 三种强度分别 log1p
-    2) 各自 clip
-    3) 各自标准化 z-score
-    4) 按 PCA 权重综合
-    5) 再做分位映射到 0~1 以用于绘图
+    """Generate composite accessibility: apply log1p, clip each intensity, calculate
+    z-scores, combine using PCA weights, then map quantiles to 0-1 for display.
     """
     print("生成综合可达性总图栅格...")
 
@@ -411,7 +389,7 @@ def process_composite_raster(clip_low, clip_high, means, stds, display_knots):
 
     norm = np.zeros(composite.shape, dtype=np.float32)
 
-    # 使用 composite 自身的分位点来做显示归一化
+    # Normalize colours using the composite's own quantiles.
     qrank = np.interp(
         composite[valid],
         display_knots,
@@ -420,7 +398,7 @@ def process_composite_raster(clip_low, clip_high, means, stds, display_knots):
         right=1.0
     )
 
-    # 保留原先“更生动、更偏暖”的视觉风格
+    # Retain the warm-colour mapping.
     norm[valid] = np.power(qrank, DISPLAY_GAMMA)
 
     return norm, valid, meta
@@ -447,16 +425,8 @@ def render_global(
     meta,
     world
 ):
-    """
-    绘制 Nature Cities 风格的全球综合可达性地图。
-
-    统一规则：
-    - Robinson 投影
-    - 不设置图内标题
-    - Arial 字体
-    - 180 mm 宽统一尺寸
-    - 色条标签 7 pt
-    - 色条刻度 6 pt
+    """Plot global composite accessibility using a Robinson projection, Arial text, no
+    internal title, 180 mm width, 7-pt colour-bar labels and 6-pt ticks.
     """
     cmap = get_blue_red_cmap()
 
@@ -486,7 +456,7 @@ def render_global(
     ax.set_global()
     ax.set_facecolor(OCEAN_COLOR)
 
-    # 海洋背景
+    # Ocean background.
     ax.add_feature(
         cfeature.OCEAN.with_scale("110m"),
         facecolor=OCEAN_COLOR,
@@ -494,7 +464,7 @@ def render_global(
         zorder=0
     )
 
-    # 陆地背景
+    # Land background.
     ax.add_feature(
         cfeature.LAND.with_scale("110m"),
         facecolor=LAND_COLOR,
@@ -502,7 +472,7 @@ def render_global(
         zorder=1
     )
 
-    # 综合可达性栅格
+    # Composite accessibility raster.
     ax.imshow(
         rgba,
         origin="upper",
@@ -513,7 +483,7 @@ def render_global(
         zorder=2
     )
 
-    # 国家边界
+    # Country boundaries.
     if world is not None:
         ax.add_geometries(
             world.geometry,
@@ -525,7 +495,7 @@ def render_global(
             zorder=3
         )
 
-    # 海岸线
+    # Coastlines.
     ax.coastlines(
         resolution="110m",
         color=COASTLINE_COLOR,
@@ -533,7 +503,7 @@ def render_global(
         zorder=4
     )
 
-    # Robinson 投影外框
+    # Robinson outline.
     try:
         ax.spines["geo"].set_edgecolor(
             FRAME_COLOR
@@ -542,10 +512,10 @@ def render_global(
     except KeyError:
         pass
 
-    # 不设置 ax.set_title()
+    # Omit the internal title.
 
     # --------------------------------------------------------
-    # 色度条
+    # Colour bar.
     # --------------------------------------------------------
     sm = plt.cm.ScalarMappable(
         cmap=cmap,
@@ -603,7 +573,7 @@ def render_global(
         COLORBAR_LINEWIDTH
     )
 
-    # 删除标题后，地图向上扩展
+    # Expand the map upwards without an internal title.
     fig.subplots_adjust(
         left=0.015,
         right=0.985,
@@ -637,7 +607,7 @@ def main():
                 f"文件不存在：{path}"
             )
 
-    # 检查高、中、低强度以及人口栅格是否对齐
+    # Check alignment of high-, medium-, low-intensity and population rasters.
     check_alignment([
         PATH_HIGH,
         PATH_MEDIUM,
@@ -654,16 +624,16 @@ def main():
         )
         world = None
 
-    # 1. 估计三种强度各自的稳健截断范围
+    # 1. Estimate robust clipping bounds for each intensity
     clip_low, clip_high = build_clip_limits()
 
-    # 2. 计算人口加权均值和标准差
+    # 2. Calculate population-weighted means and standard deviations
     means, stds = compute_population_weighted_stats(
         clip_low,
         clip_high
     )
 
-    # 3. 估计综合可达性的显示分位节点
+    # 3. Estimate composite accessibility display quantiles
     display_knots = sample_composite_values(
         clip_low,
         clip_high,
@@ -671,7 +641,7 @@ def main():
         stds
     )
 
-    # 4. 生成综合可达性栅格
+    # 4. Generate the composite accessibility raster
     norm, mask, meta = process_composite_raster(
         clip_low,
         clip_high,
@@ -685,7 +655,7 @@ def main():
         / "Global_Composite_Accessibility.png"
     )
 
-    # 5. 渲染，不再传入标题
+    # 5. Render without an internal title
     render_global(
         data_norm=norm,
         valid_mask=mask,

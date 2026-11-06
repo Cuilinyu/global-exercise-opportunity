@@ -13,10 +13,10 @@ import warnings
 
 warnings.filterwarnings("ignore")
 
-# ================= 1. 文件路径配置 =================
+# 1. File paths
 VIIRS_GLOBAL_PATH = r"/mnt/orico2/fyz_zrh/experience_new/data/LongNTL_2022.tif"
 
-# 🚨 请着重检查下面这个路径！你确定城市小 TIF 都在这个里面吗？
+# Verify that this directory contains the city-level TIF files.
 INPUT_ROOT_DIR = r"/mnt/orico2/fyz_zrh/experience_new/result/Population accessibility_gray_new(no grass)/Global(no grass)/Europe/Turkey"
 OUTPUT_ROOT_DIR = r"/mnt/orico2/fyz_zrh/experience_new/result/Output_UrbanRural_Accessibility/Europe/Turkey"
 
@@ -26,7 +26,7 @@ INTENSITIES = [
     "Low_Intensity_Sports_accessibility.tif"
 ]
 
-# ================= 2. 核心算法参数 =================
+# 2. Algorithm parameters
 CONFIG = {
     "min_light_threshold": 0.1,
     "max_light_threshold": 500,
@@ -36,7 +36,7 @@ CONFIG = {
     "out_nodata_value": 255
 }
 
-# ================= 3. 内存优化版：窗口读取全球灯光数据 =================
+# 3. Read global night-time lights in windows to limit memory use
 def read_viirs_area(global_viirs_src, target_bounds, target_crs):
     src_crs = global_viirs_src.crs
     dst_crs = target_crs
@@ -59,7 +59,7 @@ def read_viirs_area(global_viirs_src, target_bounds, target_crs):
     
     return viirs_data, viirs_window_transform, src_crs
 
-# ================= 4. 对齐到目标 TIF =================
+# 4. Align to the target TIF
 def align_viirs_to_target(viirs_data, viirs_transform, viirs_crs, target_src):
     viirs_aligned = np.empty((target_src.height, target_src.width), dtype=np.float32)
     reproject(
@@ -78,7 +78,7 @@ def align_viirs_to_target(viirs_data, viirs_transform, viirs_crs, target_src):
     viirs_aligned = np.maximum(viirs_aligned, 0.0)
     return viirs_aligned
 
-# ================= 5. 对数 OTSU 分类 =================
+# 5. Log-scale OTSU classification
 def classify_urban_rural_otsu(viirs_array, city_name="", intensity_name=""):
     classified = np.ones_like(viirs_array, dtype=np.uint8)
     n_total = viirs_array.size
@@ -110,9 +110,9 @@ def classify_urban_rural_otsu(viirs_array, city_name="", intensity_name=""):
     
     return classified
 
-# ================= 6. 全球主循环流程 =================
+# 6. Global processing loop
 def process_city_files():
-    # 🚨 第一重防线：检查输入路径是否存在
+    # Check that the input path exists.
     if not os.path.exists(INPUT_ROOT_DIR):
         print(f"\n❌ 致命错误：输入路径不存在！\n请检查这个路径是不是写错了：\n{INPUT_ROOT_DIR}\n")
         return
@@ -120,12 +120,12 @@ def process_city_files():
     if not os.path.exists(OUTPUT_ROOT_DIR):
         os.makedirs(OUTPUT_ROOT_DIR)
 
-    # 🚨 第二重防线：扫描文件数量
+    # Check the number of input files.
     print(f"🔎 正在扫描文件夹：{INPUT_ROOT_DIR} ...")
     total_files_to_process = 0
     for root, dirs, files in os.walk(INPUT_ROOT_DIR):
         for intensity_file in INTENSITIES:
-            # 使用 endswith 防止因为前缀不同导致跳过
+            # Match filename suffixes to allow different prefixes.
             if any(f.endswith(intensity_file) for f in files):
                 total_files_to_process += 1
                 
@@ -142,7 +142,7 @@ def process_city_files():
         
         for root, dirs, files in os.walk(INPUT_ROOT_DIR):
             for intensity_file in INTENSITIES:
-                # 动态获取真实的文件名（允许有前缀）
+                # Find the actual filename, allowing prefixes.
                 target_filename = next((f for f in files if f.endswith(intensity_file)), None)
                 if not target_filename:
                     continue
@@ -173,7 +173,7 @@ def process_city_files():
                             nodata_mask = (acc_data == acc_nodata) | np.isnan(acc_data) | (acc_data < 0)
                             out_data[nodata_mask] = out_nodata_value
                         
-                        # 🌟 最原始、最正确的 meta 拷贝逻辑
+                        # Copy source raster metadata.
                         meta = target_src.meta.copy()
                         meta.update(
                             dtype=rasterio.uint8,

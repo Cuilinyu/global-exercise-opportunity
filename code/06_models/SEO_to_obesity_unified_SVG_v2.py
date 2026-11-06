@@ -1,36 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Obesity vs Accessibility
-========================
-按用户最新要求改写：
-
-1. 输出风格保持与当前 CVD 版式一致。
-2. Development-PC1 统一为 GDP + Urbanization + Vehicle ownership。
-3. 主图点大小仍表示车辆拥有量，仅用于可视化。
-4. 右侧改为两个调整效应图：
-   - Adjusted Effect: Vehicle Ownership
-   - Adjusted Effect: Development-PC1
-5. 其余输出结构保持不变：
-   - 13 张图：1 张综合总图 + 3 张单类总图 + 9 张 GDP 分组图
-   - Figure_Summary.csv / .png
-   - Independent_Contribution_Table.csv / .png
-   - Collinearity_Check.csv
-   - Collinearity_Pairwise_Table.png
-   - Collinearity_VIF_Table.svg
-   - Development_PC1_Loadings.csv
-   - Model_Data.csv
-   - Analysis_Summary.csv
-
-模型：
-    log(Obesity rate)
-        = s(Accessibility)
-        + s(Development-PC1)
-
-Development-PC1 = PCA[log(GDP per capita), Urbanization rate, log(Vehicle ownership + 1)]
-
-Vehicle ownership:
-    Log_Vehicle_Ownership = log1p(Motor_Vehicles_Per_1000)
+"""Analyze obesity-accessibility associations. Model: log(Obesity rate) = s(Accessibility)
++ s(Development-PC1), where Development-PC1 = PCA[log(GDP per capita), Urbanization
+rate, log(Vehicle ownership + 1)] and Log_Vehicle_Ownership =
+log1p(Motor_Vehicles_Per_1000). Marker area represents vehicle ownership for display.
+Use the common CVD layout. Export all-country and GDP-group figures,
+Figure_Summary.csv/.png, Independent_Contribution_Table.csv/.png,
+Collinearity_Check.csv, Collinearity_Pairwise_Table.png, Collinearity_VIF_Table.svg,
+Development_PC1_Loadings.csv, Model_Data.csv and Analysis_Summary.csv. See the plotting
+function for the current panel arrangement.
 """
 
 import os
@@ -59,10 +37,10 @@ warnings.filterwarnings("ignore")
 
 
 # =============================================================================
-# 1. 用户配置区：输入/输出路径 + 关键参数（通常只需要修改这里）
+# 1. Input/output paths and key parameters
 # =============================================================================
 
-# ---------- 输入文件 ----------
+# Input files.
 PATH_OBESITY = "D:\\科研小组\\数据\\数据来源\\obesity_data.csv"
 PATH_ACCESS = (
     "D:\\科研小组\\数据\\数据来源\\global_national_accessibility_combined(no grass).csv"
@@ -77,12 +55,12 @@ PATH_URBAN = (
 PATH_VEHICLE = (
     "D:\\科研小组\\数据\\数据来源\\2022年人均机动车拥有量.csv"
 )
-# Nutrition 仅用于敏感性分析，不进入主 Development-PC1
+# Nutrition is a sensitivity covariate only; exclude it from the primary Development-PC1.
 PATH_UNDERNOURISHMENT = (
     "D:\\科研小组\\数据\\数据来源\\2022年营养不足率.csv"
 )
 
-# ---------- 输出目录 ----------
+# Output directory.
 OUTPUT_DIR = (
     "D:\\科研小组\\代码\\画图\\统一画图\\obesity_unified_PC1_nutrition_sensitivity"
 )
@@ -91,7 +69,7 @@ TABLE_DIR = os.path.join(OUTPUT_DIR, "tables")
 for directory in [OUTPUT_DIR, FIG_DIR, TABLE_DIR]:
     os.makedirs(directory, exist_ok=True)
 
-# ---------- 年份 / 分组 / 统计参数 ----------
+# Years, groups and statistical parameters.
 TARGET_YEAR = 2022
 TARGET_GENDER = "Both sexes"
 MIN_SAMPLE_SIZE_OVERALL = 30
@@ -229,7 +207,7 @@ REGION_KEYWORDS = [
 ]
 
 
-# ---------- SVG / 版式参数：与 c、d、e、f 四图完全一致 ----------
+# SVG and layout settings shared with panels c/d/e/f.
 SVG_FIGSIZE = (7.087, 5.20)
 TOP_H = 1.00
 MAIN_H = 4.25
@@ -247,11 +225,11 @@ plt.rcParams.update({
 })
 
 # =============================================================================
-# 3. 通用工具
+# 3. Shared utilities
 # =============================================================================
 
 def flatten_svg_groups(svg_path):
-    """尽量取消不必要的 SVG 分组；文字、裁剪和变换组保留。"""
+    """Remove redundant SVG groups while retaining text, clipping and transforms."""
     ns = "http://www.w3.org/2000/svg"
     ET.register_namespace("", ns)
     q = f"{{{ns}}}"
@@ -347,7 +325,7 @@ def find_column(df, keywords, exclude=()):
 
 
 # =============================================================================
-# 4. 数据读取
+# 4. Read data
 # =============================================================================
 
 def load_obesity():
@@ -607,7 +585,7 @@ def load_accessibility():
     wide.columns.name = None
     wide["Continent"] = wide["Continent"].fillna("Unknown")
 
-    # CSEOA 直接取自国家人口加权结果，不再由三种强度重算。
+    # Read CSEOA from country-level population-weighted results rather than recomputing it.
     wide["Composite_Accessibility"] = load_cseoa_from_table(wide["Standard_Country"])
 
     return wide[
@@ -623,13 +601,12 @@ def load_accessibility():
 
 
 # =============================================================================
-# 5. PCA 与整合
+# 5. PCA and data integration
 # =============================================================================
 
 def create_development_pc1(df):
-    """主模型 Development-PC1 = PCA[log(GDP), Urbanization, log(Vehicle+1)].
-
-    Undernourishment/Nutrition 不进入 PC1，仅用于肥胖率敏感性分析。
+    """Development-PC1 = PCA[log(GDP), Urbanization, log(Vehicle+1)].
+    Undernourishment/Nutrition is used only in obesity sensitivity analyses.
     """
     out = df.copy()
     out["Log_GDP"] = np.where(
@@ -759,7 +736,7 @@ def load_and_prepare():
 
 
 # =============================================================================
-# 6. 建模工具
+# 6. Modelling utilities
 # =============================================================================
 
 def raw_access_vector(df, access_col):
@@ -834,7 +811,7 @@ def partial_curve(gam, term, y):
 
 
 # =============================================================================
-# 7. 新增统计诊断工具：不修改任何图片输出，仅额外输出表格
+# 7. Export additional diagnostic tables
 # =============================================================================
 
 def safe_float(value):
@@ -852,7 +829,7 @@ def subset_min_n(subset_name):
 
 
 def build_model_arrays(df, access_col):
-    """构造和 plot_mega_panel() 完全一致的建模数据。"""
+    """Construct model data consistent with plot_mega_panel()."""
     required = [
         "Target_Y",
         access_col,
@@ -938,11 +915,9 @@ def get_gam_p_value(gam, term_idx):
 
 
 def get_term_coef_indices(gam, term_idx):
-    """
-    稳健提取 pyGAM 某个 term 对应的系数下标。
-    旧版代码用 gam.terms[term_idx].get_coef_indices()，在部分 pyGAM 版本中会失败，
-    从而导致 EDF 输出为 NaN。这里优先用 TermList.get_coef_indices(term_idx)，
-    失败时再用每个 term 的 n_coefs 累计。
+    """Get coefficient indices for a pyGAM term using TermList.get_coef_indices(term_idx);
+    if unavailable, accumulate term n_coefs. This supports EDF extraction across pyGAM
+    versions.
     """
     try:
         return list(gam.terms.get_coef_indices(term_idx))
@@ -1079,7 +1054,7 @@ def curve_shape_from_derivative(x, y_curve):
     if not np.isfinite(effect_range) or not np.isfinite(x_range) or x_range <= 0:
         return "unknown", np.nan, np.nan, np.nan
 
-    # 曲线效应很小则判定为近似平坦，避免把轻微波动过度解释为阈值。
+    # Treat negligible curve variation as approximately flat rather than interpreting it as a threshold.
     if effect_range < 0.05:
         left_slope = float(np.nanmean(derivative[: max(3, len(derivative) // 4)]))
         right_slope = float(np.nanmean(derivative[-max(3, len(derivative) // 4):]))
@@ -1138,7 +1113,7 @@ def turning_point_row(data, access_col, subset_name):
     elif shape == "U-shaped":
         idx = int(np.nanargmin(curve_y))
     else:
-        # 即使形态不是明确 U/倒 U，也保存最大值点，便于人工判断。
+        # Save the maximum even when the curve is not clearly U-shaped or inverted-U-shaped.
         idx = int(np.nanargmax(curve_y))
 
     tp_x = float(curve_x[idx])
@@ -1447,7 +1422,9 @@ def bootstrap_turning_point_rows(data, access_col, subset_name):
 
 
 def mixed_gam_terms(n_predictors, n_smooth=2, n_splines=8):
-    """前 n_smooth 个变量用平滑项，后面的 dummy 变量用线性项。"""
+    """Use smooth terms for the first n_smooth variables and linear terms for subsequent
+    dummy variables.
+    """
     expr = s(0, n_splines=n_splines)
     for i in range(1, min(n_smooth, n_predictors)):
         expr += s(i, n_splines=n_splines)
@@ -1513,10 +1490,8 @@ def curve_summary_for_model(gam, y, x_access, term=0):
 
 
 def regional_fe_robustness_rows(data, access_col, subset_name):
-    """
-    Continent fixed-effect 稳健性分析：
-    基准模型：s(Accessibility)+s(Development-PC1)
-    稳健模型：基准模型 + continent dummies（线性固定效应，不改任何图片）。
+    """Compare the baseline s(Accessibility)+s(Development-PC1) model with a model adding
+    linear continent dummy terms; export robustness tables.
     """
     rows = []
     min_n = subset_min_n(subset_name)
@@ -1630,7 +1605,7 @@ def compute_extended_diagnostics(df, all_access_cols, gdp_groups):
                 bootstrap_rows.extend(bootstrap_turning_point_rows(subset_df, access_col, subset_name))
                 regional_fe_rows.extend(regional_fe_robustness_rows(subset_df, access_col, subset_name))
             except Exception as exc:
-                # 诊断表失败不影响原有图片和原有表格输出。
+                # Diagnostic failures do not interrupt figure or summary-table output.
                 gam_term_rows.append({
                     "Access_Type": ACCESS_SHORT_NAME.get(access_col, access_col),
                     "Subset": subset_name,
@@ -1658,7 +1633,7 @@ def save_extended_diagnostics(diagnostics):
 
 
 # =============================================================================
-# 8. 独立贡献与共线性检查
+# 8. Independent contributions and collinearity
 # =============================================================================
 
 def independent_contribution_rows(data, access_col, subset_name):
@@ -1808,7 +1783,7 @@ def collinearity_rows(data, access_col, subset_name):
 
 
 # =============================================================================
-# 8. 绘图
+# 8. Plot
 # =============================================================================
 
 def bubble_sizes(values, reference_values=None):
@@ -1934,18 +1909,11 @@ def plot_mega_panel(
     scheme_title,
     continent_fe=False,
 ):
-    """
-    CVD-consistent figure:
-    - 顶部：Accessibility histogram
-    - 主图：Accessibility vs log(Obesity), GAM partial curve
-    - 右侧：Obesity histogram
-    - 不再绘制右侧 adjusted-effect panels
-
-    continent_fe=False:
-        原始主模型：s(Accessibility)+s(Development-PC1)
-    continent_fe=True:
-        完整洲固定效应模型：s(Accessibility)+s(Development-PC1)+Continent dummies
-        注意：这里不是 residualized y，而是和 Regional_FE_Robustness_Table.csv 一致的完整 FE 模型。
+    """Plot a top accessibility histogram, central scatter plot of accessibility versus
+    log(obesity) with a GAM partial curve, and right-hand obesity histogram.
+    continent_fe=False uses s(Accessibility)+s(Development-PC1); True adds continent
+    dummy terms. Fit the original outcome, consistent with
+    Regional_FE_Robustness_Table.csv, rather than a residualized outcome.
     """
     required = [
         "Target_Y", access_col, "Development_PC1",
@@ -1986,13 +1954,13 @@ def plot_mega_panel(
         return None, [], []
 
     # =====================================================================
-    # 模型拟合
+    # Fit the model.
     # ---------------------------------------------------------------------
-    # continent_fe=False：原始主模型
-    # continent_fe=True ：完整洲固定效应模型，和 Regional_FE_Robustness_Table.csv 中
-    #                     Continent_FE_R2 / Continent_FE_CV_R2 的定义保持一致。
-    #                     也就是说，R2 是对原始 Target_Y 的解释力，
-    #                     而不是对“去洲效应残差 Target_Y_FE”的解释力。
+    # continent_fe=False: baseline model.
+    # continent_fe=True: full continent fixed-effects model, consistent with the robustness table.
+    # Use the Continent_FE_R2 and Continent_FE_CV_R2 definitions in Regional_FE_Robustness_Table.csv.
+    # R² describes fit to the original Target_Y.
+    # It does not describe fit to continent-residualized Target_Y_FE.
     # =====================================================================
     if continent_fe:
         continent_dummies = pd.get_dummies(
@@ -2014,7 +1982,7 @@ def plot_mega_panel(
         cv_metrics = metric_dict(y, cv_pred, prefix="CV_")
         model_label = "Continent FE GAM"
 
-        # FE 图只是稳健性主图，不重复计算原始 drop-one-out 贡献和共线性表。
+        # Skip duplicate drop-one-out contribution and collinearity tables for the FE figure.
         contribution_rows = []
         collinearity = []
     else:
@@ -2059,7 +2027,7 @@ def plot_mega_panel(
 
     groups = data["GDP_Group"].to_numpy()
 
-    # 与原肥胖率代码一致：点大小表示 log(vehicle + 1)
+    # Marker area represents log(vehicle + 1), as in the source obesity analysis.
     point_sizes = bubble_sizes(
         vehicle_log,
         reference_values=df["Log_Vehicle_Ownership"].dropna().to_numpy(),
@@ -2119,7 +2087,7 @@ def plot_mega_panel(
         ),
     )
 
-    # 顶部直方图：保留原来的渐变效果
+    # Top histogram with gradient colours.
     _, bins_x, patches_x = ax_hist_x.hist(
         x_access,
         bins=HIST_BINS,
@@ -2142,7 +2110,7 @@ def plot_mega_panel(
     ax_hist_x.spines["top"].set_visible(False)
     ax_hist_x.spines["right"].set_visible(False)
 
-    # 右侧直方图：保留原来的渐变效果
+    # Right-hand histogram with gradient colours.
     _, bins_y, patches_y = ax_hist_y.hist(
         y,
         bins=HIST_BINS,
@@ -2240,7 +2208,7 @@ def plot_mega_panel(
 
 
 # =============================================================================
-# 9. 表格输出
+# 9. Export tables
 # =============================================================================
 
 def save_basic_table_png(df, cols, title, out_path, fmt_map=None, fontsize=8.5, width=18):
@@ -2395,12 +2363,12 @@ def save_summary_outputs(summary_rows, figure_rows, contribution_rows, collinear
 
 
 # =============================================================================
-# 10. 主程序
+# 10. Main workflow
 # =============================================================================
 
 
 def nutrition_sensitivity_rows(df, access_col="Composite_Accessibility"):
-    """主模型 + 营养不足率敏感性分析。"""
+    """Fit the primary model and an undernourishment sensitivity analysis."""
     required = ["Target_Y", access_col, "Development_PC1", "Undernourishment_Rate"]
     data = df.dropna(subset=required).copy()
     x = raw_access_vector(data, access_col)
@@ -2455,10 +2423,10 @@ def main():
     collinearity_all_rows = []
 
     # =========================================================================
-    # 完全对齐 CVD 的输出结构：
-    # 4 种可达性 × 4 组（All + High GDP + Medium GDP + Low GDP）= 16 张图
+    # Use the common CVD output structure.
+    # Four accessibility measures × four groups (all/high/medium/low GDP) = 16 figures.
     #
-    # 这里新增的 3 张就是：
+    # Additional group figures.
     #   Figure_Composite_High_GDP.png
     #   Figure_Composite_Medium_GDP.png
     #   Figure_Composite_Low_GDP.svg
@@ -2476,7 +2444,7 @@ def main():
         short = ACCESS_SHORT_NAME[access_col]
 
         # ---------------------------------------------------------------------
-        # 1. All countries 总图
+        # 1. All-country figure
         # ---------------------------------------------------------------------
         if access_col == "Composite_Accessibility":
             overall_filename = "Figure_00_Composite_All_Countries.svg"
@@ -2499,7 +2467,7 @@ def main():
             collinearity_all_rows.extend(col_rows)
 
         # ---------------------------------------------------------------------
-        # 2. GDP 分组图：包括 Composite 的 High/Medium/Low GDP 三张图
+        # 2. GDP-group figures, including composite accessibility
         # ---------------------------------------------------------------------
         for group in gdp_groups:
             subset_df = df[df["GDP_Group"] == group].copy()
@@ -2523,11 +2491,11 @@ def main():
                 collinearity_all_rows.extend(col_rows)
 
     # -------------------------------------------------------------------------
-    # 3. Continent fixed-effect 主图：
-    #    和主图 plot_mega_panel 完全同一套视觉结构；
-    #    但模型改为 s(Accessibility)+s(Development-PC1)+Continent FE。
-    #    因此图上的 R2 与 Regional_FE_Robustness_Table.csv 的
-    #    Composite / All_Countries / Continent_FE_R2 保持一致。
+    # 3. Continent fixed-effects figure
+    # Use the same layout as plot_mega_panel().
+    # Model: s(Accessibility) + s(Development-PC1) + continent fixed effects.
+    # Figure R² must match the corresponding robustness-table estimate.
+    # Use Composite / All_Countries / Continent_FE_R2 in Regional_FE_Robustness_Table.csv.
     # -------------------------------------------------------------------------
     fe_path = os.path.join(FIG_DIR, "Figure_Continent_FE_Composite_All_Countries.svg")
     fe_figure_row, fe_rows, fe_col_rows = plot_mega_panel(
@@ -2545,7 +2513,7 @@ def main():
         collinearity_all_rows.extend(fe_col_rows)
 
     # -------------------------------------------------------------------------
-    # 新增统计诊断表：只输出表格，不修改任何图片输出内容。
+    # Export additional diagnostics as tables.
     # -------------------------------------------------------------------------
     print("\n开始输出新增统计诊断表……")
     extended_diagnostics = compute_extended_diagnostics(

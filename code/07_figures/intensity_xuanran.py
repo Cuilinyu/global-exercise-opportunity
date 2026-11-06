@@ -10,7 +10,7 @@ import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 
 
-# ================= 配置区 =================
+# Configuration
 PATH_HIGH = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_High_Intensity_Sports_accessibility.tif")
 PATH_MEDIUM = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_Medium_Intensity_Sports_accessibility.tif")
 PATH_LOW = Path("/home/storageSDA1/fyz_zrh/experience_new/result/distribution_map_corrected/Global_Low_Intensity_Sports_accessibility.tif")
@@ -40,16 +40,16 @@ plt.rcParams.update({
     "legend.fontsize": 9,
 })
 
-# 颜色分布控制：
-# 0值保持蓝色；正值整体抬高到更暖的颜色区间
-POSITIVE_BASE = 0.12   # 正值最低从色带 0.12 开始，不再长期停留在深蓝
-WARM_GAMMA = 0.55      # <1 会把更多点推向暖色
+# Colour-distribution settings.
+# Keep zeros blue; map positive values to warmer colours.
+POSITIVE_BASE = 0.12   # Start positive values at colour-map position 0.12.
+WARM_GAMMA = 0.55      # Values below 1 shift more observations towards warm colours.
 
-# 全局分位节点（仅对正值计算）
+# Global quantile knots for positive values only.
 Q_LEVELS = np.array([0.00, 0.01, 0.05, 0.15, 0.35, 0.60, 0.82, 0.94, 0.99, 1.00], dtype=np.float32)
 Q_POS = np.linspace(0, 1, len(Q_LEVELS), dtype=np.float32)
 
-# 底图样式
+# Basemap style.
 OCEAN_COLOR = "#EEF5FA"
 LAND_COLOR = "#D9D9D9"
 COASTLINE_COLOR = "#8F8F8F"
@@ -60,12 +60,12 @@ BORDER_COLOR = "#FFFFFF"
 
 def get_blue_red_cmap():
     colors = [
-        (0.00, "#0A92F3"),  # 蓝
-        (0.18, "#4DD0E1"),  # 青
-        (0.35, "#AED581"),  # 浅绿
-        (0.53, "#FFFF00"),  # 黄
-        (0.72, "#FF9800"),  # 橙
-        (1.00, "#D32F2F")   # 红
+        (0.00, "#0A92F3"),  # Blue.
+        (0.18, "#4DD0E1"),  # Cyan.
+        (0.35, "#AED581"),  # Light green.
+        (0.53, "#FFFF00"),  # Yellow.
+        (0.72, "#FF9800"),  # Orange.
+        (1.00, "#D32F2F")   # Red.
     ]
     return mcolors.LinearSegmentedColormap.from_list("blue_red_unified", colors)
 
@@ -116,7 +116,7 @@ def build_global_knots(paths):
 
     knots = np.quantile(pooled, Q_LEVELS).astype(np.float32)
 
-    # 防止相邻节点相等
+    # Ensure adjacent knots are distinct.
     for i in range(1, len(knots)):
         if knots[i] <= knots[i - 1]:
             knots[i] = knots[i - 1] + np.finfo(np.float32).eps
@@ -143,7 +143,7 @@ def process_raster(path, value_knots):
         transformed = transform_values(data)
         norm = np.zeros(data.shape, dtype=np.float32)
 
-        # 正值先转分位排名，再做暖色偏置
+        # Convert positive values to quantile ranks before applying a warm-colour bias.
         if np.any(pos_mask):
             qrank = np.interp(
                 transformed[pos_mask],
@@ -153,10 +153,10 @@ def process_raster(path, value_knots):
                 right=1.0
             )
 
-            # 把正值整体抬高到更暖色区域
+            # Shift positive values towards warmer colours.
             norm[pos_mask] = POSITIVE_BASE + (1.0 - POSITIVE_BASE) * np.power(qrank, WARM_GAMMA)
 
-        # 真实0值保留最低端蓝色
+        # Keep true zeros at the blue endpoint.
         norm[zero_mask] = 0.0
 
         return norm, valid, meta
@@ -183,15 +183,8 @@ def render_global(
     meta,
     world
 ):
-    """
-    绘制 Nature Cities 风格的全球可达性地图。
-
-    统一设置：
-    - Robinson 投影
-    - 无图内标题
-    - Arial 字体
-    - 统一图片尺寸
-    - 统一色条长度、字号和刻度
+    """Plot global sports-facility accessibility using a Robinson projection, Arial text,
+    no internal title, and common figure dimensions and colour-bar settings.
     """
     cmap = get_blue_red_cmap()
 
@@ -221,7 +214,7 @@ def render_global(
     ax.set_global()
     ax.set_facecolor(OCEAN_COLOR)
 
-    # 海洋
+    # Ocean.
     ax.add_feature(
         cfeature.OCEAN.with_scale("110m"),
         facecolor=OCEAN_COLOR,
@@ -229,7 +222,7 @@ def render_global(
         zorder=0
     )
 
-    # 陆地
+    # Land.
     ax.add_feature(
         cfeature.LAND.with_scale("110m"),
         facecolor=LAND_COLOR,
@@ -237,7 +230,7 @@ def render_global(
         zorder=1
     )
 
-    # 可达性栅格
+    # Accessibility raster.
     ax.imshow(
         rgba,
         origin="upper",
@@ -248,7 +241,7 @@ def render_global(
         zorder=2
     )
 
-    # 国家边界
+    # Country boundaries.
     if world is not None:
         ax.add_geometries(
             world.geometry,
@@ -260,7 +253,7 @@ def render_global(
             zorder=3
         )
 
-    # 海岸线
+    # Coastlines.
     ax.coastlines(
         resolution="110m",
         color=COASTLINE_COLOR,
@@ -268,7 +261,7 @@ def render_global(
         zorder=4
     )
 
-    # Robinson 椭圆边框
+    # Robinson outline.
     try:
         ax.spines["geo"].set_edgecolor(
             FRAME_COLOR
@@ -277,10 +270,10 @@ def render_global(
     except KeyError:
         pass
 
-    # 不设置 ax.set_title()
+    # Omit the internal title.
 
     # --------------------------------------------------------
-    # 色度条
+    # Colour bar.
     # --------------------------------------------------------
     sm = plt.cm.ScalarMappable(
         cmap=cmap,

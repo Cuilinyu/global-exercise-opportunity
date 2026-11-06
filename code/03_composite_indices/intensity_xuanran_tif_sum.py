@@ -13,7 +13,7 @@ from shapely.ops import unary_union
 
 
 # ============================================================
-# 1. 路径和参数
+# 1. Paths and parameters
 # ============================================================
 PATH_HIGH = Path(
     "/mnt/orico2/fyz_zrh/experience_new/result/"
@@ -74,7 +74,7 @@ PERCENTILES = {
 
 
 # ============================================================
-# 2. 按 gaul0_name 精确设置国家区域
+# 2. Define country regions using exact gaul0_name matches
 # ============================================================
 REGION_COUNTRIES = {
     "Western Europe": [
@@ -310,7 +310,7 @@ REGION_COUNTRIES = {
 
 
 # ============================================================
-# 3. 基础函数
+# 3. Utilities
 # ============================================================
 def normalize_name(value):
     value = str(value).strip().lower()
@@ -442,7 +442,7 @@ def pixel_area(src, window):
 
 
 # ============================================================
-# 4. 可达性截断值
+# 4. Accessibility clipping bounds
 # ============================================================
 def sample_values(path):
     with rasterio.open(path) as src:
@@ -502,7 +502,7 @@ def calculate_clip_limits():
 
 
 # ============================================================
-# 5. 全球人口加权均值和标准差
+# 5. Global population-weighted means and standard deviations
 # ============================================================
 def population_weighted_stats(clip_low, clip_high):
     print("\n2/7 计算全球人口加权均值和标准差……")
@@ -579,7 +579,7 @@ def population_weighted_stats(clip_low, clip_high):
 
 
 # ============================================================
-# 6. 生成原始 Composite TIF
+# 6. Generate the raw Composite TIF
 # ============================================================
 def create_composite(
     clip_low,
@@ -666,7 +666,7 @@ def create_composite(
 
 
 # ============================================================
-# 7. 全球分位数阈值
+# 7. Global quantile thresholds
 # ============================================================
 def composite_range():
     minimum = np.inf
@@ -778,7 +778,7 @@ def global_thresholds():
 
 
 # ============================================================
-# 8. 读取国家边界并严格检查名称
+# 8. Read country boundaries and validate names
 # ============================================================
 def load_world(raster_crs):
     print("\n5/7 读取并检查国家边界……")
@@ -851,7 +851,7 @@ def load_world(raster_crs):
 
 
 # ============================================================
-# 9. 构建区域边界
+# 9. Construct regional boundaries
 # ============================================================
 def merge_countries(
     world,
@@ -886,7 +886,7 @@ def build_regions(
             countries
         )
 
-    # 美国东西部
+    # Eastern and western United States.
     usa = merge_countries(
         world,
         available,
@@ -905,7 +905,7 @@ def build_regions(
         )
     )
 
-    # 加拿大南北部
+    # Northern and southern Canada.
     canada = merge_countries(
         world,
         available,
@@ -924,7 +924,7 @@ def build_regions(
         )
     )
 
-    # 中国东西部
+    # Eastern and western China.
     china = merge_countries(
         world,
         available,
@@ -943,7 +943,7 @@ def build_regions(
         )
     )
 
-    # 澳大利亚东南部和其他地区
+    # Southeastern Australia and the remaining area.
     australia = merge_countries(
         world,
         available,
@@ -983,7 +983,7 @@ def build_regions(
 
 
 # ============================================================
-# 10. 区域统计：优化版
+# 10. Regional statistics
 # ============================================================
 def classify(arr, thresholds):
     return np.digitize(
@@ -1187,7 +1187,7 @@ def summarize_regions(
 
 
 # ============================================================
-# 11. 输出排行榜和文字结果
+# 11. Export rankings and text summaries
 # ============================================================
 def export_results(result, thresholds):
     print("\n7/7 输出排行榜和文字结果……")
@@ -1287,7 +1287,7 @@ largest concentrations of low values occurred in
 
 
 # ============================================================
-# 12. 主程序
+# 12. Main workflow
 # ============================================================
 def main():
     required = [

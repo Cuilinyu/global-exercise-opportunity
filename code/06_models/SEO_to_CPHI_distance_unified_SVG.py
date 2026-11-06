@@ -1,34 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-SEO -> CPHI (Distance-to-Ideal) correlation / GAM analysis
-==========================================================
-
-主结局：
-    Distance-to-Ideal Composite Population Health Index (CPHI)
-
-CPHI 定义：
-    D = sqrt[(1-H_LE)^2 + (1-H_Inactivity)^2 + (1-H_Obesity)^2]
-    CPHI = 1 - D/sqrt(3)
-
-当前代码直接读取已经构建好的 CHI_distance / CHI_distance_100。
-推荐使用 CHI_distance_100 仅用于展示（0-100），不会改变关联方向或 R²。
-
-主模型：
-    CPHI = s(Accessibility) + s(Development-PC1)
-
-统一 Development-PC1：
-    PCA[log(GDP per capita), Urbanization rate, log(Vehicle ownership + 1)]
-
-图形规则：
-    - 与前面四份代码完全一致的 SVG_FIGSIZE / GridSpec 参数
-    - 上方：SEO 可达性分布直方图
-    - 中间：散点 + GAM 调整效应曲线
-    - 右侧：CPHI 分布直方图
-    - GDP 组形状：High=square, Medium=circle, Low=triangle
-    - 点大小：Total population
-    - 点颜色：Development-PC1
-    - SVG 文字保留为 text，并尽量去掉不必要的 group
+"""Analyze accessibility-CPHI associations using the distance-to-ideal Composite Population
+Health Index. D = sqrt[(1-H_LE)^2 + (1-H_Inactivity)^2 + (1-H_Obesity)^2]; CPHI = 1 -
+D/sqrt(3). Read the existing CHI_distance or CHI_distance_100. Scaling to 0-100 affects
+display only, not association direction or R². Model: CPHI = s(Accessibility) +
+s(Development-PC1). Development-PC1 = PCA[log(GDP per capita), Urbanization rate,
+log(Vehicle ownership + 1)]. Use common SVG_FIGSIZE/GridSpec settings, a top
+accessibility histogram, central scatter plot with an adjusted GAM curve and a
+right-hand CPHI histogram. GDP groups use squares/circles/triangles for High/Medium/Low;
+marker area represents population and colour represents Development-PC1. Retain editable
+SVG text and remove redundant groups where possible.
 """
 
 # =============================================================================
@@ -61,11 +42,11 @@ warnings.filterwarnings("ignore")
 
 
 # =============================================================================
-# 1. 用户配置区：路径 + 关键参数
+# 1. Paths and key parameters
 # =============================================================================
 
-# ---------- 输入文件 ----------
-# 这里就是你刚刚上传的 Distance-to-Ideal CPHI 国家表
+# Input files.
+# Country-level distance-to-ideal CPHI table.
 PATH_CPHI = r"D:\科研小组\数据\数据来源\Composite_Health_Index\01_composite_health_indices_by_country.csv"
 PATH_ACCESS = (
     r"D:\科研小组\数据\数据来源\global_national_accessibility_combined(no grass).csv"
@@ -76,18 +57,18 @@ PATH_GDP = r"D:\科研小组\数据\数据来源\GDP 数据(OSM).csv"
 PATH_URBAN = r"D:\科研小组\数据\数据来源\2022年城市化率.csv"
 PATH_VEHICLE = r"D:\科研小组\数据\数据来源\2022年人均机动车拥有量.csv"
 
-# ---------- 输出目录 ----------
+# Output directory.
 OUTPUT_DIR = r"D:\科研小组\代码\画图\统一画图\CPHI_distance_GAM"
 FIG_DIR = os.path.join(OUTPUT_DIR, "figures")
 TABLE_DIR = os.path.join(OUTPUT_DIR, "tables")
 
 # ---------- CPHI ----------
-# 推荐 0-100 版，便于图中展示；若改为 CHI_distance，则纵轴为 0-1。
+# Use the 0-100 version for display; CHI_distance uses the 0-1 scale.
 CPHI_COLUMN = "CHI_distance_100"
 CPHI_LABEL = "Composite Population Health Index (CPHI)"
 CPHI_SHORT_LABEL = "CPHI"
 
-# ---------- 年份 / GDP 分组 ----------
+# Years and GDP groups.
 TARGET_SOCIO_YEAR = 2022
 GDP_THRESHOLDS = [4466, 13845]
 
@@ -99,7 +80,7 @@ CV_RANDOM_STATE = 42
 N_SPLINES = 8
 LAM = 0.6
 
-# ---------- Composite SEO 权重 ----------
+# Composite SEO weights.
 ACCESS_WEIGHTS = {
     "High_Intensity_Sports_accessibility": 0.337002,
     "Medium_Intensity_Sports_accessibility": 0.333600,
@@ -113,14 +94,14 @@ DEVELOPMENT_PC1_VARIABLES = [
     "Log_Vehicle_Ownership",
 ]
 
-# ---------- 图中点大小 ----------
-# 与前面四份代码一致：最终 scatter() 使用 s=point_sizes。
+# Marker sizes.
+# Pass point_sizes to scatter() through s.
 MIN_POINT_SIZE = 20
 POINT_SIZE_RANGE = 110
 LEGEND_MARKER_SCALE = 0.62
 
-# ---------- SVG / 版式 ----------
-# 必须与前面 c/d/e/f 四份代码保持一致
+# SVG and layout.
+# Use the same layout as panels c/d/e/f.
 SVG_FIGSIZE = (7.087, 5.20)
 TOP_H = 1.00
 MAIN_H = 4.25
@@ -142,7 +123,7 @@ for directory in [OUTPUT_DIR, FIG_DIR, TABLE_DIR]:
 
 
 # =============================================================================
-# 2. 名称映射
+# 2. Name mappings
 # =============================================================================
 
 FACILITY_MAPPING = {
@@ -257,7 +238,7 @@ REGION_KEYWORDS = [
 
 
 # =============================================================================
-# 3. 通用工具
+# 3. Shared utilities
 # =============================================================================
 
 def robust_read_csv(path, **kwargs):
@@ -323,7 +304,7 @@ def find_column(df, keywords, exclude=()):
 
 
 def flatten_svg_groups(svg_path):
-    """与前面四份代码一致：尽量取消不必要的 SVG group。"""
+    """Remove redundant SVG groups using the shared plotting convention."""
     ns = "http://www.w3.org/2000/svg"
     ET.register_namespace("", ns)
     q = f"{{{ns}}}"
@@ -367,11 +348,11 @@ def save_clean_svg(fig, path):
 
 
 # =============================================================================
-# 4. 数据读取
+# 4. Read data
 # =============================================================================
 
 def load_cphi():
-    """读取 Distance-to-Ideal CPHI。"""
+    """Read distance-to-ideal CPHI."""
     df = robust_read_csv(PATH_CPHI)
 
     if "Country" not in df.columns:
@@ -524,7 +505,7 @@ def load_accessibility():
         wide[col] = pd.to_numeric(wide[col], errors="coerce")
         wide[f"log_{col}"] = np.log1p(wide[col])
 
-    # CSEOA 直接取自国家人口加权结果，不再由三种强度重算。
+    # Read CSEOA from country-level population-weighted results rather than recomputing it.
     wide["Composite_Accessibility"] = load_cseoa_from_table(wide["Standard_Country"])
 
     keep = [
@@ -541,14 +522,14 @@ def load_accessibility():
 
 
 def load_world_bank(path, value_name, target_year=TARGET_SOCIO_YEAR):
-    """读取 World Bank 风格或普通 country-year CSV。"""
+    """Read World Bank or standard country-year CSV data."""
     df = robust_read_csv(path)
 
     country_col = find_column(df, ["country name", "country", "economy", "location"])
     if country_col is None:
         country_col = df.columns[0]
 
-    # 优先直接找目标年份列
+    # Try the target-year column first.
     year_candidates = [
         c for c in df.columns
         if str(target_year) in str(c)
@@ -592,7 +573,7 @@ def load_world_bank(path, value_name, target_year=TARGET_SOCIO_YEAR):
 
 
 def load_gdp():
-    """读取 World Bank GDP per capita CSV。该文件前 4 行为元数据。"""
+    """Read World Bank GDP-per-capita data, skipping four metadata rows."""
     df = robust_read_csv(PATH_GDP, skiprows=4)
     df.columns = [str(c).strip() for c in df.columns]
 
@@ -638,16 +619,14 @@ def load_urbanization():
 
 
 def load_vehicle():
-    """
-    读取车辆拥有量，并对每个国家分别选择不晚于 TARGET_SOCIO_YEAR 的最近年份。
-
-    这是为了避免“文件里只要存在 2022 年，就只保留所有 2022 年记录”的问题；
-    后者会使只有少数国家有 2022 年值时，Development-PC1 完整样本骤降。
+    """Select each country's latest vehicle-ownership record not later than
+    TARGET_SOCIO_YEAR. A global target-year filter would discard countries observed only
+    in earlier years.
     """
     path = PATH_VEHICLE
 
     # -------------------------------------------------------------------------
-    # A. 先尝试 World Bank 宽表：Country + 多个年份列
+    # A. Try World Bank wide format with country and year columns.
     # -------------------------------------------------------------------------
     for skiprows in [4, 3, 0]:
         try:
@@ -724,7 +703,7 @@ def load_vehicle():
             return result
 
     # -------------------------------------------------------------------------
-    # B. 普通长表 / 已整理国家表
+    # B. Try long-format or processed country data.
     # -------------------------------------------------------------------------
     df = robust_read_csv(path)
 
@@ -775,7 +754,7 @@ def load_vehicle():
         work["Vehicle_Data_Year"] = pd.to_numeric(work[year_col], errors="coerce")
         work = work[work["Vehicle_Data_Year"] <= TARGET_SOCIO_YEAR].copy()
 
-        # 每个国家各自取最近年份
+        # Select the latest eligible year separately for each country.
         work = work.sort_values(
             ["Standard_Country", "Vehicle_Data_Year"],
             ascending=[True, False],
@@ -816,7 +795,7 @@ def load_vehicle():
 
 
 # =============================================================================
-# 5. 合并 + Development-PC1
+# 5. Merge data and derive Development-PC1
 # =============================================================================
 
 def create_development_pc1(df):
@@ -849,7 +828,7 @@ def create_development_pc1(df):
     score = pca.fit_transform(z)[:, 0]
     loadings = pca.components_[0].copy()
 
-    # 统一方向：GDP loading 为正 -> PC1 越高代表更高发展水平
+    # Orient GDP loadings positively so that higher PC1 indicates higher development.
     gdp_idx = variables.index("Log_GDP")
     if loadings[gdp_idx] < 0:
         score *= -1
@@ -1038,7 +1017,7 @@ def partial_curve(gam, term, y):
 
 
 # =============================================================================
-# 7. 绘图
+# 7. Plot
 # =============================================================================
 
 def bubble_sizes(values, reference_values=None):
@@ -1223,7 +1202,7 @@ def plot_cphi_panel(
     metrics = model_metrics(y, pred, cv_pred, gam)
 
     # -------------------------------------------------------------------------
-    # 与前面四份代码完全一致的布局
+    # Use the common four-panel layout.
     # -------------------------------------------------------------------------
     fig = plt.figure(
         figsize=SVG_FIGSIZE,
@@ -1376,7 +1355,7 @@ def plot_cphi_panel(
     )
 
     # -------------------------------------------------------------------------
-    # 上方 x 直方图
+    # Top exposure histogram.
     # -------------------------------------------------------------------------
     _, bins_x, patches_x = ax_hist_x.hist(
         x_access,
@@ -1409,7 +1388,7 @@ def plot_cphi_panel(
     ax_hist_x.spines["right"].set_visible(False)
 
     # -------------------------------------------------------------------------
-    # 右侧 CPHI 直方图
+    # Right-hand CPHI histogram.
     # -------------------------------------------------------------------------
     _, bins_y, patches_y = ax_hist_y.hist(
         y,
@@ -1446,7 +1425,7 @@ def plot_cphi_panel(
     ax_hist_y.spines["right"].set_visible(False)
 
     # -------------------------------------------------------------------------
-    # Development-PC1 色条
+    # Development-PC1 colour bar.
     # -------------------------------------------------------------------------
     scalar_dev = cm.ScalarMappable(
         norm=norm_dev,
@@ -1513,7 +1492,7 @@ def plot_cphi_panel(
 
 
 # =============================================================================
-# 8. 主程序
+# 8. Main workflow
 # =============================================================================
 
 def main():

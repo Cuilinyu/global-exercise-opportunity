@@ -1,41 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-Life Expectancy vs Accessibility (Scheme B only)
-================================================
-仅保留方案 B：
-Development-PC1 = PCA[log(GDP), Urbanization, log(Vehicle ownership + 1)]
-Nutrition and UHC are retained only for sensitivity analyses
-
-输出内容
---------
-A. 综合可达性总图（1张）
-B. 三种可达性各自的：
-   - 总图（3张）
-   - 高 GDP / 中 GDP / 低 GDP 分图（9张）
-   合计 12 张
-C. 图形汇总表：
-   - Figure_Summary.csv
-   - Figure_Summary.png
-D. 相关性热图：
-   - Pearson_correlation.png
-   - Spearman_correlation.svg
-
-注：
-1. 综合可达性：
-   CSEOA 直接读取 national_accessibility_with_CSEOA.xlsx 的 Composite_Accessibility。
-
-2. 完整 GAM：
-   LifeExpectancy =
-       s(Accessibility)
-     + s(Development_PC1)
-
-3. 左下角 R² 为完整双变量 GAM 的整体解释度。
-
-4. 人口密度已从数据合并、GAM、点大小、图例、汇总表和相关性热图中完全删除。
-
-5. 总图使用固定点大小，形状表示 High / Medium / Low GDP；
-   GDP 分图只显示对应 GDP 组的点形。
+"""Analyze life expectancy-accessibility associations using Development-PC1 = PCA[log(GDP),
+Urbanization, log(Vehicle ownership + 1)]. Nutrition and UHC are sensitivity covariates
+only. Read composite accessibility from Composite_Accessibility in
+national_accessibility_with_CSEOA.xlsx. Model: LifeExpectancy = s(Accessibility) +
+s(Development_PC1). Report full-model R². Export composite and intensity-specific
+figures, GDP-group figures, Figure_Summary.csv/.png, Pearson_correlation.png and
+Spearman_correlation.svg. Population density is excluded from merging, models, marker
+sizes, legends, summary tables and correlations. All-country figures use fixed marker
+sizes and GDP-group shapes; stratified figures show the corresponding group shape.
 """
 
 import os
@@ -64,10 +37,10 @@ warnings.filterwarnings("ignore")
 
 
 # =============================================================================
-# 1. 用户配置区：输入/输出路径 + 关键参数（通常只需要修改这里）
+# 1. Input/output paths and key parameters
 # =============================================================================
 
-# ---------- 输入文件 ----------
+# Input files.
 PATH_LIFE = (
     "D:\\科研小组\\数据\\数据来源\\hale_data.csv"
 )
@@ -84,7 +57,7 @@ PATH_URBAN = (
 PATH_VEHICLE = (
     "D:\\科研小组\\数据\\数据来源\\2022年人均机动车拥有量.csv"
 )
-# Nutrition 与 UHC 仅用于敏感性分析，不进入主 Development-PC1
+# Nutrition and UHC are sensitivity covariates only; exclude them from the primary Development-PC1.
 PATH_NUTRITION = (
     "D:\\科研小组\\数据\\数据来源\\2022年营养不足率.csv"
 )
@@ -92,7 +65,7 @@ PATH_UHC = (
     "D:\\科研小组\\数据\\数据来源\\2022-UHC数据.csv"
 )
 
-# ---------- 输出目录 ----------
+# Output directory.
 OUTPUT_DIR = (
     "D:\\科研小组\\代码\\画图\\统一画图\\life_expectancy_unified_PC1_sensitivity"
 )
@@ -102,7 +75,7 @@ HEATMAP_DIR = os.path.join(OUTPUT_DIR, "heatmaps")
 for directory in [OUTPUT_DIR, FIG_DIR, TABLE_DIR, HEATMAP_DIR]:
     os.makedirs(directory, exist_ok=True)
 
-# ---------- 年份 / 分组 / 统计参数 ----------
+# Years, groups and statistical parameters.
 TARGET_YEAR = 2022
 MIN_SAMPLE_SIZE_OVERALL = 30
 MIN_SAMPLE_SIZE_SUBGROUP = 15
@@ -110,21 +83,21 @@ CV_FOLDS = 5
 CV_RANDOM_STATE = 42
 GDP_THRESHOLDS = [4466, 13845]
 
-# Development-PC1 主模型固定为 GDP + Urbanization + Vehicle ownership
+# Primary Development-PC1: GDP, urbanization and vehicle ownership.
 DEVELOPMENT_PC1_VARIABLES = [
     "Log_GDP",
     "Urbanization_Rate",
     "Log_Vehicle_Ownership",
 ]
 
-# 综合空间运动机会可达性固定权重
+# Fixed composite accessibility weights.
 ACCESS_WEIGHTS = {
     "High_Intensity_Sports_accessibility": 0.337002,
     "Medium_Intensity_Sports_accessibility": 0.333600,
     "Low_Intensity_Sports_accessibility": 0.329398,
 }
 
-# ---------- SVG / 版式参数：与 c、d 图完全一致 ----------
+# SVG and layout settings shared with panels c/d.
 SVG_FIGSIZE = (7.087, 5.20)
 TOP_H = 1.00
 MAIN_H = 4.25
@@ -143,7 +116,7 @@ plt.rcParams.update({
 
 
 
-# ---------- 可达性字段与显示名称 ----------
+# Accessibility fields and display labels.
 FACILITY_MAPPING = {
     "Formal Sports Facilities": "High_Intensity_Sports_accessibility",
     "Sports Grounds & Fields": "Medium_Intensity_Sports_accessibility",
@@ -178,7 +151,7 @@ CONTINENT_COLORS = {
     "Unknown": "#444444",
 }
 
-# ---------- 国家名称标准化（保留原代码映射，避免不同数据源国家名无法匹配） ----------
+# Standardize country names across data sources.
 COUNTRY_MAPPING = {
     "Bahamas, The": "Bahamas",
     "Bolivia (Plurinational State of)": "Bolivia",
@@ -257,11 +230,11 @@ REGION_KEYWORDS = [
 ]
 
 # =============================================================================
-# 3. 通用工具
+# 3. Shared utilities
 # =============================================================================
 
 def flatten_svg_groups(svg_path):
-    """尽量取消不必要的 SVG 分组；文字、裁剪和变换组保留。"""
+    """Remove redundant SVG groups while retaining text, clipping and transforms."""
     ns = "http://www.w3.org/2000/svg"
     ET.register_namespace("", ns)
     q = f"{{{ns}}}"
@@ -358,7 +331,7 @@ def safe_filename(text):
 
 
 # =============================================================================
-# 4. 数据读取
+# 4. Read data
 # =============================================================================
 
 def load_world_bank(path, value_name):
@@ -507,7 +480,7 @@ def load_accessibility():
             raise ValueError(f"可达性文件缺少：{col}")
         wide[f"log_{col}"] = np.log1p(pd.to_numeric(wide[col], errors="coerce"))
 
-    # CSEOA 直接取自国家人口加权结果，不再由三种强度重算。
+    # Read CSEOA from country-level population-weighted results rather than recomputing it.
     wide["Composite_Accessibility"] = load_cseoa_from_table(wide["Standard_Country"])
 
     keep_cols = [
@@ -653,13 +626,12 @@ def load_uhc():
 
 
 # =============================================================================
-# 5. PCA 与整合
+# 5. PCA and data integration
 # =============================================================================
 
 def create_development_pc1(df):
-    """主模型 Development-PC1 = PCA[log(GDP), Urbanization, log(Vehicle+1)].
-
-    Nutrition 与 UHC 不进入 PC1；二者仅用于敏感性分析。
+    """Development-PC1 = PCA[log(GDP), Urbanization, log(Vehicle+1)]. Nutrition and UHC are
+    sensitivity covariates only.
     """
     out = df.copy()
     out["Log_Vehicle_Ownership"] = np.where(
@@ -780,7 +752,7 @@ def load_and_prepare():
 
 
 # =============================================================================
-# 6. 发展调整后的可达性与层次分割
+# 6. Development-adjusted accessibility and hierarchical partitioning
 # =============================================================================
 
 CV_FOLDS = 5
@@ -788,7 +760,9 @@ CV_RANDOM_STATE = 42
 
 
 def raw_access_vector(df, access_col):
-    """综合可达性直接使用指数；三类可达性使用 log(x+1)。"""
+    """Use the composite index directly; transform intensity-specific accessibility as
+    log(x+1).
+    """
     if access_col == "Composite_Accessibility":
         return pd.to_numeric(df[access_col], errors="coerce").to_numpy()
 
@@ -797,9 +771,8 @@ def raw_access_vector(df, access_col):
 
 
 def create_adjusted_accessibility(df, access_col):
-    """
-    拟合 Accessibility = s(Development-PC1)，
-    用残差作为 development-adjusted accessibility。
+    """Fit Accessibility = s(Development-PC1) and use residuals as development-adjusted
+    accessibility.
     """
     out = df.copy()
     raw_access = raw_access_vector(out, access_col)
@@ -907,11 +880,8 @@ def hierarchical_partitioning(
     access_type,
     subset_name,
 ):
-    """
-    两变量层次分割，使用相同的 5 折交叉验证划分。
-
-    A = development-adjusted accessibility
-    D = Development-PC1
+    """Partition contributions of development-adjusted accessibility (A) and
+    Development-PC1 (D), using identical five-fold cross-validation splits.
     """
     n = len(y)
     n_splits = min(CV_FOLDS, n)
@@ -1002,7 +972,7 @@ def hierarchical_partitioning(
 
 
 # =============================================================================
-# 6. GAM 与绘图辅助
+# 6. GAM and plotting utilities
 # =============================================================================
 
 def fit_single_gam(x, y):
@@ -1071,7 +1041,9 @@ def draw_side_panel(ax, x, y, data, gam, term, title, xlabel):
 
 
 def bubble_sizes(values, reference_values=None):
-    """把人口映射为散点面积；可用全体样本作为统一参照。"""
+    """Map population to marker area, optionally using the full sample as a common
+    reference.
+    """
     values = np.asarray(values, dtype=float)
 
     if reference_values is None:
@@ -1098,12 +1070,8 @@ def add_gdp_population_legend(
     marker_map,
     population_values,
 ):
-    """
-    三列图例：
-    High GDP / Medium GDP / Low GDP。
-
-    每列从上到下依次显示小、中、大三个符号，
-    大小对应总人口的第25、50、75百分位。
+    """Create High/Medium/Low GDP legend columns, each showing small, medium and large
+    markers for the 25th, 50th and 75th population percentiles.
     """
     label_map = {
         "High_GDP": "High GDP",
@@ -1138,7 +1106,7 @@ def add_gdp_population_legend(
     handles = []
 
     for group in groups:
-        # 列标题
+        # Column headings.
         handles.append(
             Line2D(
                 [],
@@ -1149,7 +1117,7 @@ def add_gdp_population_legend(
             )
         )
 
-        # 从上到下：小 -> 中 -> 大
+        # Top to bottom: small, medium, large.
         for pop_value, area in zip(population_levels, size_levels):
             handles.append(
                 Line2D(
@@ -1184,7 +1152,7 @@ def add_gdp_population_legend(
         handleheight=1.15,
     )
 
-    # 每列第一项是列标题
+    # The first item in each column is its heading.
     texts = legend.get_texts()
     header_indices = [0, 4, 8] if ncol == 3 else [0]
 
@@ -1225,16 +1193,9 @@ def plot_mega_panel(
     model_label="Full GAM",
     compute_contribution=True,
 ):
-    """
-    主图函数。
-
-    默认模型：
-        LifeExpectancy = s(Accessibility) + s(Development_PC1)
-
-    如果 fixed_effect_col="Continent"：
-        LifeExpectancy = s(Accessibility) + s(Development_PC1) + Continent fixed effects
-
-    注意：图中文字现在统一放在左上角，并显示 R² 与 CV-R²。
+    """Plot LifeExpectancy = s(Accessibility) + s(Development_PC1), adding continent fixed
+    effects when fixed_effect_col="Continent". Display R² and CV-R² in the upper-left
+    corner.
     """
     adjusted_col = f"Adjusted_{access_col}"
 
@@ -1567,7 +1528,7 @@ def plot_mega_panel(
 
 
 # =============================================================================
-# 8. 模型诊断表（效仿肥胖率代码；不做 U 型 / 拐点 / 导数分析）
+# 8. Model diagnostics; omit curve-shape, turning-point and derivative analyses
 # =============================================================================
 
 def subset_min_n(subset_name):
@@ -1585,7 +1546,7 @@ def safe_float(value):
 
 
 def build_model_arrays(df, access_col, use_adjusted_access=False):
-    """构造与 plot_mega_panel() 一致的建模数据。"""
+    """Construct model data consistent with plot_mega_panel()."""
     adjusted_col = f"Adjusted_{access_col}"
     required = [
         "Standard_Country",
@@ -1636,7 +1597,9 @@ def fit_gam_matrix_general(X, y):
 
 
 def mixed_gam_terms(n_predictors, n_smooth=2, n_splines=8):
-    """前 n_smooth 个变量用平滑项，后面 dummy 变量用线性固定效应。"""
+    """Use smooth terms for the first n_smooth variables and linear fixed effects for
+    subsequent dummy variables.
+    """
     expr = s(0, n_splines=n_splines)
     for i in range(1, min(n_smooth, n_predictors)):
         expr += s(i, n_splines=n_splines)
@@ -2239,7 +2202,9 @@ def development_pc1_input_diagnostics(df):
 
 
 def predictor_set_comparison_rows(df, access_col="Composite_Accessibility"):
-    """主模型统一 Development-PC1；Nutrition 与 UHC 仅作为敏感性协变量。"""
+    """Use the primary Development-PC1; retain Nutrition and UHC as sensitivity covariates
+    only.
+    """
     required = [
         "LifeExpectancy", access_col, "Development_PC1",
         "Nutrition_Adequacy", "UHC_Index",
@@ -2554,7 +2519,7 @@ def compute_extended_diagnostics(df, all_access_cols, gdp_groups):
                     "Error": str(exc),
                 })
 
-    # 变量集选择只做整体样本和综合可达性，避免输出过多重复表。
+    # Evaluate variable sets for all countries and composite accessibility only.
     predictor_set_rows.extend(predictor_set_comparison_rows(df, "Composite_Accessibility"))
 
     return {
@@ -2580,7 +2545,7 @@ def save_extended_diagnostics(diagnostics):
 
 
 # =============================================================================
-# 8. 汇总表
+# 8. Summary table
 # =============================================================================
 
 def save_summary_outputs(summary_rows, contribution_rows, model_data):
@@ -2785,7 +2750,7 @@ def save_summary_outputs(summary_rows, contribution_rows, model_data):
 
 
 # =============================================================================
-# 9. 主程序
+# 9. Main workflow
 # =============================================================================
 
 def main():
@@ -2797,11 +2762,11 @@ def main():
     print("=" * 90)
 
     # =========================================================================
-    # 1. 读取和准备数据
+    # 1. Read and prepare data
     # =========================================================================
     df, summary_rows = load_and_prepare()
 
-    # 创建发展调整后的可达性变量
+    # Create development-adjusted accessibility variables.
     df, adjustment_rows = create_all_adjusted_accessibilities(df)
     summary_rows.extend(adjustment_rows)
 
@@ -2813,16 +2778,16 @@ def main():
     contribution_rows = []
 
     # =========================================================================
-    # 2. 输出结构：完全对齐 CVD
+    # 2. Use the common CVD output structure
     #
-    # 4 种可达性：
+    # Four accessibility measures.
     #   Composite / High / Medium / Low
     #
-    # 每种可达性输出 4 张：
+    # Four figures per accessibility measure.
     #   All countries / High GDP / Medium GDP / Low GDP
     #
-    # 总计：
-    #   4 × 4 = 16 张图
+    # Total figure count.
+    # 4 × 4 = 16 figures.
     # =========================================================================
     all_access_cols = [
         "Composite_Accessibility",
@@ -2841,7 +2806,7 @@ def main():
         short = ACCESS_SHORT_NAME[access_col]
 
         # ---------------------------------------------------------------------
-        # 2.1 All countries 总图
+        # 2.1 All-country figure
         # ---------------------------------------------------------------------
         if access_col == "Composite_Accessibility":
             overall_filename = "Figure_00_Composite_All_Countries.svg"
@@ -2866,8 +2831,8 @@ def main():
             contribution_rows.extend(rows)
 
         # ---------------------------------------------------------------------
-        # 2.2 GDP 分组图：High GDP / Medium GDP / Low GDP
-        # 这里包括 Composite 的 GDP 分组图
+        # 2.2 GDP-group figures: high, medium and low
+        # Include GDP-group figures for composite accessibility.
         # ---------------------------------------------------------------------
         for group in gdp_groups:
             subset_df = df[df["GDP_Group"] == group].copy()
@@ -2890,8 +2855,8 @@ def main():
                 contribution_rows.extend(rows)
 
     # =========================================================================
-    # 3. 额外输出：Composite + All countries + Continent fixed effects 图
-    #    这张图与主图共用 plot_mega_panel()，但模型改为：
+    # 3. Additional composite all-country figure with continent fixed effects
+    # Reuse plot_mega_panel() with the fixed-effects specification.
     #    LifeExpectancy = s(Accessibility) + s(Development-PC1) + Continent FE
     # =========================================================================
     fe_path = os.path.join(
@@ -2914,7 +2879,7 @@ def main():
         figure_rows.append(fe_figure_row)
 
     # =========================================================================
-    # 3. 新增模型诊断表（效仿肥胖率代码；不含 U 型/拐点分析）
+    # 3. Export model diagnostic tables without curve-shape or turning-point analyses
     # =========================================================================
     print("\n开始输出新增模型诊断表（不含 U 型 / 拐点 / 导数分析）……")
     extended_diagnostics = compute_extended_diagnostics(
@@ -2925,7 +2890,7 @@ def main():
     save_extended_diagnostics(extended_diagnostics)
 
     # =========================================================================
-    # 4. 保存原有汇总表
+    # 4. Save summary tables
     # =========================================================================
     save_summary_outputs(
         summary_rows=summary_rows + figure_rows,
@@ -2934,7 +2899,7 @@ def main():
     )
 
     # =========================================================================
-    # 4. 运行完成提示
+    # 4. Report completion
     # =========================================================================
     print("\n全部完成")
     print(f"输出目录：{OUTPUT_DIR}")

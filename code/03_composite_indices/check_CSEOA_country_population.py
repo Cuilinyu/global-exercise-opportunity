@@ -8,12 +8,12 @@ from pathlib import Path
 import re
 import unicodedata
 
-# 用户配置区：相对路径均以 BASE 为根目录。
+# Resolve relative paths against BASE.
 BASE = Path('/mnt/orico2/fyz_zrh/experience_new')
 SOURCE_CSV = 'result/accessibility_colour/global_national_accessibility_combined(no grass).csv'
 POP_ROOT = 'data/pop_data'
 WORK_DIR = 'Codex工作区/CSEOA_country_population'
-# 原表大洲 -> 人口目录；中美洲人口统一存于北美洲目录。
+# Map table continents to population directories; Central America uses North America.
 POP_CONTINENT_DIRS = {
     'Africa': 'worldpop_Africa_2022',
     'Asia': 'worldpop_Asia_2022',
@@ -23,7 +23,7 @@ POP_CONTINENT_DIRS = {
     'South America': 'worldpop_South_America_2022',
     'Oceania': 'worldpop_Oceania_2022',
 }
-# 沿用旧脚本已有别名；不使用模糊匹配自动指定文件。
+# Use explicit aliases; do not select files by fuzzy matching.
 ALIAS_GROUPS = [
  ['Us','United States','United States of America'],
  ['Germany_Latest','Germany'], ['United_Kingdom','United Kingdom of Great Britain and Northern Ireland'],
@@ -115,7 +115,7 @@ def main():
     files=sorted(f.resolve() for f in root.rglob('*') if f.is_file() and f.suffix.lower() in ('.tif','.tiff'))
     index={}
     for f in files:
-        # 文件夹通常为 Algeria_DZA；只移除最后的三字母国家代码。
+        # Remove only the trailing three-letter country code (e.g. Algeria_DZA).
         key=norm(re.sub(r'[_ -][A-Z]{3}$','',f.parent.name))
         index.setdefault(key,[]).append(f)
     aliases={norm(n):{norm(x) for x in g} for g in ALIAS_GROUPS for n in g}
@@ -125,7 +125,7 @@ def main():
         candidates=sorted({f for k in aliases.get(key,{key}) for f in index.get(k,[])})
         preferred_dir=POP_CONTINENT_DIRS.get(continent)
         if preferred_dir:
-            # 限定为原表大洲对应目录，不采用其他大洲的同名副本。
+            # Search only the mapped continent directory to avoid duplicate country files.
             candidates=[f for f in candidates
                         if preferred_dir in f.relative_to(root.resolve()).parts[:-1]]
         suggestions=[]

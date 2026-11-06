@@ -11,10 +11,10 @@ from shapely.ops import unary_union
 
 
 # ============================================================
-# 1. 路径和参数
+# 1. Paths and parameters
 # ============================================================
 
-# 直接使用你原代码已经生成好的综合可达性 TIF
+# Use the existing composite accessibility TIF.
 COMPOSITE_TIF = Path(
     "/home/storageSDA1/fyz_zrh/experience_new/result/"
     "accessibility_colour/global_regional_statistics/"
@@ -50,7 +50,7 @@ PERCENTILES = {
 
 
 # ============================================================
-# 2. 沿用原代码中的国家分区表，用来构建六大洲
+# 2. Construct six continents using the country-region lookup
 # ============================================================
 
 REGION_COUNTRIES = {'Western Europe': ['United Kingdom of Great Britain and Northern Ireland',
@@ -260,7 +260,7 @@ EXTRA_CONTINENT_COUNTRIES = {
 
 
 # ============================================================
-# 3. 基础函数 —— 尽量保持与你原代码一致
+# 3. Utilities
 # ============================================================
 
 def normalize_name(value):
@@ -355,7 +355,7 @@ def check_alignment(paths):
 
 
 # ============================================================
-# 4. 综合可达性全局范围
+# 4. Global composite accessibility range
 # ============================================================
 
 def composite_range():
@@ -408,7 +408,7 @@ def weighted_hist_quantile(hist, edges, q):
 
 
 # ============================================================
-# 5. 全球人口加权阈值
+# 5. Global population-weighted thresholds
 # ============================================================
 
 def global_population_thresholds():
@@ -491,7 +491,7 @@ def global_population_thresholds():
 
 
 # ============================================================
-# 6. 读取国家边界
+# 6. Read country boundaries
 # ============================================================
 
 def load_world():
@@ -539,7 +539,7 @@ def load_world():
 
 
 # ============================================================
-# 7. 构建六大洲边界
+# 7. Construct six continent boundaries
 # ============================================================
 
 def continent_country_names(continent):
@@ -635,7 +635,7 @@ def build_continents(
 
 
 # ============================================================
-# 8. 通用统计函数
+# 8. Shared statistical functions
 # ============================================================
 
 def classify(values, thresholds):
@@ -915,7 +915,7 @@ def summarize_geometries(
             f"{name_field} 没有获得统计结果。"
         )
 
-    # 对当前表内所有区域计算全球构成
+    # Calculate global composition across all regions in the table.
     result["Share_of_total_valid_population_pct"] = (
         result[
             "Population_with_valid_accessibility"
@@ -975,7 +975,7 @@ def summarize_geometries(
 
 
 # ============================================================
-# 9. 六大洲统计
+# 9. Statistics for six continents
 # ============================================================
 
 def summarize_continents(
@@ -1025,7 +1025,7 @@ def summarize_continents(
 
 
 # ============================================================
-# 10. 每个国家统计
+# 10. Country-level statistics
 # ============================================================
 
 def summarize_countries(
@@ -1053,7 +1053,7 @@ def summarize_countries(
         ),
     )
 
-    # 更简洁的国家表
+    # Compact country summary.
     compact_columns = [
         "gaul0_name",
         "Population_with_valid_accessibility",
@@ -1079,7 +1079,7 @@ def summarize_countries(
 
 
 # ============================================================
-# 11. 主程序
+# 11. Main workflow
 # ============================================================
 
 def main():
@@ -1093,13 +1093,13 @@ def main():
         if not path.exists():
             raise FileNotFoundError(path)
 
-    # 只检查综合可达性和人口两个栅格
+    # Check the composite accessibility and population rasters only.
     check_alignment([
         COMPOSITE_TIF,
         PATH_POP,
     ])
 
-    # 直接从已有 Composite TIF 开始，不再生成综合可达性
+    # Start from the existing Composite TIF.
     thresholds, edges = (
         global_population_thresholds()
     )

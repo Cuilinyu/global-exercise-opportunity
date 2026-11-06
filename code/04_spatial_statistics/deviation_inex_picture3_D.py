@@ -10,19 +10,19 @@ import warnings
 
 warnings.filterwarnings("ignore")
 
-# ================= 1. 全局路径与配置 =================
+# 1. Global paths and configuration
 BASE_DIR = "/home/storageSDA1/fyz_zrh/experience_new"
 
-# 之前文件1生成的偏离系数临时国家文件夹
+# Country-level intermediate SDI rasters.
 DEV_TEMP_ROOT = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global/temp_countries")
-# OTSU分类图所在路径
+# OTSU classification directory.
 OTSU_ROOT = os.path.join(BASE_DIR, "result/Output_UrbanRural_Accessibility")
-# 人口数据根目录
+# Population data root directory.
 BASE_POP_DIR = os.path.join(BASE_DIR, "data/pop_data")
-# 国家边界
+# Country boundaries.
 BOUNDARIES_GPKG = os.path.join(BASE_DIR, "data/global_country_boundaries1.gpkg")
 
-# 最终 CSV 输出路径
+# Final CSV output path.
 OUTPUT_CSV = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global/FigD_National_Weighted_Deviation.csv")
 
 INTENSITIES = [
@@ -34,7 +34,7 @@ INTENSITIES = [
 ZONE_NAMES = {1: "Rural", 2: "Peri-urban", 3: "Urban"}
 NODATA = -9999.0
 
-# 人口名称映射字典
+# Population filename aliases.
 POP_NAME_OVERRIDES = {
     "Algeria": "Algeria_DZA", "Angola": "Angola_AGO", "Burkina_Faso": "Burkina Faso_BFA",
     "Cape_Verde": "Cabo Verde_CPV", "Ivory_Coast": "Côte d'Ivoire_CIV",
@@ -50,9 +50,9 @@ POP_NAME_OVERRIDES = {
     "South_Korea": "Republic of Korea_KOR",
 }
 
-# 专门用于纠正边界 GPKG 内部名字的字典
+# Boundary-name aliases for the GPKG.
 BOUNDARY_NAME_OVERRIDES = {
-    # 你的文件夹名字 : GPKG属性表里最可能的官方名字
+    # Map directory names to names in the GPKG attributes.
     "Bosnia_Herzegovina": "Bosnia and Herzegovina",
     "Cape_Verde": "Cabo Verde",
     "Congo_Democratic_Republic": "Democratic Republic of the Congo", 
@@ -60,38 +60,38 @@ BOUNDARY_NAME_OVERRIDES = {
     "Germany_Latest": "Germany",
     "Macedonia": "North Macedonia", 
     "Russia": "Russian Federation",
-    "Bolivia": "Bolivia (Plurinational State of)", # 有些数据源也直接叫 "Bolivia"
+    "Bolivia": "Bolivia (Plurinational State of)", # Some sources use "Bolivia".
     "Comores": "Comoros",
-    "Congo_Brazzaville": "Congo", # 区分于刚果金(Democratic Republic of the Congo)
-    "East_Timor": "Timor-Leste", # 官方通行写法
-    "Guinea_Bissau": "Guinea-Bissau", # 注意是连字符不是下划线
-    "Iran": "Iran (Islamic Republic Of)", # 或者直接叫 "Iran"
+    "Congo_Brazzaville": "Congo", # Distinguish from the Democratic Republic of the Congo.
+    "East_Timor": "Timor-Leste", # Conventional country name.
+    "Guinea_Bissau": "Guinea-Bissau", # Use a hyphen, not an underscore.
+    "Iran": "Iran (Islamic Republic Of)", # Some sources use "Iran".
     "Isle_Of_Man": "Isle of Man",
     "Ivory_Coast": "Côte D'Ivoire",
-    "Laos": "Lao People's Democratic Republic", # 缩写可能是 "Lao PDR"
+    "Laos": "Lao People's Democratic Republic", # Some sources use "Lao PDR".
     "Micronesia": "Micronesia (Federated States of)",
     "Moldova": "Republic of Moldova",
-    "Netherlands": "Netherlands (Kingdom of the)", # 有时官方叫 "Netherlands (the)"
-    "North_Korea": "Democratic People's Republic of Korea", # 朝鲜全称
-    "South_Korea": "Republic Of Korea", # 韩国全称
+    "Netherlands": "Netherlands (Kingdom of the)", # Some sources use "Netherlands (the)".
+    "North_Korea": "Democratic People's Republic of Korea", # Full name of North Korea.
+    "South_Korea": "Republic Of Korea", # Full name of South Korea.
     "Syria": "Syrian Arab Republic",
     "Tanzania": "United Republic of Tanzania",
-    "United_Kingdom": "United Kingdom of Great Britain and Northern Ireland", # 或简写 "United Kingdom"
-    "Us": "United States of America", # 或者 "United States"
+    "United_Kingdom": "United Kingdom of Great Britain and Northern Ireland", # Some sources use "United Kingdom".
+    "Us": "United States of America", # Some sources use "United States".
     "Venezuela": "Venezuela (Bolivarian Republic Of)",
-    "Vietnam": "Viet Nam", # 联合国标准拼法中间通常有空格
+    "Vietnam": "Viet Nam", # UN-style names generally contain spaces.
 
-    # ---- 需要特别注意的两个特殊情况 ----
+    # Special name-matching cases.
     "Ireland_And_Northern_Ireland": "Ireland", 
 
 }
-# ================= 2. 辅助与预检函数 =================
+# 2. Utilities and input checks
 def normalize_name(text):
     import re
     return re.sub(r"[^a-z0-9]", "", str(text).lower())
 
 def find_population_tif(country_name):
-    """全局搜索人口 TIF 文件"""
+    """Search recursively for population TIF files."""
     token = POP_NAME_OVERRIDES.get(country_name, country_name)
     targets = [normalize_name(token), normalize_name(country_name)]
     
@@ -104,20 +104,20 @@ def find_population_tif(country_name):
     return None
 
 def get_country_geom(gdf, country_name):
-    """安全获取国家边界 geometry (增强兼容版)"""
-    # 1. 优先去字典里找有没有官方真名，没有就用原名
+    """Retrieve country boundary geometry with compatible name matching."""
+    # 1. Resolve an alias; otherwise retain the original name
     search_name = BOUNDARY_NAME_OVERRIDES.get(country_name, country_name)
     
     try:
-        # 2. 尝试精确匹配 gaul0_name 字段 (不替换空格)
+        # 2. Match gaul0_name exactly, retaining spaces
         geom = gdf[gdf['gaul0_name'] == search_name]
         if not geom.empty: return geom
         
-        # 3. 尝试匹配替换下划线后的 gaul0_name
+        # 3. Retry gaul0_name with underscores replaced
         geom = gdf[gdf['gaul0_name'].str.replace(' ', '_') == search_name] 
         if not geom.empty: return geom
         
-        # 4. 如果有 NAME 字段，用同样的逻辑查一遍 NAME
+        # 4. Apply the same matching rules to NAME if available
         if 'NAME' in gdf.columns:
             geom = gdf[gdf['NAME'] == search_name]
             if not geom.empty: return geom
@@ -128,39 +128,39 @@ def get_country_geom(gdf, country_name):
     except Exception:
         pass
         
-    return gpd.GeoDataFrame() # 如果各种姿势都找不到，返回空
+    return gpd.GeoDataFrame() # Return empty if no name matches.
 
 def check_data_completeness(continent, country_name, gdf):
-    """【新增】检查该国所需的所有数据是否齐备，返回缺失项列表"""
+    """Check required country inputs and return missing items."""
     missing_items = []
     
-    # 1. 检查人口数据
+    # 1. Check population data
     if not find_population_tif(country_name):
         missing_items.append("人口栅格(Pop TIF)")
         
-    # 2. 检查边界数据
+    # 2. Check boundary data
     country_geom = get_country_geom(gdf, country_name)
     if country_geom.empty:
         missing_items.append("边界要素(Boundary)")
 
-    # 3. 检查三种强度的图层
+    # 3. Check all three intensity layers
     country_otsu_dir = os.path.join(OTSU_ROOT, continent, country_name)
     for intensity in INTENSITIES:
-        short_name = intensity.split('_')[0] # 提取 High/Medium/Low 用于简写报错
+        short_name = intensity.split('_')[0] # Extract High/Medium/Low for concise error messages.
         
-        # 检查 Deviation TIF
+        # Check the SDI TIF.
         dev_tif = os.path.join(DEV_TEMP_ROOT, f"{intensity}_accessibility.tif", f"{country_name}_deviation.tif")
         if not os.path.exists(dev_tif):
             missing_items.append(f"偏离图({short_name})")
             
-        # 检查 OTSU (至少需存在一个城市的对应强度分类)
+        # Check for at least one city-level OTSU classification of this intensity.
         otsu_paths = glob.glob(os.path.join(country_otsu_dir, "*", f"UrbanRural_OTSU_{intensity}_accessibility.tif"))
         if not otsu_paths:
             missing_items.append(f"OTSU分类({short_name})")
             
     return missing_items, country_geom
 
-# ================= 3. 核心计算逻辑 =================
+# 3. Core calculations
 def load_population_points(pop_tif_path, country_geom):
     with rasterio.open(pop_tif_path) as src:
         geom_proj = country_geom.to_crs(src.crs)
@@ -191,7 +191,7 @@ def process_country_statistics(continent, country_name, intensity, country_geom)
     pop_lons, pop_lats, pop_vals = load_population_points(pop_tif, country_geom)
     if len(pop_vals) == 0: return None
 
-    # 采样 Deviation 值
+    # Sample SDI values.
     with rasterio.open(dev_tif) as src_dev:
         rows_d, cols_d = rasterio.transform.rowcol(src_dev.transform, pop_lons, pop_lats)
         rows_d, cols_d = np.array(rows_d), np.array(cols_d)
@@ -200,7 +200,7 @@ def process_country_statistics(continent, country_name, intensity, country_geom)
         dev_vals = np.full(len(pop_lons), np.nan)
         dev_vals[mask_d] = dev_data[rows_d[mask_d], cols_d[mask_d]]
 
-    # 采样 OTSU 值
+    # Sample OTSU values.
     src_otsu_list = [WarpedVRT(rasterio.open(f), nodata=0) for f in otsu_paths]
     otsu_mosaic, otsu_transform = merge(src_otsu_list, method='first', nodata=0)
     for s in src_otsu_list: s.close()
@@ -228,13 +228,13 @@ def process_country_statistics(continent, country_name, intensity, country_geom)
             })
     return results
 
-# ================= 4. 主流程 =================
+# 4. Main workflow
 def main():
     print("🌍 开始计算全球图 D (雨云图) 所需的国家人口加权偏离指数...")
     print("加载全球国家边界文件...")
     gdf = gpd.read_file(BOUNDARIES_GPKG)
     
-    # -------- 【新增：读取已完成名单，实现断点续传】 --------
+    # Read completed countries to resume processing.
     processed_countries = set()
     if os.path.exists(OUTPUT_CSV):
         try:
@@ -256,7 +256,7 @@ def main():
         countries = [d for d in os.listdir(cont_path) if os.path.isdir(os.path.join(cont_path, d))]
         
         for coun in countries:
-            # -------- 【新增：如果已经在历史 CSV 中，直接跳过预检和计算】 --------
+            # Skip checks and calculations for countries already in the CSV.
             if coun in processed_countries:
                 continue 
             # ----------------------------------------------------------------
@@ -280,7 +280,7 @@ def main():
         return
 
     # ----------------------------------------------------
-    # 正式计算阶段 (仅处理预检合格的国家)
+    # Process countries that pass input checks.
     # ----------------------------------------------------
     all_results = []
     for intensity in INTENSITIES:
@@ -293,15 +293,15 @@ def main():
                 all_results.extend(res)
     
     # ----------------------------------------------------
-    # 输出阶段
+    # Write output.
     # ----------------------------------------------------
     if all_results:
         os.makedirs(os.path.dirname(OUTPUT_CSV), exist_ok=True)
         df_out = pd.DataFrame(all_results)
         
-        # -------- 【修改：改为追加模式 mode='a'】 --------
+        # Append records using mode='a'.
         file_exists = os.path.exists(OUTPUT_CSV)
-        # mode='a' 表示追加，header=not file_exists 表示如果文件不存在才写表头
+        # Write the header only if the output file does not exist.
         df_out.to_csv(OUTPUT_CSV, mode='a', index=False, header=not file_exists, encoding="utf-8-sig")
         # -------------------------------------------------
         

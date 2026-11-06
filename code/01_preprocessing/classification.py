@@ -5,43 +5,43 @@ import re
 import time
 import warnings
 
-# 忽略几何操作警告
+# Ignore geometry-operation warnings.
 warnings.filterwarnings("ignore")
 
-# ================= 1. 配置路径 =================
+# 1. Paths
 input_folder = r"/home/storageSDA1/fyz_zrh/experience/data/OSM数据/try/"
 base_output_dir = r"/home/storageSDA1/fyz_zrh/experience_new/classification_137_with_grass/Europe"
 
-# 全局统一输出坐标系（GeoJSON 推荐使用 WGS84）
+# Output CRS; WGS84 is recommended for GeoJSON.
 GLOBAL_OUTPUT_CRS = "EPSG:4326"
-# 自动检测失败时的兜底投影（全球可用）
+# Fallback CRS when automatic detection fails.
 FALLBACK_PROCESS_CRS = "EPSG:3857"
-# 是否自动按每个国家检测处理投影（True 更精细，False 更快）
+# Detect the processing CRS for each country; disabling detection is faster.
 USE_AUTO_DETECT_CRS = False
-# 快速模式下固定使用的处理投影
+# Fixed processing CRS for fast mode.
 FIXED_PROCESS_CRS = "EPSG:3857"
-# 已完成或暂时不处理的城市（按输出城市名匹配，如 Canada、United_States）
+# Skip completed or excluded locations by output name (e.g. Canada, United_States).
 SKIP_CITIES = {""}
 
 
 def log_step(message):
-    """统一工作流程日志，便于长任务时观察执行进度。"""
+    """Log workflow progress during long-running tasks."""
     print(f"[Workflow] {message}", flush=True)
 
 
 def normalize_city_name(name):
-    """统一城市名称格式，便于跳过列表匹配。"""
+    """Standardize city names for matching the skip list."""
     return str(name).strip().replace("-", " ").title().replace(" ", "_")
 
 
 SKIP_CITIES_NORMALIZED = {normalize_city_name(city) for city in SKIP_CITIES}
 
 
-# ================= 2. 分类定义 =================
-# 分类依据：用户指定的 osm_sport_tags_deepseek(1).csv，sport_rank 3/2/1。
-# 高/中/低分别64/45/28个唯一(key, value)规则，共137个。
-# 按参考表原样保留值；其中 sport=pes?pallo 的拼写待核对原始标签。
-# 低强度恢复landuse=grass；本规则版本与旧no-grass结果不可直接等同。
+# 2. Classification rules
+# Rules from osm_sport_tags_deepseek(1).csv; sport_rank = 3/2/1.
+# High/medium/low: 64/45/28 unique (key, value) rules; 137 in total.
+# Retain reference values; verify sport=pes?pallo against the source tag.
+# Low intensity includes landuse=grass; this version differs from the no-grass rules.
 SPORT_CLASSES = {
     "Medium_Intensity_Sports": {
         ("building", "riding_hall"),
@@ -202,7 +202,7 @@ READ_COLUMNS = ["geometry"] + TAG_COLUMNS
 
 
 def split_tag_values(raw_value):
-    """将 OSM 标签中的分号多值拆分并标准化。"""
+    """Split and normalize semicolon-separated OSM tag values."""
     if pd.isna(raw_value):
         return []
     normalized = str(raw_value).strip().lower()
@@ -213,7 +213,7 @@ def split_tag_values(raw_value):
 
 
 def read_layer_optimized(file_path, layer):
-    """优先按列裁剪读取，失败时退回默认读取。"""
+    """Read selected columns when supported; otherwise use the default reader."""
     try:
         return gpd.read_file(file_path, layer=layer, columns=READ_COLUMNS)
     except Exception:
@@ -221,7 +221,7 @@ def read_layer_optimized(file_path, layer):
 
 
 def classify_by_tags(row):
-    """逐行匹配标签，命中后按优先级返回分类。"""
+    """Match tags row by row and return the highest-priority class."""
     for cls in PRIORITY_ORDER:
         rule_set = SPORT_CLASSES[cls]
         for col in TAG_COLUMNS:
@@ -234,7 +234,7 @@ def classify_by_tags(row):
 
 
 def ensure_wgs84(gdf):
-    """确保输入先处于经纬度坐标，便于自动估算 UTM。"""
+    """Convert to geographic coordinates before estimating the UTM CRS."""
     if gdf.crs is None:
         gdf = gdf.set_crs(GLOBAL_OUTPUT_CRS)
     if gdf.crs.to_string() != GLOBAL_OUTPUT_CRS:
@@ -243,7 +243,7 @@ def ensure_wgs84(gdf):
 
 
 def detect_processing_crs(file_path, layers):
-    """按输入国家/城市数据自动选择处理投影：优先 UTM，失败则回退 3857。"""
+    """Select a local UTM CRS; fall back to EPSG:3857 if detection fails."""
     for layer in layers:
         try:
             sample = gpd.read_file(file_path, layer=layer)
@@ -263,7 +263,7 @@ def detect_processing_crs(file_path, layers):
 
 
 def resolve_processing_crs(file_path, layers):
-    """根据配置返回处理投影：快速固定模式或自动检测模式。"""
+    """Return the fixed or automatically detected processing CRS."""
     if USE_AUTO_DETECT_CRS:
         return detect_processing_crs(file_path, layers), "auto-detected"
     return FIXED_PROCESS_CRS, "fixed"
@@ -273,7 +273,7 @@ def to_geo_df(df_like, crs):
     return gpd.GeoDataFrame(df_like, geometry="geometry", crs=crs)
 
 
-# ================= 3. 批量循环处理 =================
+# 3. Batch processing
 layers_to_read = ["multipolygons"]
 pbf_files = [f for f in os.listdir(input_folder) if f.endswith(".pbf")]
 total_files = len(pbf_files)
@@ -293,7 +293,7 @@ processed_files = 0
 created_geojson_files = 0
 
 for idx, pbf_file in enumerate(pbf_files, start=1):
-    # --- 城市名识别逻辑 ---
+    # Identify city names.
     city_t0 = time.perf_counter()
     log_step(f"[{idx}/{total_files}] Start processing file: {pbf_file}")
 
@@ -378,7 +378,7 @@ for idx, pbf_file in enumerate(pbf_files, start=1):
     log_step(f"[{idx}/{total_files}] Running geometry post-processing")
     gdf_combined = to_geo_df(pd.concat(all_features, ignore_index=True), process_crs)
 
-    # --- 4. 几何逻辑处理 ---
+    # 4. Process geometries
     res = {}
     for cls in PRIORITY_ORDER:
         res[cls] = gdf_combined[gdf_combined["sport_class"] == cls].copy()
@@ -414,7 +414,7 @@ for idx, pbf_file in enumerate(pbf_files, start=1):
         f"[{idx}/{total_files}] Geometry post-processing done in {post_seconds:.2f}s"
     )
 
-    # --- 5. 格式化输出 ---
+    # 5. Format output
     export_t0 = time.perf_counter()
     city_output_dir = os.path.join(base_output_dir, city_display)
     os.makedirs(city_output_dir, exist_ok=True)

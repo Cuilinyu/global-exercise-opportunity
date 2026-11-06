@@ -1,32 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""
-为论文 Results 3.3 / 3.4 输出可直接引用的 GAM 趋势诊断数据。
-
-设计原则
---------
-1. 不重新发明数据清洗规则：直接复用你现有 5 份绘图代码中的 load_and_prepare()/load_and_merge()。
-2. 健康分析与发展背景分析完全分开输出：
-   OUTPUT_ROOT/health/
-   OUTPUT_ROOT/development/
-3. 主输出包括：
-   - 模型摘要（N、R²、CV-R²、EDF、AIC/GCV）
-   - GAM 曲线密集网格
-   - 曲线一阶导数及 bootstrap 95% CI
-   - 显著上升/下降区间（避免凭肉眼说“约 0.5”）
-   - 局部极值/转折点
-   - P05/P10/P25/P50/P75/P90/P95、均值、SD、范围
-   - 直方图 bin/count（与论文边缘直方图的分布叙事对应）
-   - 实际进入模型的国家级数据
-   - 发展变量相对贡献率，并原位同步补充表4、5（A/B）、6
-
-健康分析覆盖综合及高、中、低强度可达性。
-发展背景分析分别诊断 GDP、城市化率及车辆拥有量，保留原多变量模型。
-
-重要说明
---------
-显著趋势区间来自 bootstrap 后“一阶导数 95% CI 是否完全高于/低于 0”。
-这是用于支持“在哪个区间上升/下降”的辅助诊断，不替代 GAM 主模型本身。
+"""Export GAM trend diagnostics for Results 3.3/3.4. Reuse
+load_and_prepare()/load_and_merge() from the five plotting scripts. Save health and
+development outputs under OUTPUT_ROOT/health/ and OUTPUT_ROOT/development/. Outputs
+include N, R², CV-R², EDF, AIC/GCV, curve grids, first derivatives with bootstrap 95%
+confidence intervals, supported increasing/decreasing intervals, extrema, turning
+points, P05/P10/P25/P50/P75/P90/P95, means, standard deviations, ranges, histogram
+counts and country-level model data. Also export development-variable contributions and
+update Supplementary Tables 4, 5 (A/B) and 6. Health analyses cover composite and high-,
+medium- and low-intensity accessibility. Diagnose GDP, urbanization and vehicle
+ownership within the original multivariable development model. A trend interval requires
+the derivative's bootstrap 95% confidence interval to exclude zero; this diagnostic
+supplements the fitted GAM.
 """
 
 import os
@@ -51,12 +36,12 @@ from sklearn.model_selection import KFold
 warnings.filterwarnings("ignore")
 
 # =============================================================================
-# 1. 用户配置
+# 1. Configuration
 # =============================================================================
 
-# 本脚本与 5 份原始绘图代码放在同一个文件夹。
-# 这里不再硬编码完整文件名，而是按关键词自动寻找，
-# 因此即使文件名里有空格、(1)、(2) 等后缀也能识别。
+# Place this script alongside the five source plotting scripts.
+# Find source scripts by keywords rather than exact filenames.
+# Allow spaces and suffixes such as (1) or (2).
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 def find_source_script(keyword):
@@ -69,7 +54,7 @@ def find_source_script(keyword):
         raise FileNotFoundError(
             f"在 {SCRIPT_DIR} 中找不到包含关键词 {keyword!r} 的 Python 文件。"
         )
-    # 若有多个候选，优先文件名较短者（通常是不带 (1)/(2)/(3) 的当前版本）
+    # If several candidates match, prefer the shortest filename.
     candidates = sorted(candidates, key=lambda p: (len(p.name), p.name.lower()))
     if len(candidates) > 1:
         print(f"[warning] {keyword} 找到多个候选，使用：{candidates[0].name}")
@@ -87,10 +72,10 @@ OUTPUT_ROOT = SCRIPT_DIR.parents[2] / "Codex工作区" / "GAM_trend_diagnostics"
 HEALTH_DIR = OUTPUT_ROOT / "health"
 DEVELOPMENT_DIR = OUTPUT_ROOT / "development"
 TABLE_DIR = SCRIPT_DIR.parents[2] / "论文初稿英语" / "论文表格"
-# 身体活动不足统一采用大洲固定效应模型：趋势区间和全部统计量均来自FE。
+# Use the continent fixed-effects model for all physical inactivity diagnostics.
 TABLE4_INACTIVITY_OUTCOME = "Physical_Inactivity_Continent_FE"
 
-# 四种健康结局均分析综合及高、中、低强度可达性。
+# Analyze composite and high-, medium- and low-intensity accessibility for all four health outcomes.
 HEALTH_ACCESS_TYPES = [
     "Composite_Accessibility",
     "High_Intensity_Sports_accessibility",
@@ -98,38 +83,38 @@ HEALTH_ACCESS_TYPES = [
     "Low_Intensity_Sports_accessibility",
 ]
 
-# 原多变量模型各平滑项的显示尺度；不重排预测变量或更改模型。
+# Display scales for smooth terms; retain predictor order and model specification.
 DEVELOPMENT_EXPOSURES = [
     ("Log_GDP", "exp"),
     ("Urbanization_Rate", "identity"),
     ("Log_Vehicle", "expm1"),
 ]
 
-# 曲线网格点数；越大，区间定位越细。
+# Curve-grid resolution; more points give finer interval estimates.
 GRID_N = 301
 
-# Bootstrap 次数：正式结果建议 300~500；先试跑可改成 100。
+# Bootstrap replicates: 300-500 for final estimates; 100 for a trial run.
 BOOTSTRAP_N = 300
 BOOTSTRAP_RANDOM_STATE = 20260927
 
-# 只在 x 的 P05-P95 核心数据范围内判定“显著区间/转折点”，
-# 避免少数极端国家导致 GAM 尾部波动。
+# Identify supported trend intervals and turning points within P05-P95 of exposure.
+# Restrict inference to limit tail fluctuations driven by sparse observations.
 CORE_Q_LOW = 0.05
 CORE_Q_HIGH = 0.95
 
-# 显著区间至少连续多少个网格点，避免极短噪声片段。
+# Minimum consecutive grid points for a supported trend interval.
 MIN_INTERVAL_POINTS = 6
 
-# 直方图输出 bin 数；原图普遍使用 35。
+# Histogram bin count; source figures generally use 35.
 HIST_BINS = 35
 
-# 交叉验证参数（只用于统一输出 CV-R²；优先继承原代码的设置）。
+# Cross-validation settings for cross-validated R²; inherit source settings where available.
 DEFAULT_CV_FOLDS = 5
 DEFAULT_CV_RANDOM_STATE = 42
 
 
 # =============================================================================
-# 2. 动态导入原始绘图脚本
+# 2. Dynamically import source plotting scripts
 # =============================================================================
 
 def load_module(module_name, path):
@@ -148,7 +133,7 @@ def load_module(module_name, path):
 
 
 # =============================================================================
-# 3. 通用统计工具
+# 3. Shared statistical utilities
 # =============================================================================
 
 def safe_float(x):
@@ -276,15 +261,15 @@ def make_eval_matrix(x_grid, X_reference, term_idx=0):
 
 
 def partial_curve_on_grid(gam, x_grid, X_reference, y, center_style="center", term_idx=0):
-    """诊断指定平滑项，其余预测变量固定在中位数。"""
+    """Diagnose one smooth term while holding other predictors at their medians."""
     X_eval = make_eval_matrix(x_grid, X_reference, term_idx=term_idx)
     effect = np.asarray(gam.partial_dependence(term=term_idx, X=X_eval), dtype=float)
 
     if center_style == "no_center":
-        # CPHI 原代码：mean(y) + partial effect
+        # CPHI display scale: mean(y) + partial effect.
         curve = np.nanmean(y) + effect
     else:
-        # Life / Obesity / Inactivity / development 原代码：
+        # Display scales used by the life expectancy, obesity, inactivity and development scripts.
         # effect - mean(effect) + mean(y)
         curve = effect - np.nanmean(effect) + np.nanmean(y)
     return curve
@@ -372,7 +357,9 @@ def bootstrap_curve_derivatives(X, y, fit_factory, x_grid,
                                 center_style="center", y_transform="identity",
                                 n_boot=BOOTSTRAP_N, seed=BOOTSTRAP_RANDOM_STATE,
                                 term_idx=0):
-    """Bootstrap GAM，输出 display-scale 曲线的一阶导数 CI。"""
+    """Bootstrap the GAM to estimate confidence intervals for display-scale first
+    derivatives.
+    """
     X = np.asarray(X, dtype=float)
     y = np.asarray(y, dtype=float)
     rng = np.random.default_rng(seed)
@@ -430,7 +417,9 @@ def analyze_one_model(
     cv_random_state=42,
     term_idx=0,
 ):
-    """单个 GAM 输出模型、曲线、导数、转折点、区间、分布和国家数据。"""
+    """Export model, curve, derivative, turning-point, interval, distribution and country
+    diagnostics for one GAM.
+    """
     X = np.asarray(X, dtype=float)
     y = np.asarray(y, dtype=float)
     x = X[:, term_idx]
@@ -474,7 +463,7 @@ def analyze_one_model(
     x_obs_display = transform_x(x, x_transform)
     y_obs_display = transform_y(y, y_transform)
 
-    # 模型摘要
+    # Model summary.
     summary = model_summary(
         gam, X, y, fit_factory,
         analysis_group, outcome, exposure,
@@ -491,7 +480,7 @@ def analyze_one_model(
         "Core_X_P95_Display": float(transform_x([q95], x_transform)[0]),
     })
 
-    # 曲线网格
+    # Curve grid.
     curve_rows = []
     for i in range(len(x_grid)):
         trend = "not_significant"
@@ -518,7 +507,7 @@ def analyze_one_model(
             "Trend_Significance": trend,
         })
 
-    # 显著区间
+    # Intervals with derivative confidence intervals excluding zero.
     interval_rows = merge_significant_intervals(
         x_grid, d_lo, d_hi, q05, q95, MIN_INTERVAL_POINTS
     )
@@ -531,7 +520,7 @@ def analyze_one_model(
             "End_X_Display": float(transform_x([row["End_X_Model_Scale"]], x_transform)[0]),
         })
 
-    # 转折点
+    # Turning points.
     turning_rows = detect_turning_points(x_grid, curve_display, q05, q95)
     for row in turning_rows:
         row.update({
@@ -541,7 +530,7 @@ def analyze_one_model(
             "X_Display_Scale": float(transform_x([row["X_Model_Scale"]], x_transform)[0]),
         })
 
-    # 分布摘要：暴露 + 结局
+    # Exposure and outcome distribution summaries.
     dist_rows = [
         quantile_summary(x, analysis_group, f"{exposure}__model_scale", "model"),
         quantile_summary(x_obs_display, analysis_group, f"{exposure}__display_scale", "display"),
@@ -554,7 +543,7 @@ def analyze_one_model(
     hist_rows.extend(histogram_rows(x_obs_display, analysis_group, f"{exposure}__display_scale"))
     hist_rows.extend(histogram_rows(y_obs_display, analysis_group, f"{outcome}__display_scale"))
 
-    # 实际国家数据
+    # Country-level model data.
     country = data.copy()
     country.insert(0, "Analysis_Group", analysis_group)
     country.insert(1, "Outcome", outcome)
@@ -568,7 +557,7 @@ def analyze_one_model(
 
 
 # =============================================================================
-# 4. 健康分析：复用四份健康代码的数据加载与模型设定
+# 4. Reuse data readers and model specifications for the four health analyses
 # =============================================================================
 
 def run_health_analysis(mod_cphi, mod_life, mod_obesity, mod_inactivity):
@@ -583,12 +572,12 @@ def run_health_analysis(mod_cphi, mod_life, mod_obesity, mod_inactivity):
     # ---------- CPHI ----------
     df_cphi = mod_cphi.load_and_prepare()
 
-    # 注意：原 CPHI 脚本读取 CHI_distance_100 后，会统一重命名为 CPHI_Distance。
-    # 因此 load_and_prepare() 返回的数据框里应使用 CPHI_Distance，
-    # 不能继续用原始输入列名 CHI_distance_100。
+    # The CPHI reader renames CHI_distance_100 to CPHI_Distance.
+    # Use CPHI_Distance in the returned data frame.
+    # The original CHI_distance_100 column is no longer available after renaming.
     cphi_outcome_col = "CPHI_Distance"
     if cphi_outcome_col not in df_cphi.columns:
-        # 兼容未来版本：如果原脚本未重命名，再尝试它配置的原始列名。
+        # Fall back to the configured source column if a version retains its original name.
         raw_name = getattr(mod_cphi, "CPHI_COLUMN", None)
         if raw_name in df_cphi.columns:
             cphi_outcome_col = raw_name
@@ -622,7 +611,7 @@ def run_health_analysis(mod_cphi, mod_life, mod_obesity, mod_inactivity):
 
     # ---------- Life expectancy ----------
     df_life, _ = mod_life.load_and_prepare()
-    # build_model_arrays() 要求 Adjusted_* 字段，因此沿用原主程序做法先生成它们。
+    # build_model_arrays() requires Adjusted_* fields; create them as in the source workflow.
     df_life, _ = mod_life.create_all_adjusted_accessibilities(df_life)
 
     for access_col in HEALTH_ACCESS_TYPES:
@@ -646,7 +635,7 @@ def run_health_analysis(mod_cphi, mod_life, mod_obesity, mod_inactivity):
             "Health", "Obesity_Rate", access_col, data, X, y,
             fit_factory=mod_obesity.fit_gam_matrix,
             x_transform="identity" if access_col == "Composite_Accessibility" else "expm1",
-            y_transform="exp",  # 原模型是 ln(obesity)，输出时还原为 %
+            y_transform="exp",  # Back-transform the ln(obesity) model output to percentages.
             center_style="center",
             cv_folds=getattr(mod_obesity, "CV_FOLDS", DEFAULT_CV_FOLDS),
             cv_random_state=getattr(mod_obesity, "CV_RANDOM_STATE", DEFAULT_CV_RANDOM_STATE),
@@ -655,12 +644,12 @@ def run_health_analysis(mod_cphi, mod_life, mod_obesity, mod_inactivity):
 
     # ---------- Physical inactivity ----------
     df_inact = mod_inactivity.load_and_prepare()
-    # load_and_prepare() 某些版本返回 (df, rows)，兼容处理。
+    # Allow load_and_prepare() to return either a data frame or (df, rows).
     if isinstance(df_inact, tuple):
         df_inact = df_inact[0]
 
     for access_col in HEALTH_ACCESS_TYPES:
-        # 所有身体活动不足诊断统一使用FE，不混入基线模型统计量。
+        # Use fixed-effects statistics consistently for physical inactivity diagnostics.
         data_fe, X_fe, y_fe, *_ = mod_inactivity.prepare_model_data(
             df_inact, access_col, include_continent_fe=True
         )
@@ -690,7 +679,7 @@ def _append_result(result, summaries, curves, intervals, turnings, distributions
 
 
 # =============================================================================
-# 5. 发展背景分析：单独复用 Fig.4 原代码
+# 5. Reuse the Fig. 4 development analysis
 # =============================================================================
 
 def run_development_analysis(mod_dev):
@@ -705,7 +694,7 @@ def run_development_analysis(mod_dev):
 
     merged, _ = mod_dev.load_and_merge()
 
-    # 先单独输出 Fig.4a/b 对应的发展变量分布。
+    # Export development-variable distributions for Fig. 4a/b.
     for col, label, scale in [
         ("GDP_per_capita_USD", "GDP_per_capita_USD", "original"),
         ("Log_GDP", "Log_GDP", "log"),
@@ -730,7 +719,7 @@ def run_development_analysis(mod_dev):
         valid = np.isfinite(X).all(axis=1) & np.isfinite(y)
         data, X, y = data.loc[valid].reset_index(drop=True), X[valid], y[valid]
 
-        # 分别诊断同一模型中的三个平滑项；预测变量次序保持不变。
+        # Diagnose the three smooth terms separately, retaining predictor order.
         for exposure, x_transform in DEVELOPMENT_EXPOSURES:
             term_idx = list(mod_dev.PREDICTOR_COLUMNS).index(exposure)
             result = analyze_one_model(
@@ -750,7 +739,7 @@ def run_development_analysis(mod_dev):
             )
             _append_result(result, summaries, curves, intervals, turnings, distributions, histograms, country_tables)
 
-        # 与原发展模型一致：逐个移除变量，将正的样本内 R²损失归一化。
+        # Normalize positive in-sample R² losses from dropping each variable, as in the source model.
         contribution_rows.extend(mod_dev.variable_contribution_by_drop_one(
             X, y,
             {"R2_InSample": result[0]["R2"], "CV_R2": result[0]["CV_R2"]},
@@ -766,7 +755,7 @@ def run_development_analysis(mod_dev):
 
 
 # =============================================================================
-# 6. 保存
+# 6. Save results
 # =============================================================================
 
 def save_outputs(output_dir, prefix, outputs):
@@ -845,7 +834,7 @@ def _one_summary(frame, outcome, exposure):
 
 def _interval_text(intervals, summary, outcome, exposure, decimals=2):
     model = _one_summary(summary, outcome, exposure)
-    # 无区间与计算失败不同；失败时禁止将空结果写成“没有显著区间”。
+    # Distinguish an unsupported trend from a failed calculation; do not report failures as absent intervals.
     if int(model["Bootstrap_Successful"]) != int(model["Bootstrap_Requested"]):
         raise ValueError(f"Incomplete bootstrap: {outcome}/{exposure}")
     selected = intervals[(intervals["Outcome"] == outcome) & (intervals["Exposure"] == exposure)]

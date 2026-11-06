@@ -8,7 +8,7 @@ from rasterio.enums import Resampling
 from rasterio.warp import reproject, transform_bounds
 from rasterio.windows import Window, from_bounds, transform as window_transform
 
-# ========================= 1. 路径 =========================
+# 1. Paths
 
 ROOT = Path("/mnt/orico2/fyz_zrh/experience_new")
 
@@ -55,7 +55,7 @@ REGION_ORDER = [
 ]
 
 
-# ========================= 2. 基础函数 =========================
+# 2. Utilities
 
 def read(src, window=None):
     a = src.read(1, window=window, masked=True)
@@ -175,7 +175,7 @@ def add(st, x, p, m):
     st["n"] += int(v.size)
 
 
-# ========================= 3. 主统计 =========================
+# 3. Main statistics
 
 def main():
     required = [
@@ -268,7 +268,7 @@ def main():
             if not np.any(valid):
                 continue
 
-            # 国家内去重
+            # Deduplicate pixels within each country.
             rows = np.arange(
                 int(w.row_off),
                 int(w.row_off + w.height),
@@ -316,7 +316,7 @@ def main():
                 valid.shape
             )
 
-            # 大洲 + Global 同时累积
+            # Accumulate continent and global statistics together.
             for cls, stype in SETTLEMENTS.items():
                 m = (
                     valid
@@ -351,7 +351,7 @@ def main():
                     )
 
     # =========================
-    # 4. 大洲 × 聚居类型 × 强度
+    # 4. Continent by settlement type by intensity
     # =========================
 
     rows = []
@@ -488,7 +488,7 @@ def main():
     )
 
     # =========================
-    # 5. 聚居类型汇总
+    # 5. Settlement-type summaries
     # =========================
 
     summary = (
@@ -526,7 +526,7 @@ def main():
     )
 
     # =========================
-    # 6. 大洲 / Global 总人口 SDI 阈值统计
+    # 6. Continent and global population shares by SDI threshold
     # =========================
 
     threshold_rows = []

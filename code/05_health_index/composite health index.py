@@ -1,50 +1,22 @@
 # -*- coding: utf-8 -*-
 
-"""
-三个健康指标综合指数比较
-============================================================
-
-指标：
-1. Life expectancy：越高越健康
-2. Insufficient physical activity：越低越健康
-3. Obesity：越低越健康
-
-输出三种综合健康指标：
-
-1. Arithmetic Health Index
-   等权算术平均
-   允许不同健康维度相互补偿
-
-2. Geometric Health Index
-   几何平均
-   对短板更敏感，不允许一个特别差的维度被其他维度完全补偿
-
-3. Distance-to-Ideal Health Index
-   距离理想状态法
-   衡量一个国家距离“高寿命 + 低活动不足 + 低肥胖”的理想状态有多近
-
-三个指数统一满足：
-0 = 较差
-1 = 较好
-
-同时输出：
-- 各国三个标准化健康指标
-- 三种综合健康指数
-- 三种指数之间的相关性
-- 国家排名
-- 各种方法的描述统计
-- 综合指数与原始三个健康指标的相关关系
-- 综合指数比较图
+"""Compare three composite health indices using life expectancy (higher is healthier),
+insufficient physical activity and obesity (lower is healthier). The arithmetic mean
+allows compensation across dimensions; the geometric mean penalizes low scores more
+strongly. The distance-to-ideal index measures proximity to high life expectancy, low
+inactivity and low obesity. All indices range from 0 (poorer) to 1 (better health).
+Export normalized indicators, composite indices, correlations, country rankings,
+descriptive statistics and comparison figures.
 """
 
 # ============================================================
-# 0. 用户配置区域
+# 0. Configuration
 # ============================================================
 
 import os
 
 # ------------------------------------------------------------
-# 输入文件
+# Input files.
 # ------------------------------------------------------------
 
 LIFE_EXPECTANCY_FILE = r"D:\科研小组\数据\数据来源\hale_data.csv"
@@ -55,7 +27,7 @@ INACTIVITY_FILE = r"D:\科研小组\数据\数据来源\insufficient physical ac
 
 
 # ------------------------------------------------------------
-# 输出文件夹
+# Output directory.
 # ------------------------------------------------------------
 
 OUTPUT_DIR = r"D:\科研小组\数据\数据来源\Composite_Health_Index"
@@ -64,24 +36,24 @@ os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
 # ------------------------------------------------------------
-# 分析年份
+# Analysis year.
 # ------------------------------------------------------------
 
 YEAR = 2021
 
 
 # ------------------------------------------------------------
-# 是否对极端值进行截尾
+# Clip extreme values before normalization.
 #
 # True：
-# 使用2.5%和97.5%分位数作为min-max标准化边界
-# 可以减少极端国家对归一化结果的影响
+# Use the 2.5th and 97.5th percentiles as min-max bounds.
+# Limit the influence of extreme country values on normalization.
 #
 # False：
-# 使用样本真实最小值和最大值
+# Use the observed minimum and maximum.
 #
-# 我建议先用True作为主分析，
-# False作为敏感性分析
+# Use True for the primary analysis.
+# Use False for the normalization sensitivity analysis.
 # ------------------------------------------------------------
 
 USE_ROBUST_BOUNDS = True
@@ -91,7 +63,7 @@ UPPER_QUANTILE = 0.975
 
 
 # ============================================================
-# 1. 导入库
+# 1. Imports
 # ============================================================
 
 import numpy as np
@@ -102,15 +74,12 @@ from scipy.stats import pearsonr, spearmanr
 
 
 # ============================================================
-# 2. 读取Life expectancy
+# 2. Read life expectancy
 # ============================================================
 
 def load_life_expectancy(path, year):
 
-    """
-    默认按照World Bank WDI格式读取。
-    前4行为说明，第5行为正式表头。
-    """
+    """Read World Bank WDI data, skipping four metadata rows before the header."""
 
     df = pd.read_csv(
         path,
@@ -143,7 +112,7 @@ def load_life_expectancy(path, year):
         errors="coerce"
     )
 
-    # 只保留ISO3国家
+    # Retain ISO3 country records.
     result = result[
         result["ISO3"].astype(str).str.len() == 3
     ].copy()
@@ -152,7 +121,7 @@ def load_life_expectancy(path, year):
 
 
 # ============================================================
-# 3. 读取WHO肥胖数据
+# 3. Read WHO obesity data
 # ============================================================
 
 def load_obesity(path, year):
@@ -188,7 +157,7 @@ def load_obesity(path, year):
 
 
 # ============================================================
-# 4. 读取WHO身体活动不足数据
+# 4. Read WHO physical inactivity data
 # ============================================================
 
 def load_inactivity(path, year):
@@ -224,7 +193,7 @@ def load_inactivity(path, year):
 
 
 # ============================================================
-# 5. 读取并合并
+# 5. Read and merge data
 # ============================================================
 
 print("=" * 70)
@@ -284,14 +253,12 @@ print(f"共同完整国家数 N = {len(df)}")
 
 
 # ============================================================
-# 6. 定义归一化函数
+# 6. Define normalization functions
 # ============================================================
 
 def get_bounds(series):
 
-    """
-    返回归一化上下界。
-    """
+    """Return normalization bounds."""
 
     if USE_ROBUST_BOUNDS:
 
@@ -313,10 +280,7 @@ def get_bounds(series):
 
 def normalize_positive(series):
 
-    """
-    正向指标：
-    越高越健康
-    """
+    """Normalize an indicator for which higher values indicate better health."""
 
     lower, upper = get_bounds(series)
 
@@ -334,10 +298,7 @@ def normalize_positive(series):
 
 def normalize_negative(series):
 
-    """
-    负向指标：
-    越低越健康
-    """
+    """Normalize an indicator for which lower values indicate better health."""
 
     lower, upper = get_bounds(series)
 
@@ -354,7 +315,7 @@ def normalize_negative(series):
 
 
 # ============================================================
-# 7. 三项健康指标归一化
+# 7. Normalize the three health indicators
 # ============================================================
 
 df["H_LE"] = normalize_positive(
@@ -371,7 +332,7 @@ df["H_Obesity"] = normalize_negative(
 
 
 # ============================================================
-# 8. 方法1：等权算术平均
+# 8. Method 1: equal-weight arithmetic mean
 # ============================================================
 
 """
@@ -397,7 +358,7 @@ df["CHI_arithmetic"] = (
 
 
 # ============================================================
-# 9. 方法2：几何平均
+# 9. Method 2: geometric mean
 # ============================================================
 
 """
@@ -434,7 +395,7 @@ df["CHI_geometric"] = (
 
 
 # ============================================================
-# 10. 方法3：距离理想状态
+# 10. Method 3: distance to the ideal
 # ============================================================
 
 """
@@ -480,7 +441,7 @@ df["CHI_distance"] = (
 
 
 # ============================================================
-# 11. 添加0-100版本
+# 11. Add 0-100 versions
 # ============================================================
 
 df["CHI_arithmetic_100"] = (
@@ -497,7 +458,7 @@ df["CHI_distance_100"] = (
 
 
 # ============================================================
-# 12. 国家排名
+# 12. Country rankings
 # ============================================================
 
 df["Rank_arithmetic"] = (
@@ -526,7 +487,7 @@ df["Rank_distance"] = (
 
 
 # ============================================================
-# 13. 指数之间的相关性
+# 13. Correlations between indices
 # ============================================================
 
 index_columns = [
@@ -549,7 +510,7 @@ index_corr_spearman = df[
 
 
 # ============================================================
-# 14. 综合指数与三个健康指标的相关性
+# 14. Correlations with the three health indicators
 # ============================================================
 
 health_columns = [
@@ -601,7 +562,7 @@ health_index_corr = pd.DataFrame(
 
 
 # ============================================================
-# 15. 描述统计
+# 15. Descriptive statistics
 # ============================================================
 
 summary = df[
@@ -620,7 +581,7 @@ summary = df[
 
 
 # ============================================================
-# 16. 计算短板敏感性
+# 16. Sensitivity to the lowest-scoring dimension
 # ============================================================
 
 """
@@ -678,7 +639,7 @@ shortfall_df = pd.DataFrame(
 
 
 # ============================================================
-# 17. 三种方法排名差异
+# 17. Ranking differences across methods
 # ============================================================
 
 df["Rank_range"] = (
@@ -721,7 +682,7 @@ rank_difference = df.sort_values(
 
 
 # ============================================================
-# 18. 输出CSV
+# 18. Export CSV files
 # ============================================================
 
 df.to_csv(
@@ -786,7 +747,7 @@ rank_difference.to_csv(
 
 
 # ============================================================
-# 19. 图1：三种综合健康指数比较
+# 19. Figure 1: compare the three composite health indices
 # ============================================================
 
 fig, ax = plt.subplots(
@@ -827,7 +788,7 @@ plt.close(fig)
 
 
 # ============================================================
-# 20. 图2：算术平均 vs distance
+# 20. Figure 2: arithmetic mean versus distance to the ideal
 # ============================================================
 
 fig, ax = plt.subplots(
@@ -867,7 +828,7 @@ plt.close(fig)
 
 
 # ============================================================
-# 21. 图3：几何平均 vs distance
+# 21. Figure 3: geometric mean versus distance to the ideal
 # ============================================================
 
 fig, ax = plt.subplots(
@@ -907,7 +868,7 @@ plt.close(fig)
 
 
 # ============================================================
-# 22. 图4：国家排名变化最大的国家
+# 22. Figure 4: countries with the largest rank changes
 # ============================================================
 
 top_rank_change = rank_difference.head(
@@ -980,7 +941,7 @@ plt.close(fig)
 
 
 # ============================================================
-# 23. 图5：三种指数与最差健康维度关系
+# 23. Figure 5: indices versus the lowest-scoring health dimension
 # ============================================================
 
 for index_name in index_columns:
@@ -1032,7 +993,7 @@ for index_name in index_columns:
 
 
 # ============================================================
-# 24. 自动总结
+# 24. Generate summary
 # ============================================================
 
 report_file = os.path.join(
@@ -1157,7 +1118,7 @@ with open(
 
 
 # ============================================================
-# 25. 控制台输出
+# 25. Print results
 # ============================================================
 
 print()

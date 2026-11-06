@@ -24,11 +24,11 @@ OUTPUT_SVG = (
 
 
 # ============================================================
-# 中国标准地图插图的位置
+# Position of the China standard-map inset.
 #
-# 都是相对于整张图的比例：
-# X/Y 控制位置
-# W/H 控制大小
+# Coordinates are fractions of the full figure.
+# X/Y control position.
+# W/H control size.
 # ============================================================
 
 X_RATIO = 0.745
@@ -39,7 +39,7 @@ H_RATIO = 0.285
 
 
 def get_viewbox(svg_text):
-    """获取全球 SVG 的画布尺寸。"""
+    """Read the global SVG canvas dimensions."""
 
     m = re.search(
         r'viewBox=["\']([^"\']+)["\']',
@@ -55,7 +55,7 @@ def get_viewbox(svg_text):
 
 
 def svg_to_base64(path):
-    """把中国 SVG 嵌入最终 SVG，避免外部文件依赖。"""
+    """Embed the China SVG in the final SVG to avoid external file dependencies."""
 
     encoded = base64.b64encode(
         path.read_bytes()
@@ -85,7 +85,7 @@ def main():
 
     x0, y0, width, height = get_viewbox(world)
 
-    # 根据整个画布比例确定位置
+    # Position the inset relative to the full canvas.
     x = x0 + width * X_RATIO
     y = y0 + height * Y_RATIO
     w = width * W_RATIO

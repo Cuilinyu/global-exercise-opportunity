@@ -7,12 +7,12 @@ from rasterio.enums import Resampling
 from rasterio.vrt import WarpedVRT
 import traceback
 
-# ================= 1. 路径配置 =================
+# 1. Paths
 BASE_DIR = "/home/storageSDA1/fyz_zrh/experience_new"
 
 OTSU_ROOT = os.path.join(BASE_DIR, "result/Output_UrbanRural_Accessibility")
 ACC_ROOT  = os.path.join(BASE_DIR, "result/Population accessibility_gray_new(no grass)/Global(no grass)")
-OUTPUT_ROOT = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global") # 全球输出路径
+OUTPUT_ROOT = os.path.join(BASE_DIR, "result/UrbanRural_Deviation_Index_Global") # Global output path.
 BOUNDARIES_GPKG = os.path.join(BASE_DIR, "data/global_country_boundaries1.gpkg")
 
 INTENSITIES = [
@@ -23,19 +23,19 @@ INTENSITIES = [
 
 ZONE_NAMES = {1: "Rural", 2: "Suburban", 3: "Urban"}
 
-# ================= 2. 辅助函数 =================
+# 2. Utilities
 def get_acc_path_from_otsu(otsu_path):
     acc_path = otsu_path.replace(OTSU_ROOT, ACC_ROOT)
     file_name = os.path.basename(acc_path).replace("UrbanRural_OTSU_", "")
     return os.path.join(os.path.dirname(acc_path), file_name)
 
-# ================= 3. 核心计算函数 (保持你之前的修正逻辑) =================
+# 3. Core calculations
 def process_single_country(continent, country_name, intensity):
-    """计算单个国家基准并生成中间结果TIF"""
+    """Calculate a country's benchmark and generate its intermediate TIF."""
     country_otsu_dir = os.path.join(OTSU_ROOT, continent, country_name)
     if not os.path.exists(country_otsu_dir): return None
 
-    # --- Step A: 计算基准 (Stage 1) ---
+    # Step A: calculate the benchmark (Stage 1).
     zone_values = {1: [], 2: [], 3: []}
     acc_paths, otsu_paths = [], []
 
@@ -66,8 +66,8 @@ def process_single_country(continent, country_name, intensity):
         else:
             means[z] = {'mean': np.nan, 'cap': np.nan}
 
-    # --- Step B: 生成中间图 (Stage 2) ---
-    # 使用 VRT 修正块状覆盖问题 [cite: 38, 39]
+    # Step B: generate intermediate rasters (Stage 2).
+    # Use a VRT to avoid block overwrite artefacts [cite: 38, 39].
     src_acc_list = [WarpedVRT(rasterio.open(f), nodata=0) for f in acc_paths]
     acc_mosaic, acc_transform = merge(src_acc_list, method='max', nodata=0)
     
@@ -77,7 +77,7 @@ def process_single_country(continent, country_name, intensity):
     for s in src_acc_list + src_otsu_list: s.close()
 
     acc, zone = acc_mosaic[0].astype(np.float32), otsu_mosaic[0].astype(np.uint8)
-    valid = (acc >= 0) & np.isfinite(acc) & np.isin(zone, [1, 2, 3]) # 允许0值以消除空洞 [cite: 41]
+    valid = (acc >= 0) & np.isfinite(acc) & np.isin(zone, [1, 2, 3]) # Retain zero values to avoid gaps [cite: 41].
     out = np.full_like(acc, -9999.0, dtype=np.float32)
 
     for z in [1, 2, 3]:
@@ -87,7 +87,7 @@ def process_single_country(continent, country_name, intensity):
         if mask.any():
             out[mask] = np.clip(acc[mask], 0, ms['cap']) / ms['mean']
 
-    # 保存国家中间文件
+    # Save country-level intermediate files.
     temp_dir = os.path.join(OUTPUT_ROOT, "temp_countries", intensity)
     os.makedirs(temp_dir, exist_ok=True)
     temp_path = os.path.join(temp_dir, f"{country_name}_deviation.tif")
@@ -101,22 +101,22 @@ def process_single_country(continent, country_name, intensity):
     
     return temp_path
 
-# ================= 4. 主程序 =================
+# 4. Main workflow
 if __name__ == "__main__":
     print("🌍 开始生成全球尺度城乡体育设施机会偏离指数图...")
 
-    # A. 加载国家边界
+    # A. Load country boundaries.
     gdf = gpd.read_file(BOUNDARIES_GPKG)
-    # 提取有文件夹对应的国家列表 (大洲, 国家名)
-    # 注意：文件夹名必须与属性表里的 gaul0_name 或 continent 一致
+    # Identify countries with corresponding directories (continent, country).
+    # Directory names must match gaul0_name or continent in the attribute table.
     print(f"✅ 已加载边界文件，共 {len(gdf)} 个要素。")
 
     for intensity in INTENSITIES:
         print(f"\n🚀 处理强度类型: {intensity}")
         country_tifs = []
 
-        # B. 遍历所有大洲和国家
-        # 我们直接根据OTSU_ROOT的文件夹结构来遍历，并用GPKG辅助定位
+        # B. Process continents and countries.
+        # Traverse OTSU_ROOT and locate boundaries using the GPKG.
         continents = [d for d in os.listdir(OTSU_ROOT) if os.path.isdir(os.path.join(OTSU_ROOT, d))]
         
         for cont in continents:
@@ -129,17 +129,17 @@ if __name__ == "__main__":
                 if res_path:
                     country_tifs.append(res_path)
 
-        # C. 全球大合并 (Global Merge)
+        # C. Merge global output.
         if country_tifs:
             print(f"\n📦 开始执行全球合并 ({len(country_tifs)} 个国家)...")
             final_out_dir = os.path.join(OUTPUT_ROOT, "Global_Result")
             os.makedirs(final_out_dir, exist_ok=True)
             final_path = os.path.join(final_out_dir, f"Global_Deviation_{intensity}")
 
-            # 使用 VRT 打开所有国家中间件
+            # Open country-level intermediate rasters with a VRT.
             src_files = [rasterio.open(f) for f in country_tifs]
-            # 全球合并策略：国家之间重叠极少，method='max' 或 'first' 均可
-            # 但为了保留 0 值（黑色区域），必须设置正确的 nodata
+            # Country overlaps are limited; 'max' or 'first' can be used for merging.
+            # Set nodata correctly to preserve valid zeros.
             global_mosaic, global_trans = merge(src_files, method='max', nodata=-9999.0)
             
             profile = src_files[0].profile.copy()
