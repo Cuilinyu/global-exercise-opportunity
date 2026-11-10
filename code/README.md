@@ -92,4 +92,4 @@ export_gam_trend_diagnostics.py can synchronise manuscript workbooks; use --no-s
 
 ## Availability and attribution
 
-The manuscript identifies https://github.com/asnoer-bot/global-exercise-opportunity as its code repository. This local collection has not been validated end to end in a clean environment. A release DOI, author/contact metadata and licence have not been assigned here. Third-party inputs retain their original terms.
+This repository provides an independent copy at https://github.com/Cuilinyu/global-exercise-opportunity. The original manuscript code repository is https://github.com/asnoer-bot/global-exercise-opportunity. This local collection has not been validated end to end in a clean environment. A release DOI, author/contact metadata and licence have not been assigned here. Third-party inputs retain their original terms.

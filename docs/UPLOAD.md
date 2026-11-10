@@ -1,6 +1,6 @@
 # Uploading the combined repository
 
-Target repository: https://github.com/asnoer-bot/global-exercise-opportunity
+Target repository: https://github.com/Cuilinyu/global-exercise-opportunity
 
 ## Prerequisites
 
@@ -11,7 +11,7 @@ Use an account with write access to the target repository. Install Git and Git L
 First inspect the remote repository. If it already contains commits, clone it into a new local directory, copy this distribution's contents into that checkout without replacing .git, review the changes, and commit on a new branch. Do not force-push or replace existing history.
 
 ```bash
-git clone https://github.com/asnoer-bot/global-exercise-opportunity.git
+git clone https://github.com/Cuilinyu/global-exercise-opportunity.git
 cd global-exercise-opportunity
 git switch -c publication-package-20261103
 # Copy the combined distribution here, excluding its .git directory.

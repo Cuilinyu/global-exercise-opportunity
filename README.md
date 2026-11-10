@@ -1,5 +1,7 @@
 # Global exercise opportunity and health
 
+This repository is an independent copy of [the original repository](https://github.com/asnoer-bot/global-exercise-opportunity), based on revision `f7d8ee6`. Subsequent changes are maintained separately.
+
 Code and data for geospatial and country-level analyses of sports-facility accessibility, spatial inequality, development context and health associations.
 
 ## Repository contents
@@ -25,7 +27,7 @@ Install Git and Git LFS before cloning. Spatial files and archives are stored th
 
 ```bash
 git lfs install
-git clone https://github.com/asnoer-bot/global-exercise-opportunity.git
+git clone https://github.com/Cuilinyu/global-exercise-opportunity.git
 cd global-exercise-opportunity
 git lfs pull
 ```
