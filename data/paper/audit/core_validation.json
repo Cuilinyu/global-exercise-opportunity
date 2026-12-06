@@ -1,0 +1,7 @@
+{
+  "pass_all": true,
+  "unchanged_5km_CSEOA_parameters": true,
+  "SDI_interval_edges_verified": true,
+  "CSDI_ideal_anchor_verified": true,
+  "no_2sfca": true
+}

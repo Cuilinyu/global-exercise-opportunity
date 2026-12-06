@@ -1,0 +1,15 @@
+{
+  "scope": "original city/administrative processing unit interiors; NOT urban settlement class only",
+  "weight_formula": "q_i = WorldPop population_i * number of original city polygons strictly containing its centre",
+  "zero_seoa_retained": true,
+  "buffer_only_weight": 0,
+  "overlap_multiplicity_explicit_legacy_convention": true,
+  "new_bug_not_inferred_from_multiplicity_alone": true,
+  "n_countries": 186,
+  "overlap_cells_sum_country_counts": 0,
+  "buffer_only_cells_sum_country_counts": 74130,
+  "population_sum_original_country_arrays": 7905869910.0528145,
+  "gini_population_sum_with_multiplicity": 7892946763.804684,
+  "existing_spatial_audit_validation": "integration_v2 pipeline verifies geometry multiplicity and gini_population from saved results; no new full spatial audit",
+  "original_audit_countries": 186
+}

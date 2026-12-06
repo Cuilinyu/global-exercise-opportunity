@@ -1,0 +1,108 @@
+[
+  {
+    "file": "multi_accessibility5.py",
+    "check": "Gini",
+    "values": [
+      1,
+      1
+    ],
+    "population": [
+      1,
+      1
+    ],
+    "actual": 0.25,
+    "reference": 0.0
+  },
+  {
+    "file": "multi_accessibility5.py",
+    "check": "Gini",
+    "values": [
+      1
+    ],
+    "population": [
+      1
+    ],
+    "actual": 1.0,
+    "reference": 0.0
+  },
+  {
+    "file": "multi_accessibility5.py",
+    "check": "Gini",
+    "values": [
+      0,
+      1
+    ],
+    "population": [
+      1,
+      1
+    ],
+    "actual": 0.5,
+    "reference": 0.5
+  },
+  {
+    "file": "multi_accessibility5.py",
+    "check": "2SFCA ordering contract counterexample",
+    "actual": [
+      0.7943071054239619,
+      0.9920569289457605
+    ],
+    "reference": [
+      0.9876644766135501,
+      1.2335523386449894
+    ],
+    "max_relative_error": 0.19577232528658048
+  },
+  {
+    "file": "multi_accessibility6.py",
+    "check": "Gini",
+    "values": [
+      1,
+      1
+    ],
+    "population": [
+      1,
+      1
+    ],
+    "actual": 0.25,
+    "reference": 0.0
+  },
+  {
+    "file": "multi_accessibility6.py",
+    "check": "Gini",
+    "values": [
+      1
+    ],
+    "population": [
+      1
+    ],
+    "actual": 1.0,
+    "reference": 0.0
+  },
+  {
+    "file": "multi_accessibility6.py",
+    "check": "Gini",
+    "values": [
+      0,
+      1
+    ],
+    "population": [
+      1,
+      1
+    ],
+    "actual": 0.5,
+    "reference": 0.5
+  },
+  {
+    "file": "multi_accessibility6.py",
+    "check": "2SFCA ordering contract counterexample",
+    "actual": [
+      0.7943071054239619,
+      0.9920569289457605
+    ],
+    "reference": [
+      0.9876644766135501,
+      1.2335523386449894
+    ],
+    "max_relative_error": 0.19577232528658048
+  }
+]

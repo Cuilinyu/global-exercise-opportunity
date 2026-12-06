@@ -1,0 +1,61 @@
+level,region,settlement,metric,transformation,mean,effective_population,weighted_sum,valid_cells,population_in_scope,statistical_denominator,unit,radius_m,version
+continent,Asia,All,H,raw,0.12787157375767885,4580087190.859698,585662957.042616,13723124,4580087190.859698,original population count,m2/person,5000,updated_5km_v2
+continent,Asia,All,M,raw,0.3945145443938113,4580087190.859698,1806911011.3859448,13723124,4580087190.859698,original population count,m2/person,5000,updated_5km_v2
+continent,Asia,All,L,raw,3.2406746422444472,4580087190.859698,14842572418.687628,13723124,4580087190.859698,original population count,m2/person,5000,updated_5km_v2
+continent,Asia,All,H,log1p_winsorized,0.08594079174925884,4580087190.859698,393616319.46312124,13723124,4580087190.859698,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Asia,All,M,log1p_winsorized,0.1295515820101595,4580087190.859698,593357541.3203413,13723124,4580087190.859698,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Asia,All,L,log1p_winsorized,0.5924907307773527,4580087190.859698,2713659206.736455,13723124,4580087190.859698,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Asia,All,H,global_population_z,-0.38587523396745654,4580087190.859698,-1767342216.364337,13723124,4580087190.859698,original population count,z_score,5000,updated_5km_v2
+continent,Asia,All,M,global_population_z,-0.3009013804578607,4580087190.859698,-1378154558.3470485,13723124,4580087190.859698,original population count,z_score,5000,updated_5km_v2
+continent,Asia,All,L,global_population_z,-0.210399789659929,4580087190.859698,-963649381.5810156,13723124,4580087190.859698,original population count,z_score,5000,updated_5km_v2
+continent,Asia,All,CSEOA,composite_index,-0.3002226067525205,4580087190.859698,-1375045715.5937276,13723124,4580087190.859698,original population count,composite_index,5000,updated_5km_v2
+continent,Europe,All,H,raw,3.4991430332275733,835759908.2255397,2924443460.318313,8936280,835759908.2255397,original population count,m2/person,5000,updated_5km_v2
+continent,Europe,All,M,raw,13.03400445991932,835759908.2255397,10893298371.233446,8936280,835759908.2255397,original population count,m2/person,5000,updated_5km_v2
+continent,Europe,All,L,raw,13.849864356535557,835759908.2255397,11575161363.55433,8936280,835759908.2255397,original population count,m2/person,5000,updated_5km_v2
+continent,Europe,All,H,log1p_winsorized,1.0696843875932853,835759908.2255397,893999325.6052567,8936280,835759908.2255397,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Europe,All,M,log1p_winsorized,1.0884650572899863,835759908.2255397,909695456.3873857,8936280,835759908.2255397,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Europe,All,L,log1p_winsorized,2.020119981487023,835759908.2255397,1688335290.3321733,8936280,835759908.2255397,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Europe,All,H,global_population_z,1.604430511194104,835759908.2255397,1340918696.78984,8936280,835759908.2255397,original population count,z_score,5000,updated_5km_v2
+continent,Europe,All,M,global_population_z,1.2244584980687143,835759908.2255397,1023353321.9718908,8936280,835759908.2255397,original population count,z_score,5000,updated_5km_v2
+continent,Europe,All,L,global_population_z,1.046188627809362,835759908.2255397,874362511.5645556,8936280,835759908.2255397,original population count,z_score,5000,updated_5km_v2
+continent,Europe,All,CSEOA,composite_index,1.2948969849273102,835759908.2255397,1082222985.2843769,8936280,835759908.2255397,original population count,composite_index,5000,updated_5km_v2
+continent,Africa,All,H,raw,0.15314569757473287,1424730466.377434,218191341.1293466,11269152,1424730466.377434,original population count,m2/person,5000,updated_5km_v2
+continent,Africa,All,M,raw,0.20198188678135257,1424730466.377434,287769747.7537905,11269152,1424730466.377434,original population count,m2/person,5000,updated_5km_v2
+continent,Africa,All,L,raw,0.7736452875777349,1424730466.377434,1102236011.3813303,11269152,1424730466.377434,original population count,m2/person,5000,updated_5km_v2
+continent,Africa,All,H,log1p_winsorized,0.10070946147519397,1424730466.377434,143483838.01617333,11269152,1424730466.377434,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Africa,All,M,log1p_winsorized,0.08603039825388079,1424730466.377434,122570129.42688796,11269152,1424730466.377434,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Africa,All,L,log1p_winsorized,0.16227780537435285,1424730466.377434,231202133.3337082,11269152,1424730466.377434,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Africa,All,H,global_population_z,-0.3559953259018772,1424730466.377434,-507197386.70036817,11269152,1424730466.377434,original population count,z_score,5000,updated_5km_v2
+continent,Africa,All,M,global_population_z,-0.3701312633192291,1424730466.377434,-527337287.40967405,11269152,1424730466.377434,original population count,z_score,5000,updated_5km_v2
+continent,Africa,All,L,global_population_z,-0.589069937275816,1424730466.377434,-839265886.4638991,11269152,1424730466.377434,original population count,z_score,5000,updated_5km_v2
+continent,Africa,All,CSEOA,composite_index,-0.4364046025548811,1424730466.377434,-621758932.9272745,11269152,1424730466.377434,original population count,composite_index,5000,updated_5km_v2
+continent,South America,All,H,raw,1.2321025154029395,428352433.5285399,527774110.8294844,6954225,428352433.5285399,original population count,m2/person,5000,updated_5km_v2
+continent,South America,All,M,raw,1.3247293170019636,428352433.5285399,567451026.7043917,6954225,428352433.5285399,original population count,m2/person,5000,updated_5km_v2
+continent,South America,All,L,raw,5.51555717528346,428352433.5285399,2362602338.2984695,6954225,428352433.5285399,original population count,m2/person,5000,updated_5km_v2
+continent,South America,All,H,log1p_winsorized,0.6132134253961832,428352433.5285399,262671463.0408268,6954225,428352433.5285399,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,South America,All,M,log1p_winsorized,0.4587912373960641,428352433.5285399,196524343.02017412,6954225,428352433.5285399,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,South America,All,L,log1p_winsorized,1.1888601893881872,428352433.5285399,509251155.2496308,6954225,428352433.5285399,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,South America,All,H,global_population_z,0.6809004547866376,428352433.5285399,291665366.7985458,6954225,428352433.5285399,original population count,z_score,5000,updated_5km_v2
+continent,South America,All,M,global_population_z,0.22282570617946323,428352433.5285399,95447933.49468848,6954225,428352433.5285399,original population count,z_score,5000,updated_5km_v2
+continent,South America,All,L,global_population_z,0.31452007580954544,428352433.5285399,134725439.86659965,6954225,428352433.5285399,original population count,z_score,5000,updated_5km_v2
+continent,South America,All,CSEOA,composite_index,0.4072373245567451,428352433.5285399,174441098.9975336,6954225,428352433.5285399,original population count,composite_index,5000,updated_5km_v2
+continent,Oceania,All,H,raw,4.623475715367426,43518699.04003159,201207648.17596975,1090030,43518699.04003159,original population count,m2/person,5000,updated_5km_v2
+continent,Oceania,All,M,raw,12.855446769701308,43518699.04003159,559452318.9957775,1090030,43518699.04003159,original population count,m2/person,5000,updated_5km_v2
+continent,Oceania,All,L,raw,54.83195320897872,43518699.04003159,2386215269.478639,1090030,43518699.04003159,original population count,m2/person,5000,updated_5km_v2
+continent,Oceania,All,H,log1p_winsorized,1.0942280192261349,43518699.04003159,47619379.84987206,1090030,43518699.04003159,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Oceania,All,M,log1p_winsorized,1.4002202096049272,43518699.04003159,60935761.891566776,1090030,43518699.04003159,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Oceania,All,L,log1p_winsorized,2.8887277436598278,43518699.04003159,125713673.28492157,1090030,43518699.04003159,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,Oceania,All,H,global_population_z,1.6540870794832008,43518699.04003159,71983717.79803422,1090030,43518699.04003159,original population count,z_score,5000,updated_5km_v2
+continent,Oceania,All,M,global_population_z,1.7203726900414387,43518699.04003159,74868381.33460292,1090030,43518699.04003159,original population count,z_score,5000,updated_5km_v2
+continent,Oceania,All,L,global_population_z,1.8107305792492716,43518699.04003159,78800639.12093112,1090030,43518699.04003159,original population count,z_score,5000,updated_5km_v2
+continent,Oceania,All,CSEOA,composite_index,1.7273144160160288,43518699.04003159,75170476.21810947,1090030,43518699.04003159,original population count,composite_index,5000,updated_5km_v2
+continent,North America,All,H,raw,2.036006038130612,593414301.9546237,1208195101.892676,8787961,593414301.9546237,original population count,m2/person,5000,updated_5km_v2
+continent,North America,All,M,raw,9.257974342613757,593414301.9546237,5493814382.035959,8787961,593414301.9546237,original population count,m2/person,5000,updated_5km_v2
+continent,North America,All,L,raw,53.59833282202332,593414301.9546237,31806017257.512566,8787961,593414301.9546237,original population count,m2/person,5000,updated_5km_v2
+continent,North America,All,H,log1p_winsorized,0.7514082364344205,593414301.9546237,445896394.1066865,8787961,593414301.9546237,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,North America,All,M,log1p_winsorized,1.0727980084880386,593414301.9546237,636613681.3452399,8787961,593414301.9546237,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,North America,All,L,log1p_winsorized,2.2004760984720377,593414301.9546237,1305793987.9426181,8787961,593414301.9546237,original population count,log1p(m2/person),5000,updated_5km_v2
+continent,North America,All,H,global_population_z,0.9604955927096795,593414301.9546237,569971821.678307,8787961,593414301.9546237,original population count,z_score,5000,updated_5km_v2
+continent,North America,All,M,global_population_z,1.1995366586395255,593414301.9546237,711822208.9555558,8787961,593414301.9546237,original population count,z_score,5000,updated_5km_v2
+continent,North America,All,L,global_population_z,1.204936711396503,593414301.9546237,715026677.4928558,8787961,593414301.9546237,original population count,z_score,5000,updated_5km_v2
+continent,North America,All,CSEOA,composite_index,1.120583184177876,593414301.9546237,664970088.0210038,8787961,593414301.9546237,original population count,composite_index,5000,updated_5km_v2

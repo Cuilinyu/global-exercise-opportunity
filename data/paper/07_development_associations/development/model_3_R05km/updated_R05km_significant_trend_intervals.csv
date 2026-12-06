@@ -1,0 +1,4 @@
+Trend,Start_X_Model_Scale,End_X_Model_Scale,N_Grid_Points,Analysis_Group,Outcome,Exposure,Start_X_Display,End_X_Display
+increasing,6.63978178910537,10.829162898893088,191,Development,Low_Intensity,Log_GDP,764.9280591711885,50471.439402657095
+decreasing,85.78166666666667,94.8814,33,Development,Low_Intensity,Urbanization_Rate,85.78166666666667,94.8814
+increasing,3.429068798030813,6.660366543689909,175,Development,Low_Intensity,Log_Vehicle,29.84790374213359,779.8370955890458

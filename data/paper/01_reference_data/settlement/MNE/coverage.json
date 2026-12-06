@@ -1,0 +1,19 @@
+{
+  "country_id": "MNE",
+  "n_cells": 12600,
+  "classified_cells": 12562,
+  "missing_cells": 38,
+  "population": 589327.3135398293,
+  "classified_population": 584017.3156051899,
+  "missing_population": 5309.997934639473,
+  "classification_coverage": 0.9909897304729613,
+  "n_units": 21,
+  "overlapping_units_conflicting_zones": 9,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

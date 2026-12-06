@@ -1,0 +1,13 @@
+country_id,primary_reason,recoverability,n_pixels,population
+CHN,buffer_only_outside_original_admin_coverage,B,1085,1054018.14599981
+CHN,buffer_only_outside_original_admin_coverage,C,929,515404.87517385266
+FSM,buffer_only_outside_original_admin_coverage,B,14,1693.0943794697523
+FSM,buffer_only_outside_original_admin_coverage,C,21,3371.923341726281
+IDN,buffer_only_outside_original_admin_coverage,B,1573,274151.938554437
+IDN,buffer_only_outside_original_admin_coverage,C,4604,716467.8096166861
+MDV,buffer_only_outside_original_admin_coverage,B,1,377.5007629394531
+MDV,buffer_only_outside_original_admin_coverage,C,180,112901.81987875343
+MHL,buffer_only_outside_original_admin_coverage,B,2,38.74200248718262
+MHL,buffer_only_outside_original_admin_coverage,C,54,3999.290898957214
+PHL,buffer_only_outside_original_admin_coverage,B,727,400725.2251618379
+PHL,buffer_only_outside_original_admin_coverage,C,1930,941506.3876465649

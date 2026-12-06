@@ -1,0 +1,19 @@
+{
+  "country_id": "SUR",
+  "n_cells": 10566,
+  "classified_cells": 10552,
+  "missing_cells": 14,
+  "population": 618154.7049937594,
+  "classified_population": 617646.2123471356,
+  "missing_population": 508.49264662370155,
+  "classification_coverage": 0.9991774022869746,
+  "n_units": 62,
+  "overlapping_units_conflicting_zones": 36,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

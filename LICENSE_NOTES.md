@@ -1,5 +1,7 @@
 # Licensing and attribution
 
-No blanket licence has been selected for this combined collection. Public hosting alone does not grant reuse rights. The project owner should specify a licence for original code and separately document the permissions applicable to original and third-party data before public release.
+This release does not invent or assign a licence for the authors' code. The copyright holder must select an appropriate code licence before offering a licensed public release. Third-party data retain their original terms; inclusion of a small input file is not a statement that its licence has been independently audited.
 
-Input products retain the terms of their original providers. Do not apply a repository-wide licence to third-party files without confirming those terms. Author identities, funder information, the manuscript citation and repository DOI should reflect the final publication record; none is inferred here.
+Provider/source labels and archived source inventories are retained for attribution. In particular, check OSM/Geofabrik attribution and ODbL obligations, WorldPop dataset attribution, GAUL boundary terms, the LongNTL/night-light source and the socioeconomic/health providers before redistributing those inputs. Large provider datasets are external to this package.
+
+No credentials, SSH configuration, private keys, Git history, manuscript Word/PDF files or Illustrator source files are intentionally included. Final manuscript table cells are exported separately as derived research data.

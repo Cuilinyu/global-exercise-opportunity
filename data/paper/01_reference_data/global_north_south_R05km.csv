@@ -1,0 +1,187 @@
+country_id,country,continent,NS,original_group_country,GDP_threshold_USD,GDP_year,source
+AFG,Afghanistan,Asia,S,Afghanistan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ALB,Albania,Europe,S,Albania,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+DZA,Algeria,Africa,S,Algeria,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+AND,Andorra,Europe,N,Andorra,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+AGO,Angola,Africa,S,Angola,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ARG,Argentina,South America,N,Argentina,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ARM,Armenia,Asia,S,Armenia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+AUS,Australia,Oceania,N,Australia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+AUT,Austria,Europe,N,Austria,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+AZE,Azerbaijan,Asia,S,Azerbaijan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BHS,Bahamas,North America,N,Bahamas,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BHR,Bahrain,Asia,N,Bahrain,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BGD,Bangladesh,Asia,S,Bangladesh,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BLR,Belarus,Europe,S,Belarus,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BEL,Belgium,Europe,N,Belgium,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BLZ,Belize,North America,S,Belize,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BEN,Benin,Africa,S,Benin,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BTN,Bhutan,Asia,S,Bhutan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BOL,Bolivia,South America,S,Bolivia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BIH,Bosnia_Herzegovina,Europe,S,Bosnia_Herzegovina,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BWA,Botswana,Africa,S,Botswana,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BRA,Brazil,South America,S,Brazil,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BRN,Brunei Darussalam,Asia,N,Brunei Darussalam,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BGR,Bulgaria,Europe,N,Bulgaria,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BFA,Burkina_Faso,Africa,S,Burkina_Faso,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+BDI,Burundi,Africa,S,Burundi,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+KHM,Cambodia,Asia,S,Cambodia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CMR,Cameroon,Africa,S,Cameroon,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CAN,Canada,North America,N,Canada,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CPV,Cape_Verde,Africa,S,Cape_Verde,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CAF,Central_African_Republic,Africa,S,Central_African_Republic,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TCD,Chad,Africa,S,Chad,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CHL,Chile,South America,N,Chile,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CHN,China,Asia,S,China,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+COL,Colombia,South America,S,Colombia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+COM,Comores,Africa,S,Comores,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+COG,Congo_Brazzaville,Africa,S,Congo_Brazzaville,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+COD,Congo_Democratic_Republic,Africa,S,Congo_Democratic_Republic,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+COK,Cook_Islands,Oceania,N,Cook_Islands,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CRI,Costa_Rica,North America,S,Costa_Rica,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+HRV,Croatia,Europe,N,Croatia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CUB,Cuba,North America,S,Cuba,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CYP,Cyprus,Europe,N,Cyprus,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CZE,Czech_Republic,Europe,N,Czech_Republic,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+DNK,Denmark,Europe,N,Denmark,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+DJI,Djibouti,Africa,S,Djibouti,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+DOM,Dominican Republic,North America,S,Dominican Republic,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TLS,East_Timor,Asia,S,East_Timor,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ECU,Ecuador,South America,S,Ecuador,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+EGY,Egypt,Africa,S,Egypt,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SLV,El_Salvador,North America,S,El_Salvador,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GNQ,Equatorial_Guinea,Africa,S,Equatorial_Guinea,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ERI,Eritrea,Africa,S,Eritrea,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+EST,Estonia,Europe,N,Estonia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ETH,Ethiopia,Africa,S,Ethiopia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+FRO,Faroe_Islands,Europe,N,Faroe_Islands,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+FJI,Fiji,Oceania,S,Fiji,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+FIN,Finland,Europe,N,Finland,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+FRA,France,Europe,N,France,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GAB,Gabon,Africa,S,Gabon,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GMB,Gambia,Africa,S,Gambia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GEO,Georgia,Europe,S,Georgia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+DEU,Germany_Latest,Europe,N,Germany_Latest,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GHA,Ghana,Africa,S,Ghana,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GRC,Greece,Europe,N,Greece,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GTM,Guatemala,North America,S,Guatemala,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GIN,Guinea,Africa,S,Guinea,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GNB,Guinea_Bissau,Africa,S,Guinea_Bissau,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GUY,Guyana,South America,N,Guyana,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+HTI,Haiti,North America,S,Haiti,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+HND,Honduras,North America,S,Honduras,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+HUN,Hungary,Europe,N,Hungary,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ISL,Iceland,Europe,N,Iceland,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+IND,India,Asia,S,India,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+IDN,Indonesia,Asia,S,Indonesia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+IRN,Iran,Asia,S,Iran,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+IRQ,Iraq,Asia,S,Iraq,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+IRL,Ireland_And_Northern_Ireland,Europe,N,Ireland_And_Northern_Ireland,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+IMN,Isle_Of_Man,Europe,N,Isle_Of_Man,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ISR,Israel,Asia,N,Israel,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ITA,Italy,Europe,N,Italy,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CIV,Ivory_Coast,Africa,S,Ivory_Coast,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+JAM,Jamaica,North America,S,Jamaica,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+JPN,Japan,Asia,N,Japan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+JOR,Jordan,Asia,S,Jordan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+KAZ,Kazakhstan,Asia,S,Kazakhstan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+KEN,Kenya,Africa,S,Kenya,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+KWT,Kuwait,Asia,N,Kuwait,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+KGZ,Kyrgyzstan,Asia,S,Kyrgyzstan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LAO,Laos,Asia,S,Laos,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LVA,Latvia,Europe,N,Latvia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LBN,Lebanon,Asia,S,Lebanon,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LSO,Lesotho,Africa,S,Lesotho,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LBR,Liberia,Africa,S,Liberia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LBY,Libya,Africa,S,Libya,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LIE,Liechtenstein,Europe,N,Liechtenstein,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LTU,Lithuania,Europe,N,Lithuania,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LUX,Luxembourg,Europe,N,Luxembourg,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MKD,Macedonia,Europe,S,Macedonia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MDG,Madagascar,Africa,S,Madagascar,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MWI,Malawi,Africa,S,Malawi,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MYS,Malaysia,Asia,S,Malaysia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MDV,Maldives,Asia,S,Maldives,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MLI,Mali,Africa,S,Mali,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MLT,Malta,Europe,N,Malta,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MHL,Marshall_Islands,Oceania,S,Marshall_Islands,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MRT,Mauritania,Africa,S,Mauritania,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MUS,Mauritius,Africa,S,Mauritius,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MEX,Mexico,North America,S,Mexico,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+FSM,Micronesia,Oceania,S,Micronesia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MDA,Moldova,Europe,S,Moldova,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MCO,Monaco,Europe,N,Monaco,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MNG,Mongolia,Asia,S,Mongolia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MNE,Montenegro,Europe,S,Montenegro,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MAR,Morocco,Africa,S,Morocco,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MOZ,Mozambique,Africa,S,Mozambique,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+MMR,Myanmar,Asia,S,Myanmar,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NAM,Namibia,Africa,S,Namibia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NRU,Nauru,Oceania,S,Nauru,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NPL,Nepal,Asia,S,Nepal,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NLD,Netherlands,Europe,N,Netherlands,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NCL,New_Caledonia,Oceania,N,New_Caledonia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NZL,New_Zealand,Oceania,N,New_Zealand,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NIC,Nicaragua,North America,S,Nicaragua,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NER,Niger,Africa,S,Niger,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NGA,Nigeria,Africa,S,Nigeria,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NIU,Niue,Oceania,N,Niue,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PRK,North_Korea,Asia,S,North_Korea,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+NOR,Norway,Europe,N,Norway,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+OMN,Oman,Asia,N,Oman,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PAK,Pakistan,Asia,S,Pakistan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PLW,Palau,Oceania,S,Palau,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PAN,Panama,North America,N,Panama,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PNG,Papua_New_Guinea,Oceania,S,Papua_New_Guinea,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PRY,Paraguay,South America,S,Paraguay,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PER,Peru,South America,S,Peru,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PHL,Philippines,Asia,S,Philippines,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+POL,Poland,Europe,N,Poland,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+PRT,Portugal,Europe,N,Portugal,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+QAT,Qatar,Asia,N,Qatar,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ROU,Romania,Europe,N,Romania,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+RUS,Russia,Europe,N,Russia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+RWA,Rwanda,Africa,S,Rwanda,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+WSM,Samoa,Oceania,S,Samoa,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+STP,Sao_Tome_And_Principe,Africa,S,Sao_Tome_And_Principe,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SAU,Saudi Arabia,Asia,N,Saudi Arabia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SEN,Senegal,Africa,S,Senegal,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SRB,Serbia,Europe,S,Serbia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SYC,Seychelles,Africa,N,Seychelles,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SLE,Sierra_Leone,Africa,S,Sierra_Leone,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SGP,Singapore,Asia,N,Singapore,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SVK,Slovakia,Europe,N,Slovakia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SVN,Slovenia,Europe,N,Slovenia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SLB,Solomon_Islands,Oceania,S,Solomon_Islands,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SOM,Somalia,Africa,S,Somalia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ZAF,South_Africa,Africa,S,South_Africa,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+KOR,South_Korea,Asia,N,South_Korea,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SSD,South_Sudan,Africa,S,South_Sudan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ESP,Spain,Europe,N,Spain,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+LKA,Sri_Lanka,Asia,S,Sri_Lanka,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SDN,Sudan,Africa,S,Sudan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SUR,Suriname,South America,S,Suriname,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SWE,Sweden,Europe,N,Sweden,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+CHE,Switzerland,Europe,N,Switzerland,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+SYR,Syria,Asia,S,Syria,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TJK,Tajikistan,Asia,S,Tajikistan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TZA,Tanzania,Africa,S,Tanzania,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+THA,Thailand,Asia,S,Thailand,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TGO,Togo,Africa,S,Togo,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TON,Tonga,Oceania,S,Tonga,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TUN,Tunisia,Africa,S,Tunisia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TUR,Turkey,Europe,S,Turkey,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+TKM,Turkmenistan,Asia,S,Turkmenistan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+UGA,Uganda,Africa,S,Uganda,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+UKR,Ukraine,Europe,S,Ukraine,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ARE,United Arab Emirates,Asia,N,United Arab Emirates,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+GBR,United_Kingdom,Europe,N,United_Kingdom,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+URY,Uruguay,South America,N,Uruguay,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+USA,Us,North America,N,Us,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+UZB,Uzbekistan,Asia,S,Uzbekistan,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+VUT,Vanuatu,Oceania,S,Vanuatu,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+VEN,Venezuela,South America,S,Venezuela,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+VNM,Vietnam,Asia,S,Vietnam,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+YEM,Yemen,Asia,S,Yemen,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ZMB,Zambia,Africa,S,Zambia,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv
+ZWE,Zimbabwe,Africa,S,Zimbabwe,13845,2022,inputs/archive/reference_data/数据/可达性总图数据/ns_country_groups_used.csv

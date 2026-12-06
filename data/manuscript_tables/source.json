@@ -1,0 +1,17 @@
+{
+  "source": "Current English manuscript table cells",
+  "source_sha256": "6a7d8c2a111a6887c495392cd98aecd2ad33606d4c62213624f81775cf87c515",
+  "date": "2026-11-29",
+  "rounded_display_values": true,
+  "tables": [
+    "Table_1",
+    "Table_2",
+    "Extended_Data_Table_1",
+    "Extended_Data_Table_2",
+    "Supplementary_Table_1",
+    "Supplementary_Table_2a",
+    "Supplementary_Table_2b",
+    "Supplementary_Table_3",
+    "Supplementary_Table_4"
+  ]
+}

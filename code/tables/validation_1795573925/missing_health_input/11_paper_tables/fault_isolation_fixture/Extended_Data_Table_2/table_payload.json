@@ -1,0 +1,84 @@
+{
+  "key": "Extended_Data_Table_2",
+  "title": "Representative countries for different SEO accessibility configurations",
+  "matrix": [
+    [
+      "Country",
+      "Type",
+      "Country",
+      "Type",
+      "Country",
+      "Type"
+    ],
+    [
+      "Australia",
+      "H-H-H",
+      "France",
+      "H-H-H",
+      "Niue",
+      "M-L-H"
+    ],
+    [
+      "Belgium",
+      "H-M-H",
+      "Ghana",
+      "M-M-L",
+      "Norway",
+      "H-H-M"
+    ],
+    [
+      "Brazil",
+      "M-M-M",
+      "India",
+      "L-L-M",
+      "Rwanda",
+      "L-M-L"
+    ],
+    [
+      "Canada",
+      "M-H-H",
+      "Italy",
+      "M-H-H",
+      "South Korea",
+      "M-M-H"
+    ],
+    [
+      "China",
+      "M-M-M",
+      "Japan",
+      "M-M-M",
+      "Tanzania",
+      "M-L-M"
+    ],
+    [
+      "Croatia",
+      "H-M-M",
+      "Kenya",
+      "L-M-M",
+      "United Kingdom",
+      "M-M-H"
+    ],
+    [
+      "Ethiopia",
+      "L-L-L",
+      "Montenegro",
+      "M-H-M",
+      "United States",
+      "M-M-H"
+    ],
+    [
+      "Fiji",
+      "M-M-M",
+      "Mozambique",
+      "M-L-L",
+      "Yemen",
+      "L-L-L"
+    ]
+  ],
+  "merges": [],
+  "header_rows": 1,
+  "number_formats": {},
+  "note": "Country types are ordered as high-, medium- and low-intensity SEO accessibility, with L, M and H denoting low, medium and high accessibility, respectively. The 24 selected countries span six continents and represent all 16 configurations observed among the 186 countries and territories.",
+  "version_note": "Provisional data version: fault_isolation_fixture. Settlement coverage: 99.860452%; 65,175 unclassified native population cells, 11,032,472.288402 people (0.139548%). Overall accessibility includes the selected native population; settlement-specific statistics and SDI/CSDI use their recorded valid populations. Unknown is not rural and is not zero accessibility. Diagnosis is independent and does not block this table.",
+  "version": "fault_isolation_fixture"
+}

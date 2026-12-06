@@ -1,0 +1,26 @@
+{
+  "input": "outputs/SEOA_radius_sensitivity_v1",
+  "output": "outputs/CSEOA_radius_sensitivity_v1/integration_v2",
+  "workers": 2,
+  "threads_per_process": 1,
+  "project_memory_gib": 32,
+  "soft_memory_gib": 24,
+  "reserve_available_gib": 128,
+  "worker_memory_gib": 12,
+  "radii_m": [
+    1000,
+    3000,
+    5000,
+    7000,
+    10000
+  ],
+  "shared_reference_radius_m": 5000,
+  "sample_seed": 42,
+  "sample_cap": 2000000,
+  "sdi_enabled": false,
+  "health_models_enabled": false,
+  "global_lossy_raster_enabled": true,
+  "global_display_rule": "Same nearest-native-centre mapping for all maps; NPY and original population authority; ties are display NoData",
+  "reuse_completed_186_country_audit": true,
+  "duplicate_resolution": "../duplicate_resolution/resolution_summary.json"
+}

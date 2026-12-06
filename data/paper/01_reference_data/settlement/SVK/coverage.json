@@ -1,0 +1,19 @@
+{
+  "country_id": "SVK",
+  "n_cells": 50832,
+  "classified_cells": 50788,
+  "missing_cells": 44,
+  "population": 5429852.09578275,
+  "classified_population": 5428791.2397712255,
+  "missing_population": 1060.856011524801,
+  "classification_coverage": 0.9998046252470949,
+  "n_units": 79,
+  "overlapping_units_conflicting_zones": 37,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

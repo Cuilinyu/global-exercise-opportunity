@@ -1,0 +1,19 @@
+{
+  "country_id": "MKD",
+  "n_cells": 18372,
+  "classified_cells": 18352,
+  "missing_cells": 20,
+  "population": 1844374.6993485165,
+  "classified_population": 1844202.2078241897,
+  "missing_population": 172.49152432693532,
+  "classification_coverage": 0.9999064769624156,
+  "n_units": 84,
+  "overlapping_units_conflicting_zones": 43,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

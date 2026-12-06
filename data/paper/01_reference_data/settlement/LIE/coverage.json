@@ -1,0 +1,19 @@
+{
+  "country_id": "LIE",
+  "n_cells": 228,
+  "classified_cells": 224,
+  "missing_cells": 4,
+  "population": 39136.04768756738,
+  "classified_population": 38721.592334009314,
+  "missing_population": 414.4553535580635,
+  "classification_coverage": 0.9894098822429194,
+  "n_units": 11,
+  "overlapping_units_conflicting_zones": 0,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

@@ -1,0 +1,24 @@
+{
+  "output": "outputs/SEOA_paper_updated_5km_v2/12_paper_figures/versions/20261126_settlement_gini",
+  "sha256": {
+    "country_gini_updated_5km.csv": "269e501e415c8240691d03b90209e8364a9f16cefc34ca3169b9757f1a5d5e70",
+    "national_Gini_updated_5km.py": "cad2e76cd5ddf64d2aaeec11c3223675c9b4376860ed3453d50e39a6fe4f4672",
+    "deploy_render.py": "9e89a908575c28d1c579ce950bb02a27d7b313da4c255fad9f468f9a5e06ef8a",
+    "settlement_SEOA_updated_5km.py": "4221abf3b170b44d3ffc79176b14a7c75e045b77576620753091f78112d78449",
+    "settlement_SEOA_updated_5km.csv": "ab644e894f7120908ec04173434b0048376d75c11bcf6331b54e544017e64071"
+  },
+  "files": [
+    "Intensity_Gini_Global_6Regions.png",
+    "Intensity_Gini_Global_6Regions.pdf",
+    "region_accessibility_nested_bars_updated_5km.pdf",
+    "Composite_Gini_Global_6Regions.pdf",
+    "Composite_Gini_Global_6Regions.svg",
+    "settlement_SEOA_updated_5km.py.log",
+    "national_Gini_updated_5km.py.log",
+    "region_accessibility_nested_bars_updated_5km.png",
+    "region_accessibility_nested_bars_updated_5km.svg",
+    "Intensity_Gini_Global_6Regions.svg",
+    "Composite_Gini_Global_6Regions.png"
+  ],
+  "new_model_calculations": false
+}

@@ -1,0 +1,721 @@
+{
+  "Table_1": {
+    "matrix": [
+      [
+        "Continent",
+        "Mean\nCSEOA",
+        "Population (%)",
+        null,
+        "Mean CSEOA by settlement",
+        null,
+        null,
+        "Mean composite\n spatial Gini coefficient",
+        "Population (%)",
+        null
+      ],
+      [
+        null,
+        null,
+        "Bottom 50%",
+        "Top 25%",
+        "Urban",
+        "Suburban",
+        "Rural",
+        null,
+        "SDI <0.50",
+        "SDI >1.20"
+      ],
+      [
+        "Africa",
+        "−0.439",
+        "75.49",
+        "4.57",
+        "−0.226",
+        "−0.407",
+        "−0.512",
+        "0.8203",
+        "88.76",
+        "3.20"
+      ],
+      [
+        "Asia",
+        "−0.304",
+        "59.25",
+        "11.27",
+        "−0.069",
+        "−0.382",
+        "−0.497",
+        "0.7682",
+        "76.51",
+        "6.29"
+      ],
+      [
+        "Europe",
+        "1.451",
+        "3.80",
+        "88.30",
+        "1.466",
+        "1.573",
+        "1.306",
+        "0.5696",
+        "27.34",
+        "11.28"
+      ],
+      [
+        "North America",
+        "1.120",
+        "10.51",
+        "74.08",
+        "1.334",
+        "1.331",
+        "0.332",
+        "0.7002",
+        "46.36",
+        "9.70"
+      ],
+      [
+        "South America",
+        "0.427",
+        "10.63",
+        "54.48",
+        "0.550",
+        "0.422",
+        "0.113",
+        "0.6468",
+        "49.97",
+        "8.68"
+      ],
+      [
+        "Oceania",
+        "1.791",
+        "12.53",
+        "74.95",
+        "2.355",
+        "2.174",
+        "1.685",
+        "0.6688",
+        "77.30",
+        "3.69"
+      ],
+      [
+        "Global",
+        "−0.001",
+        "50.23",
+        "24.94",
+        "0.305",
+        "0.004",
+        "−0.309",
+        "0.7115",
+        "70.24",
+        "6.60"
+      ]
+    ],
+    "merges": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0,
+        3
+      ],
+      [
+        0,
+        4,
+        0,
+        6
+      ],
+      [
+        0,
+        7,
+        1,
+        7
+      ],
+      [
+        0,
+        8,
+        0,
+        9
+      ]
+    ],
+    "title": "Continental patterns of SEOA and within-country inequality",
+    "note": "Mean CSEOA and settlement-specific CSEOA are population-weighted. Bottom 50% and Top 25% denote population shares in the global lower half and upper quartile of CSEOA, respectively. Settlement-specific means are reported for urban, suburban and rural areas. The mean composite spatial Gini coefficient is the equal-weight mean of national composite spatial Gini coefficients within each continent. The SDI columns report the population shares living in areas with composite SDI below 0.50 or above 1.20 relative to national settlement-specific reference levels. Each percentage uses the population with valid data for its indicator as the denominator. Global accessibility means and SDI population shares were aggregated using population weights; the global composite spatial Gini coefficient is the equal-weight mean of national composite spatial Gini coefficients.",
+    "header_rows": 2,
+    "source": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0English_Complete_Manuscript_with_Figures_and_Tables(1).docx",
+    "source_table_index": 0,
+    "source_sha256": "7fee6d13af4dc67d1d513c060afa3a3684542f63c76f667e5afd512695817785"
+  },
+  "Table_2": {
+    "matrix": [
+      [
+        "SEOA",
+        "Mean SEOA",
+        null,
+        "Global North",
+        null,
+        null,
+        "Global South",
+        null,
+        null
+      ],
+      [
+        "indicator",
+        "North",
+        "South",
+        "Urban",
+        "Suburban",
+        "Rural",
+        "Urban",
+        "Suburban",
+        "Rural"
+      ],
+      [
+        "CSEOA",
+        "1.391",
+        "−0.302",
+        "1.378",
+        "1.513",
+        "1.287",
+        "−0.048",
+        "−0.373",
+        "−0.482"
+      ],
+      [
+        "HSEOA",
+        "1.008",
+        "0.127",
+        "0.969",
+        "1.080",
+        "1.027",
+        "0.206",
+        "0.095",
+        "0.076"
+      ],
+      [
+        "MSEOA",
+        "1.239",
+        "0.130",
+        "1.211",
+        "1.345",
+        "1.193",
+        "0.242",
+        "0.101",
+        "0.049"
+      ],
+      [
+        "LSEOA",
+        "2.382",
+        "0.518",
+        "2.479",
+        "2.451",
+        "2.057",
+        "1.019",
+        "0.397",
+        "0.153"
+      ]
+    ],
+    "merges": [
+      [
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        0,
+        5
+      ],
+      [
+        0,
+        6,
+        0,
+        8
+      ]
+    ],
+    "title": "Comparison of spatial exercise opportunity between the Global North and Global South",
+    "note": "CSEOA, HSEOA, MSEOA and LSEOA denote composite, high-, medium- and low-intensity SEO accessibility. Means are weighted by the corresponding valid country–settlement populations, with Turkey included using the supplied valid-population subset. Intensity-specific accessibility is log1p-transformed and clipped at the sampled global 0.1st and 99.9th percentiles; CSEOA retains its raw score. These means differ from the normalized Fig. 2 inset coordinates. For this comparison, the Global North and Global South are operationally defined using a 2022 gross domestic product (GDP)-per-capita threshold of US$13,845 (North ≥ threshold; South < threshold), yielding 62 North and 124 South countries and territories. Missing WDI observations are supplemented with UNSD data for Eritrea, South Sudan, Yemen, Cuba and Cook Islands. Niue is classified using fiscal-year GDP converted to US dollars, whereas North Korea is assigned to the South by judgement. Urban, suburban and rural columns report the corresponding population-weighted means.",
+    "header_rows": 2,
+    "source": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0English_Complete_Manuscript_with_Figures_and_Tables(1).docx",
+    "source_table_index": 1,
+    "source_sha256": "7fee6d13af4dc67d1d513c060afa3a3684542f63c76f667e5afd512695817785"
+  },
+  "Extended_Data_Table_2": {
+    "matrix": [
+      [
+        "Country",
+        "Type",
+        "Country",
+        "Type",
+        "Country",
+        "Type"
+      ],
+      [
+        "Australia",
+        "H-H-H",
+        "France",
+        "H-H-H",
+        "Niue",
+        "M-L-H"
+      ],
+      [
+        "Belgium",
+        "H-M-H",
+        "Ghana",
+        "M-M-L",
+        "Norway",
+        "H-H-M"
+      ],
+      [
+        "Brazil",
+        "M-M-M",
+        "India",
+        "L-L-M",
+        "Rwanda",
+        "L-M-L"
+      ],
+      [
+        "Canada",
+        "M-H-H",
+        "Italy",
+        "M-H-H",
+        "South Korea",
+        "M-M-H"
+      ],
+      [
+        "China",
+        "M-M-M",
+        "Japan",
+        "M-M-M",
+        "Tanzania",
+        "M-L-M"
+      ],
+      [
+        "Croatia",
+        "H-M-M",
+        "Kenya",
+        "L-M-M",
+        "United Kingdom",
+        "M-M-H"
+      ],
+      [
+        "Ethiopia",
+        "L-L-L",
+        "Montenegro",
+        "M-H-M",
+        "United States",
+        "M-M-H"
+      ],
+      [
+        "Fiji",
+        "M-M-M",
+        "Mozambique",
+        "M-L-L",
+        "Yemen",
+        "L-L-L"
+      ]
+    ],
+    "merges": [],
+    "title": "Representative countries for different SEO accessibility configurations",
+    "note": "Country types are ordered as high-, medium- and low-intensity SEO accessibility, with L, M and H denoting low, medium and high accessibility, respectively. The 24 selected countries span six continents and represent all 16 configurations observed among the 186 countries and territories.",
+    "header_rows": 1,
+    "source": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0English_Complete_Manuscript_with_Figures_and_Tables(1).docx",
+    "source_table_index": 3,
+    "source_sha256": "7fee6d13af4dc67d1d513c060afa3a3684542f63c76f667e5afd512695817785"
+  },
+  "Supplementary_Table_2": {
+    "matrix": [
+      [
+        "Indicator",
+        "CSEOA",
+        "HSEOA",
+        "MSEOA",
+        "LSEOA"
+      ],
+      [
+        "Development context",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "GDP per capita (US$)",
+        "765 to 75,061 ↑",
+        "765 to 75,061 ↑",
+        "765 to 75,061 ↑",
+        "765 to 49,371 ↑"
+      ],
+      [
+        "Urbanization rate (%)",
+        "41.99 to 45.12 ↓\n70.71 to 94.88 ↓",
+        "55.64 to 94.88 ↓",
+        "36.30 to 94.88 ↓",
+        "84.93 to 94.88 ↓"
+      ],
+      [
+        "Vehicle ownership (per 1,000 people)",
+        "39.01 to 779.84 ↑",
+        "46.29 to 779.84 ↑",
+        "41.30 to 779.84 ↑",
+        "29.28 to 779.84 ↑"
+      ],
+      [
+        "Health outcomes",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "CPHI",
+        "1.07 to 2.21 ↑",
+        "2.46 to 7.15 ↑",
+        "5.64 to 27.22 ↑",
+        "10.10 to 11.15 ↑"
+      ],
+      [
+        "Prevalence of insufficient physical activity",
+        "0.27 to 2.15 ↓",
+        "0.05 to 6.79 ↓",
+        "7.33 to 24.42 ↓",
+        "4.82 to 30.28 ↓"
+      ],
+      [
+        "Life expectancy",
+        "1.79 to 2.23 ↑",
+        "3.43 to 7.24 ↑",
+        "0.05 to 1.88 ↑\n6.00 to 28.23 ↑",
+        "0.19 to 2.77 ↑\n17.50 to 20.50 ↓\n24.74 to 28.02 ↓"
+      ],
+      [
+        "Adult obesity prevalence",
+        "−0.52 to 0.74 ↑\n1.80 to 2.21 ↓",
+        "0.05 to 1.61 ↑\n4.13 to 7.06 ↓",
+        "0.05 to 2.54 ↑\n9.09 to 27.22 ↓",
+        "0.19 to 5.00 ↑"
+      ]
+    ],
+    "merges": [
+      [
+        1,
+        0,
+        1,
+        4
+      ],
+      [
+        5,
+        0,
+        5,
+        4
+      ]
+    ],
+    "title": "Local trend intervals in associations of development context, SEO accessibility and population health",
+    "note": "Arrows indicate local increases (↑) or decreases (↓) in adjusted GAM curves. Intervals refer to the listed development variable or, for health outcomes, the corresponding accessibility indicator; log-transformed variables are shown on their original scales. Local trend intervals use 300 bootstrap resamples within the predictor’s 5th–95th percentile range, where pointwise first-derivative 95% confidence intervals exclude zero across at least six consecutive grid points. Insufficient physical activity uses Development-PC1 and continent fixed effects; other health outcomes use Development-PC1-adjusted models. Local derivative intervals do not replace overall smooth-term tests and are not adjusted for multiple comparisons. None indicates no interval meeting the specified criterion.",
+    "header_rows": 1,
+    "source": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0English_Complete_Manuscript_with_Figures_and_Tables(1).docx",
+    "source_table_index": 5,
+    "source_sha256": "7fee6d13af4dc67d1d513c060afa3a3684542f63c76f667e5afd512695817785"
+  },
+  "Supplementary_Table_3": {
+    "matrix": [
+      [
+        "Health outcome",
+        "SEOA",
+        "N",
+        "R²",
+        "CV-R²",
+        "SEOA EDF",
+        "SEOA P"
+      ],
+      [
+        "Prevalence of insufficient physical activity",
+        "CSEOA",
+        "156",
+        "0.49",
+        "0.42",
+        "3.681",
+        "5.43×10−7"
+      ],
+      [
+        "Prevalence of insufficient physical activity",
+        "HSEOA",
+        "156",
+        "0.46",
+        "0.39",
+        "3.503",
+        "1.76×10−4"
+      ],
+      [
+        "Prevalence of insufficient physical activity",
+        "MSEOA",
+        "156",
+        "0.45",
+        "0.38",
+        "3.702",
+        "0.085"
+      ],
+      [
+        "Prevalence of insufficient physical activity",
+        "LSEOA",
+        "156",
+        "0.46",
+        "0.37",
+        "3.743",
+        "0.035"
+      ],
+      [
+        "Obesity",
+        "CSEOA",
+        "164",
+        "0.47",
+        "0.43",
+        "3.533",
+        "8.46×10−6"
+      ],
+      [
+        "Obesity",
+        "HSEOA",
+        "164",
+        "0.45",
+        "0.41",
+        "3.350",
+        "1.17×10−4"
+      ],
+      [
+        "Obesity",
+        "MSEOA",
+        "164",
+        "0.44",
+        "0.40",
+        "3.638",
+        "1.73×10−4"
+      ],
+      [
+        "Obesity",
+        "LSEOA",
+        "164",
+        "0.45",
+        "0.42",
+        "3.518",
+        "0.003"
+      ],
+      [
+        "Life expectancy",
+        "CSEOA",
+        "166",
+        "0.71",
+        "0.70",
+        "3.544",
+        "0.129"
+      ],
+      [
+        "Life expectancy",
+        "HSEOA",
+        "166",
+        "0.71",
+        "0.70",
+        "3.341",
+        "0.459"
+      ],
+      [
+        "Life expectancy",
+        "MSEOA",
+        "166",
+        "0.72",
+        "0.70",
+        "3.656",
+        "5.68×10−4"
+      ],
+      [
+        "Life expectancy",
+        "LSEOA",
+        "166",
+        "0.72",
+        "0.71",
+        "3.512",
+        "0.008"
+      ],
+      [
+        "CPHI",
+        "CSEOA",
+        "163",
+        "0.23",
+        "0.13",
+        "4.681",
+        "3.70×10−6"
+      ],
+      [
+        "CPHI",
+        "HSEOA",
+        "163",
+        "0.20",
+        "0.11",
+        "4.435",
+        "3.88×10−6"
+      ],
+      [
+        "CPHI",
+        "MSEOA",
+        "163",
+        "0.19",
+        "0.11",
+        "4.673",
+        "2.51×10−5"
+      ],
+      [
+        "CPHI",
+        "LSEOA",
+        "163",
+        "0.10",
+        "0.01",
+        "4.692",
+        "0.406"
+      ]
+    ],
+    "merges": [],
+    "title": "Adjusted associations between SEOA and population-health outcomes",
+    "note": "Primary country-level GAMs relate composite, high-, medium- and low-intensity SEOA to insufficient physical activity, adult obesity prevalence, life expectancy and CPHI. Development-PC1 is derived from ln(GDP per capita), urbanization rate and ln(1 + motor vehicles per 1,000 people). Standardization and PCA use countries covered by the accessibility data with complete development covariates, before each health model’s complete cases are selected. All reported models adjust for Development-PC1; insufficient physical activity additionally includes continent fixed effects. H/M/L exposures use ln(1 + national raw SEOA); national CSEOA is not additionally log-transformed. Obesity is modelled on its original specified natural-log scale. R² is the in-sample coefficient of determination; CV-R² is the fivefold cross-validated coefficient of determination. N, R², CV-R², EDF and P come from the same reported model. EDF and P refer to the SEOA smooth term. Undernourishment and universal health coverage are not substituted into these primary models.",
+    "header_rows": 1,
+    "source": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0English_Complete_Manuscript_with_Figures_and_Tables(1).docx",
+    "source_table_index": 6,
+    "source_sha256": "7fee6d13af4dc67d1d513c060afa3a3684542f63c76f667e5afd512695817785"
+  },
+  "Supplementary_Table_4": {
+    "matrix": [
+      [
+        "SEOA outcome",
+        "Development predictor",
+        "N",
+        "R²",
+        "CV-R²",
+        "Predictor EDF",
+        "Predictor P"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "merges": [],
+    "title": "Adjusted associations between development context and SEOA",
+    "note": "Four multivariable GAMs include GDP per capita, urbanization rate and vehicle ownership. Model N, R² and fivefold CV-R² repeat across the three predictor rows for each SEOA outcome. EDF and P refer to the specified smooth term. Existing fitted results are reused; models were not refitted for table generation.",
+    "header_rows": 1,
+    "source": "New table authorized by user, 2026-11-25; style follows Supplementary Table 3."
+  }
+}

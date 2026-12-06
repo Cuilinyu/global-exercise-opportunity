@@ -1,0 +1,84 @@
+{
+  "Table_1": {
+    "status": "SUCCESS",
+    "seconds": 0.30393075942993164,
+    "dependencies": [
+      "01_reference_data/CSEOA_parameters_R05km.json",
+      "01_reference_data/settlement_coverage_R05km.csv",
+      "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "03_SDI/CSDI_parameters_R05km.json",
+      "03_SDI/SDI_all_levels_R05km.csv",
+      "03_SDI/SDI_population_interval_definition.json",
+      "03_SDI/country_settlement_SDI_references_R05km.csv",
+      "04_Gini/gini_group_summary_R05km.csv",
+      "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "05_population_quartiles/global_CSEOA_thresholds_R05km.json",
+      "audit/settlement_missing_population_summary.json"
+    ]
+  },
+  "Table_2": {
+    "status": "SUCCESS",
+    "seconds": 0.269000768661499,
+    "dependencies": [
+      "01_reference_data/CSEOA_parameters_R05km.json",
+      "01_reference_data/global_north_south_R05km.csv",
+      "01_reference_data/settlement_coverage_R05km.csv",
+      "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "audit/settlement_missing_population_summary.json"
+    ]
+  },
+  "Extended_Data_Table_2": {
+    "status": "SUCCESS",
+    "seconds": 0.16430377960205078,
+    "dependencies": [
+      "01_reference_data/settlement_coverage_R05km.csv",
+      "06_country_configuration/all_27_combinations_R05km.csv",
+      "06_country_configuration/classification_parameters_R05km.json",
+      "06_country_configuration/representative_country_candidates_R05km.csv",
+      "06_country_configuration/representative_coverage_review.json",
+      "audit/settlement_missing_population_summary.json"
+    ]
+  },
+  "Supplementary_Table_2": {
+    "status": "SUCCESS",
+    "seconds": 0.054360151290893555,
+    "dependencies": [
+      "01_reference_data/settlement_coverage_R05km.csv",
+      "07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/cphi/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/cphi/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/cphi/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/cphi/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/inactivity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/inactivity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/inactivity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/inactivity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/life/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/life/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/life/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/life/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/obesity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/obesity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/obesity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "08_health_associations/obesity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "audit/settlement_missing_population_summary.json"
+    ]
+  },
+  "Supplementary_Table_3": {
+    "status": "FAILED",
+    "reason": "Traceback (most recent call last):\n  File \"code/tables/table_pipeline.py\", line 151, in one_table\n    funcs=dict(Table_1=self.table1,Table_2=self.table2,Extended_Data_Table_2=self.extended2,Supplementary_Table_2=self.supplementary2,Supplementary_Table_3=self.supplementary3,Supplementary_Table_4=self.supplementary4);funcs[key]();self.emit();self.states[key]=dict(status='SUCCESS',seconds=time.time()-start,dependencies=sorted(self.current_dependencies))\n                                                                                                                                                                                                                           ^^^^^^^^^^^^\n  File \"code/tables/table_pipeline.py\", line 107, in supplementary3\n    self.metric(r,c,f,dict(Outcome=outcome,Exposure=e),field,fmt=fmt)\n  File \"code/tables/table_pipeline.py\", line 55, in metric\n    d,source=self.one(file,**filters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"code/tables/table_pipeline.py\", line 43, in one\n    d=self.df(name);mask=pd.Series(True,index=d.index)\n      ^^^^^^^^^^^^^\n  File \"code/tables/table_pipeline.py\", line 40, in df\n    if name not in self.cache:self.cache[name]=pd.read_csv(self.input(name))\n                                                           ^^^^^^^^^^^^^^^^\n  File \"code/tables/table_pipeline.py\", line 31, in input\n    if not p.is_file():raise FileNotFoundError(str(p))\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: code/tables/validation_1795573925/missing_health_input/08_health_associations/health_GAM_statistics_R05km.csv\n",
+    "seconds": 0.00075531005859375
+  },
+  "Supplementary_Table_4": {
+    "status": "SUCCESS",
+    "seconds": 0.10810375213623047,
+    "dependencies": [
+      "01_reference_data/settlement_coverage_R05km.csv",
+      "07_development_associations/development_GAM_statistics_R05km.csv",
+      "audit/settlement_missing_population_summary.json"
+    ]
+  }
+}

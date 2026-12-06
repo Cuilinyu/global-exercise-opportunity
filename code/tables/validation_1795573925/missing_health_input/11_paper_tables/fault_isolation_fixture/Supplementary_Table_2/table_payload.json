@@ -1,0 +1,95 @@
+{
+  "key": "Supplementary_Table_2",
+  "title": "Local trend intervals in associations of development context, SEO accessibility and population health",
+  "matrix": [
+    [
+      "Indicator",
+      "CSEOA",
+      "HSEOA",
+      "MSEOA",
+      "LSEOA"
+    ],
+    [
+      "Development context",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "GDP per capita (US$)",
+      "765 to 75,061 ↑",
+      "765 to 75,061 ↑",
+      "765 to 75,061 ↑",
+      "765 to 50,471 ↑"
+    ],
+    [
+      "Urbanization rate (%)",
+      "71.85 to 94.88 ↓",
+      "55.07 to 94.88 ↓",
+      "34.60 to 94.88 ↓",
+      "85.78 to 94.88 ↓"
+    ],
+    [
+      "Vehicle ownership (per 1,000 people)",
+      "39.76 to 779.84 ↑",
+      "47.17 to 779.84 ↑",
+      "42.09 to 779.84 ↑",
+      "29.85 to 779.84 ↑"
+    ],
+    [
+      "Health outcomes",
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "CPHI",
+      "1.07 to 2.21 ↑",
+      "2.28 to 6.44 ↑",
+      "5.55 to 25.76 ↑",
+      "7.06 to 7.94 ↑\n9.37 to 11.21 ↑"
+    ],
+    [
+      "Prevalence of insufficient physical activity",
+      "0.47 to 2.17 ↓",
+      "0.04 to 6.28 ↓",
+      "5.55 to 22.73 ↓",
+      "4.81 to 33.07 ↓"
+    ],
+    [
+      "Life expectancy",
+      "-0.51 to -0.07 ↑\n1.80 to 2.25 ↑",
+      "3.60 to 6.70 ↑",
+      "0.04 to 1.83 ↑\n5.67 to 26.69 ↑",
+      "0.18 to 2.66 ↑\n14.49 to 30.17 ↓"
+    ],
+    [
+      "Adult obesity prevalence",
+      "-0.51 to 0.73 ↑\n1.75 to 2.20 ↓",
+      "0.05 to 1.54 ↑\n3.97 to 6.44 ↓",
+      "0.04 to 2.47 ↑\n8.89 to 25.30 ↓",
+      "0.18 to 4.81 ↑"
+    ]
+  ],
+  "merges": [
+    [
+      1,
+      0,
+      1,
+      4
+    ],
+    [
+      5,
+      0,
+      5,
+      4
+    ]
+  ],
+  "header_rows": 1,
+  "number_formats": {},
+  "note": "Arrows indicate local increases (↑) or decreases (↓) in adjusted GAM curves. Intervals refer to the listed development variable or, for health outcomes, the corresponding accessibility indicator; log-transformed variables are shown on their original scales. Local trend intervals use 300 bootstrap resamples within the predictor’s 5th–95th percentile range, where pointwise first-derivative 95% confidence intervals exclude zero across at least six consecutive grid points. Insufficient physical activity uses Development-PC1 and continent fixed effects; other health outcomes use Development-PC1-adjusted models. Local derivative intervals do not replace overall smooth-term tests and are not adjusted for multiple comparisons. None indicates no interval meeting the specified criterion.",
+  "version_note": "Provisional data version: fault_isolation_fixture. Settlement coverage: 99.860452%; 65,175 unclassified native population cells, 11,032,472.288402 people (0.139548%). Overall accessibility includes the selected native population; settlement-specific statistics and SDI/CSDI use their recorded valid populations. Unknown is not rural and is not zero accessibility. Diagnosis is independent and does not block this table.",
+  "version": "fault_isolation_fixture"
+}

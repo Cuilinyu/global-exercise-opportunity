@@ -1,0 +1,1766 @@
+[
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A2",
+    "row_1based": 2,
+    "col_1based": 1,
+    "new_value": "CSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B2",
+    "row_1based": 2,
+    "col_1based": 2,
+    "new_value": "GDP per capita",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C2",
+    "row_1based": 2,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D2",
+    "row_1based": 2,
+    "col_1based": 4,
+    "new_value": 0.7809287473673296,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E2",
+    "row_1based": 2,
+    "col_1based": 5,
+    "new_value": 0.74406452399698,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F2",
+    "row_1based": 2,
+    "col_1based": 6,
+    "new_value": 3.5572259428904176,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G2",
+    "row_1based": 2,
+    "col_1based": 7,
+    "new_value": 4.9662496337532494e-12,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A3",
+    "row_1based": 3,
+    "col_1based": 1,
+    "new_value": "CSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B3",
+    "row_1based": 3,
+    "col_1based": 2,
+    "new_value": "Urbanization rate",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C3",
+    "row_1based": 3,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D3",
+    "row_1based": 3,
+    "col_1based": 4,
+    "new_value": 0.7809287473673296,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E3",
+    "row_1based": 3,
+    "col_1based": 5,
+    "new_value": 0.74406452399698,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F3",
+    "row_1based": 3,
+    "col_1based": 6,
+    "new_value": 2.3924575119779083,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G3",
+    "row_1based": 3,
+    "col_1based": 7,
+    "new_value": 0.0022465697579971,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A4",
+    "row_1based": 4,
+    "col_1based": 1,
+    "new_value": "CSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B4",
+    "row_1based": 4,
+    "col_1based": 2,
+    "new_value": "Vehicle ownership",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C4",
+    "row_1based": 4,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D4",
+    "row_1based": 4,
+    "col_1based": 4,
+    "new_value": 0.7809287473673296,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E4",
+    "row_1based": 4,
+    "col_1based": 5,
+    "new_value": 0.74406452399698,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F4",
+    "row_1based": 4,
+    "col_1based": 6,
+    "new_value": 1.9532343598182047,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G4",
+    "row_1based": 4,
+    "col_1based": 7,
+    "new_value": 9.219800614079788e-07,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Composite",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A5",
+    "row_1based": 5,
+    "col_1based": 1,
+    "new_value": "HSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B5",
+    "row_1based": 5,
+    "col_1based": 2,
+    "new_value": "GDP per capita",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C5",
+    "row_1based": 5,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D5",
+    "row_1based": 5,
+    "col_1based": 4,
+    "new_value": 0.6414827740002997,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E5",
+    "row_1based": 5,
+    "col_1based": 5,
+    "new_value": 0.5729397144431956,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F5",
+    "row_1based": 5,
+    "col_1based": 6,
+    "new_value": 3.5572259428904176,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G5",
+    "row_1based": 5,
+    "col_1based": 7,
+    "new_value": 1.0386382589544496e-06,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A6",
+    "row_1based": 6,
+    "col_1based": 1,
+    "new_value": "HSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B6",
+    "row_1based": 6,
+    "col_1based": 2,
+    "new_value": "Urbanization rate",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C6",
+    "row_1based": 6,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D6",
+    "row_1based": 6,
+    "col_1based": 4,
+    "new_value": 0.6414827740002997,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E6",
+    "row_1based": 6,
+    "col_1based": 5,
+    "new_value": 0.5729397144431956,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F6",
+    "row_1based": 6,
+    "col_1based": 6,
+    "new_value": 2.3924575119779083,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G6",
+    "row_1based": 6,
+    "col_1based": 7,
+    "new_value": 0.000853791000103,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A7",
+    "row_1based": 7,
+    "col_1based": 1,
+    "new_value": "HSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B7",
+    "row_1based": 7,
+    "col_1based": 2,
+    "new_value": "Vehicle ownership",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C7",
+    "row_1based": 7,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D7",
+    "row_1based": 7,
+    "col_1based": 4,
+    "new_value": 0.6414827740002997,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E7",
+    "row_1based": 7,
+    "col_1based": 5,
+    "new_value": 0.5729397144431956,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F7",
+    "row_1based": 7,
+    "col_1based": 6,
+    "new_value": 1.9532343598182047,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G7",
+    "row_1based": 7,
+    "col_1based": 7,
+    "new_value": 0.0003503878557098,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "High_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A8",
+    "row_1based": 8,
+    "col_1based": 1,
+    "new_value": "MSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B8",
+    "row_1based": 8,
+    "col_1based": 2,
+    "new_value": "GDP per capita",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C8",
+    "row_1based": 8,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D8",
+    "row_1based": 8,
+    "col_1based": 4,
+    "new_value": 0.6976484511477845,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E8",
+    "row_1based": 8,
+    "col_1based": 5,
+    "new_value": 0.6266621552972684,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F8",
+    "row_1based": 8,
+    "col_1based": 6,
+    "new_value": 3.5572259428904176,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G8",
+    "row_1based": 8,
+    "col_1based": 7,
+    "new_value": 4.86516382736113e-11,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A9",
+    "row_1based": 9,
+    "col_1based": 1,
+    "new_value": "MSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B9",
+    "row_1based": 9,
+    "col_1based": 2,
+    "new_value": "Urbanization rate",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C9",
+    "row_1based": 9,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D9",
+    "row_1based": 9,
+    "col_1based": 4,
+    "new_value": 0.6976484511477845,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E9",
+    "row_1based": 9,
+    "col_1based": 5,
+    "new_value": 0.6266621552972684,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F9",
+    "row_1based": 9,
+    "col_1based": 6,
+    "new_value": 2.3924575119779083,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G9",
+    "row_1based": 9,
+    "col_1based": 7,
+    "new_value": 9.53612395182546e-06,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A10",
+    "row_1based": 10,
+    "col_1based": 1,
+    "new_value": "MSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B10",
+    "row_1based": 10,
+    "col_1based": 2,
+    "new_value": "Vehicle ownership",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C10",
+    "row_1based": 10,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D10",
+    "row_1based": 10,
+    "col_1based": 4,
+    "new_value": 0.6976484511477845,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E10",
+    "row_1based": 10,
+    "col_1based": 5,
+    "new_value": 0.6266621552972684,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F10",
+    "row_1based": 10,
+    "col_1based": 6,
+    "new_value": 1.9532343598182047,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G10",
+    "row_1based": 10,
+    "col_1based": 7,
+    "new_value": 0.001089633613596,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Medium_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A11",
+    "row_1based": 11,
+    "col_1based": 1,
+    "new_value": "LSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B11",
+    "row_1based": 11,
+    "col_1based": 2,
+    "new_value": "GDP per capita",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C11",
+    "row_1based": 11,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D11",
+    "row_1based": 11,
+    "col_1based": 4,
+    "new_value": 0.676553899838374,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E11",
+    "row_1based": 11,
+    "col_1based": 5,
+    "new_value": 0.6463682278176303,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F11",
+    "row_1based": 11,
+    "col_1based": 6,
+    "new_value": 3.5572259428904176,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G11",
+    "row_1based": 11,
+    "col_1based": 7,
+    "new_value": 0.0002024248147128,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A12",
+    "row_1based": 12,
+    "col_1based": 1,
+    "new_value": "LSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B12",
+    "row_1based": 12,
+    "col_1based": 2,
+    "new_value": "Urbanization rate",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C12",
+    "row_1based": 12,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D12",
+    "row_1based": 12,
+    "col_1based": 4,
+    "new_value": 0.676553899838374,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E12",
+    "row_1based": 12,
+    "col_1based": 5,
+    "new_value": 0.6463682278176303,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F12",
+    "row_1based": 12,
+    "col_1based": 6,
+    "new_value": 2.3924575119779083,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G12",
+    "row_1based": 12,
+    "col_1based": 7,
+    "new_value": 0.1053442516941921,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "A13",
+    "row_1based": 13,
+    "col_1based": 1,
+    "new_value": "LSEOA",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "Outcome",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "B13",
+    "row_1based": 13,
+    "col_1based": 2,
+    "new_value": "Vehicle ownership",
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "C13",
+    "row_1based": 13,
+    "col_1based": 3,
+    "new_value": 166.0,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "N",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "D13",
+    "row_1based": 13,
+    "col_1based": 4,
+    "new_value": 0.676553899838374,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "E13",
+    "row_1based": 13,
+    "col_1based": 5,
+    "new_value": 0.6463682278176303,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "CV_R2",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "F13",
+    "row_1based": 13,
+    "col_1based": 6,
+    "new_value": 1.9532343598182047,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "EDF_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_4",
+    "cell": "G13",
+    "row_1based": 13,
+    "col_1based": 7,
+    "new_value": 0.0002902883046915,
+    "old_paper_display": null,
+    "source": {
+      "source_file": "07_development_associations/development_GAM_statistics_R05km.csv",
+      "selection": {
+        "Outcome": "Low_Intensity",
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "P_Exposure",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  }
+]

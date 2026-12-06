@@ -1,0 +1,19 @@
+{
+  "country_id": "TUR",
+  "n_cells": 681206,
+  "classified_cells": 680322,
+  "missing_cells": 884,
+  "population": 86663734.51902069,
+  "classified_population": 86322364.7697704,
+  "missing_population": 341369.7492502862,
+  "classification_coverage": 0.9960609850112636,
+  "n_units": 973,
+  "overlapping_units_conflicting_zones": 630,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

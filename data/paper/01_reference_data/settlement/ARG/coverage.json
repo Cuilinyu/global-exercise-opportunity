@@ -1,0 +1,19 @@
+{
+  "country_id": "ARG",
+  "n_cells": 990879,
+  "classified_cells": 990516,
+  "missing_cells": 363,
+  "population": 45335067.19484343,
+  "classified_population": 45314797.58989307,
+  "missing_population": 20269.604950346224,
+  "classification_coverage": 0.9995528934618485,
+  "n_units": 526,
+  "overlapping_units_conflicting_zones": 260,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

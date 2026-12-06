@@ -1,0 +1,22 @@
+141:  meta=json.loads(cm.read_text()); x=np.load(cache/'longitude.npy',mmap_mode='r');y=np.load(cache/'latitude.npy',mmap_mode='r');p=np.load(cache/'population.npy',mmap_mode='r');
+142:  for k in ('grid_id','longitude','latitude','population'):shutil.copyfile(cache/(k+'.npy'),dest/(k+'.npy'))
+143:  # match original city aggregation: multiplicity counts, zero for buffer-only points
+144:  mult=np.zeros(len(p),dtype=np.int32)
+145:  for geom in cities:
+146:   x0,y0,x1,y1=geom.bounds; ix=np.flatnonzero((x>=x0)&(x<=x1)&(y>=y0)&(y<=y1));mult[ix]+=within(geom,x[ix],y[ix])
+147:  valid=mult>0
+148:  if not valid.any():raise ValueError('no city interior population')
+149:  gp=p[valid]*mult[valid];tree=BallTree(np.radians(np.column_stack((y,x))),metric='haversine'); rows=[]
+150:  for k,v in TYPES.items():
+151:   print(i,k,'start',flush=True); g=gpd.read_file(Path(r['facility_dir'])/(v+'.geojson'));g=clean(g)
+152:   if g.empty:raise ValueError(f'empty facilities {v}')
+153:   if g.crs is None:g.set_crs(4326,inplace=True)
+154:   areas=g.to_crs(6933).geometry.area.to_numpy();cent=g.to_crs(4326).geometry.centroid;coords=np.radians(np.column_stack((cent.y,cent.x)));del g,cent
+155:   if not np.isfinite(coords).all() or not np.isfinite(areas).all():raise ValueError('invalid facility coordinates/areas')
+156:   out=np.lib.format.open_memmap(dest/f'{k}SEOA.npy',mode='w+',dtype='float64',shape=(5,len(p)));out[:]=0
+157:   served=calc(tree,p,coords,areas,out)
+158:   for j,rad in enumerate(RAD):
+159:    a=out[j];total=float(a@p);err=abs(total-served[j])/max(1.,served[j]);assert err<1e-8,(i,k,rad,err)
+160:    gi,status=gini(a[valid],gp);rows.append(dict(country_id=i,country=r['country'],continent=r['continent'],radius_m=rad,intensity=k,gini=gi,gini_status=status,mean_seoa=total/p.sum(),population=float(p.sum()),gini_population=float(gp.sum()),overlap_cells=int((mult>1).sum()),buffer_only_cells=int((mult==0).sum()),mass_balance_error=err,zero_population=float(p[a==0].sum())))
+161:   out.flush();del out,coords,areas;print(i,k,'done',flush=True)
+162:  write(dest/'gini_summary.csv',rows);js(marker,{**meta,'radii_m':RAD,'beta':.5,'gini_scope':'original city interiors with multiplicity; origin corrected','country':r,'n_cells':len(p)});print(i,'COMPLETE',flush=True)

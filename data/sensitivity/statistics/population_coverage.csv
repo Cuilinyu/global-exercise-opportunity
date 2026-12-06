@@ -1,0 +1,176 @@
+radius_m,continent,intensity_coverage,population_total,population_with_positive_accessibility,population_coverage_share,scope
+1000,Asia,H,4580087190.859697,952302024.1594092,0.20792224786896665,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Asia,M,4580087190.859697,755461683.2910972,0.164944825679027,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Asia,L,4580087190.859697,1316950533.6561606,0.28753831068638774,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Asia,any_HML,4580087190.859697,1585082852.865549,0.3460813706841297,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Asia,all_HML,4580087190.859697,492889115.53501564,0.10761566210325764,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Europe,H,835759908.2255396,600318112.6723064,0.7182901533849403,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Europe,M,835759908.2255396,608861275.4180342,0.7285121832545788,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Europe,L,835759908.2255396,618181648.4428085,0.7396641575632807,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Europe,any_HML,835759908.2255396,700859497.399157,0.838589516560086,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Europe,all_HML,835759908.2255396,509276894.7070184,0.6093578905792453,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Africa,H,1424730466.3774343,204331920.00694746,0.14341794804633357,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Africa,M,1424730466.3774343,140337616.02262625,0.09850116870137073,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Africa,L,1424730466.3774343,190017702.7200659,0.13337098293631008,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Africa,any_HML,1424730466.3774343,309679426.69468385,0.2173600087896518,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Africa,all_HML,1424730466.3774343,70394218.93956111,0.04940879738365372,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,South America,H,428352433.52853984,284158482.1622301,0.6633754355531108,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,South America,M,428352433.52853984,232651297.72142342,0.5431305614513862,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,South America,L,428352433.52853984,316064657.24851745,0.7378612388050295,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,South America,any_HML,428352433.52853984,338837476.8571979,0.7910249839507966,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,South America,all_HML,428352433.52853984,205400777.6444496,0.4795135070261352,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Oceania,H,43518699.04003159,27170806.170505945,0.624347849771711,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Oceania,M,43518699.04003159,27740219.650969777,0.637432190366085,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Oceania,L,43518699.04003159,31351955.76786248,0.720424931338658,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Oceania,any_HML,43518699.04003159,32629379.105701257,0.7497783671264262,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Oceania,all_HML,43518699.04003159,24903632.326792616,0.5722513052121454,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,North America,H,593414301.9546235,357621595.3557987,0.602650785762735,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,North America,M,593414301.9546235,362989892.6811336,0.6116972433685806,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,North America,L,593414301.9546235,385400548.71198463,0.6494628583142154,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,North America,any_HML,593414301.9546235,444827332.1941043,0.7496066925399429,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,North America,all_HML,593414301.9546235,283309661.2792131,0.4774230421242474,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Global,H,7905862999.985866,2425902940.527198,0.3068485933201138,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Global,M,7905862999.985866,2128041984.785284,0.2691726361548497,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Global,L,7905862999.985866,2857967046.547399,0.3614996928927947,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Global,any_HML,7905862999.985866,3411915965.1163936,0.43156780798282157,same global selection mask for all radii/intensities; valid zero accessibility retained
+1000,Global,all_HML,7905862999.985866,1586174300.4320502,0.20063265710965217,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Asia,H,4580087190.859697,1825989265.0542085,0.3986800226638184,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Asia,M,4580087190.859697,1631221623.2127888,0.3561551462313108,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Asia,L,4580087190.859697,2157684546.0603085,0.47110119439785253,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Asia,any_HML,4580087190.859697,2416184398.195846,0.527541135683559,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Asia,all_HML,4580087190.859697,1328120120.4999323,0.28997703867961516,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Europe,H,835759908.2255396,749967195.9535421,0.897347657589666,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Europe,M,835759908.2255396,733690092.9762422,0.8778718454370359,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Europe,L,835759908.2255396,749698994.3357192,0.89702675009556,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Europe,any_HML,835759908.2255396,785306197.2799108,0.9396313337729366,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Europe,all_HML,835759908.2255396,698642082.930515,0.8359363449412774,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Africa,H,1424730466.3774343,449313444.85674155,0.31536733119716354,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Africa,M,1424730466.3774343,349645370.034189,0.2454115906731528,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Africa,L,1424730466.3774343,411704287.4345019,0.28896994705343426,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Africa,any_HML,1424730466.3774343,567583910.8546526,0.3983798509607293,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Africa,all_HML,1424730466.3774343,258484794.0417776,0.1814271542174636,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,South America,H,428352433.52853984,353538132.74123853,0.8253440509931954,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,South America,M,428352433.52853984,330199754.9084342,0.7708599953277352,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,South America,L,428352433.52853984,363923838.83270556,0.8495897544806604,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,South America,any_HML,428352433.52853984,377628366.6633043,0.8815833344346906,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,South America,all_HML,428352433.52853984,316374241.8133377,0.7385839720979631,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Oceania,H,43518699.04003159,33081447.923566554,0.7601662883611454,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Oceania,M,43518699.04003159,31520205.431100585,0.724291077775695,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Oceania,L,43518699.04003159,36715575.42028708,0.8436735525231002,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Oceania,any_HML,43518699.04003159,37831126.5059234,0.869307386030167,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Oceania,all_HML,43518699.04003159,30417193.624313597,0.6989453796937657,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,North America,H,593414301.9546235,487095770.4035723,0.820835913120306,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,North America,M,593414301.9546235,482689178.6749667,0.8134100864860456,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,North America,L,593414301.9546235,494654446.31471384,0.8335735163196969,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,North America,any_HML,593414301.9546235,522419628.88293505,0.8803623828447648,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,North America,all_HML,593414301.9546235,451063562.050152,0.7601157581885234,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Global,H,7905862999.985866,3898985256.932869,0.4931764257665279,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Global,M,7905862999.985866,3558966225.2377214,0.45016796082149213,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Global,L,7905862999.985866,4214381688.398236,0.5330704172847127,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Global,any_HML,7905862999.985866,4706953628.382572,0.5953750562577403,same global selection mask for all radii/intensities; valid zero accessibility retained
+3000,Global,all_HML,7905862999.985866,3083101994.9600286,0.3899766533983122,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Asia,H,4580087190.859697,2205452948.1100316,0.48153077795360943,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Asia,M,4580087190.859697,2034365269.006343,0.44417610063543045,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Asia,L,4580087190.859697,2528079278.0536914,0.5519718670637714,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Asia,any_HML,4580087190.859697,2797300365.1638093,0.610752644785076,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Asia,all_HML,4580087190.859697,1716844773.4359143,0.3748498013011968,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Europe,H,835759908.2255396,780713427.0902672,0.9341360113191534,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Europe,M,835759908.2255396,765053509.6358125,0.9153986714439931,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Europe,L,835759908.2255396,783529686.114098,0.9375057099564212,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Europe,any_HML,835759908.2255396,804681397.370592,0.9628140683118761,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Europe,all_HML,835759908.2255396,744851416.1314282,0.8912265458065277,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Africa,H,1424730466.3774343,568768293.1896207,0.3992111536968739,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Africa,M,1424730466.3774343,452405130.6452244,0.31753734570969366,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Africa,L,1424730466.3774343,523607383.6698356,0.3675132918306834,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Africa,any_HML,1424730466.3774343,687098137.0966145,0.48226535005154514,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Africa,all_HML,1424730466.3774343,363385932.8522359,0.25505591508560405,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,South America,H,428352433.52853984,372284206.1465318,0.8691072514281108,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,South America,M,428352433.52853984,349458059.54499817,0.8158190130177346,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,South America,L,428352433.52853984,381144423.01517516,0.8897916602819549,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,South America,any_HML,428352433.52853984,393530011.57571775,0.91870614188888,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,South America,all_HML,428352433.52853984,337504277.1280762,0.7879125941876768,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Oceania,H,43518699.04003159,35257622.449017264,0.8101717934303321,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Oceania,M,43518699.04003159,32817347.298001956,0.7540976183091831,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Oceania,L,43518699.04003159,38873622.49971806,0.8932625137520619,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Oceania,any_HML,43518699.04003159,39823858.35481754,0.9150976300597756,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Oceania,all_HML,43518699.04003159,31897021.670067105,0.7329497979874343,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,North America,H,593414301.9546235,520743465.6776515,0.8775377741358703,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,North America,M,593414301.9546235,514369769.1843392,0.866797054755973,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,North America,L,593414301.9546235,527457410.00012845,0.8888518666684604,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,North America,any_HML,593414301.9546235,549877676.6973679,0.9266336771563274,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,North America,all_HML,593414301.9546235,488800206.82877123,0.8237081668216151,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Global,H,7905862999.985866,4483219962.66312,0.5670753417648567,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Global,M,7905862999.985866,4148469085.314719,0.5247332372597572,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Global,L,7905862999.985866,4782691803.352647,0.6049550571975757,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Global,any_HML,7905862999.985866,5272311446.258919,0.6668862648224925,same global selection mask for all radii/intensities; valid zero accessibility retained
+5000,Global,all_HML,7905862999.985866,3683283628.046493,0.46589267080052843,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Asia,H,4580087190.859697,2457901165.564357,0.5366494267771791,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Asia,M,4580087190.859697,2305157761.2942157,0.5032999733923254,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Asia,L,4580087190.859697,2806086444.353419,0.6126709661670671,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Asia,any_HML,4580087190.859697,3084910385.254821,0.6735483969412759,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Asia,all_HML,4580087190.859697,1961903546.246303,0.42835506497815107,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Europe,H,835759908.2255396,795930852.6533322,0.9523439026205849,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Europe,M,835759908.2255396,781802265.3342377,0.9354388235661326,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Europe,L,835759908.2255396,799654913.310221,0.9567998003254599,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Europe,any_HML,835759908.2255396,814639973.6563605,0.974729662955453,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Europe,all_HML,835759908.2255396,767106220.7263712,0.917854772855841,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Africa,H,1424730466.3774343,653287341.8372985,0.4585339874835189,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Africa,M,1424730466.3774343,517741197.1651071,0.3633958909305369,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Africa,L,1424730466.3774343,603027571.9858329,0.42325730109436793,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Africa,any_HML,1424730466.3774343,773641344.6936904,0.5430089149850048,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Africa,all_HML,1424730466.3774343,430908827.24157596,0.30244936667720645,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,South America,H,428352433.52853984,385007600.0860028,0.8988103485592803,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,South America,M,428352433.52853984,361530940.87237185,0.8440034713804985,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,South America,L,428352433.52853984,393136575.3675203,0.9177876547334398,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,South America,any_HML,428352433.52853984,403631024.7141481,0.942287222204506,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,South America,all_HML,428352433.52853984,351203630.2211246,0.8198940935810627,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Oceania,H,43518699.04003159,36653923.54383392,0.8422568769833179,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Oceania,M,43518699.04003159,33735408.439139806,0.7751934038310194,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Oceania,L,43518699.04003159,40025728.37148396,0.9197363260943405,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Oceania,any_HML,43518699.04003159,40853309.15905507,0.938752997222534,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Oceania,all_HML,43518699.04003159,32841065.946139555,0.7546426403034248,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,North America,H,593414301.9546235,541905150.453754,0.9131986685672967,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,North America,M,593414301.9546235,532984177.88404894,0.8981653730428705,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,North America,L,593414301.9546235,547639577.6985749,0.9228621148744258,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,North America,any_HML,593414301.9546235,565714851.3819609,0.9533219026211123,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,North America,all_HML,593414301.9546235,512154548.1978917,0.8630640456607238,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Global,H,7905862999.985866,4870686034.138578,0.6160853070875737,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Global,M,7905862999.985866,4532951750.9891205,0.5733658363416144,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Global,L,7905862999.985866,5189570811.087052,0.656420533861557,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Global,any_HML,7905862999.985866,5683390888.860036,0.7188830477925303,same global selection mask for all radii/intensities; valid zero accessibility retained
+7000,Global,all_HML,7905862999.985866,4056117838.5794063,0.5130518753723228,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Asia,H,4580087190.859697,2748545391.206329,0.6001076566165584,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Asia,M,4580087190.859697,2627264913.7914968,0.5736277071394247,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Asia,L,4580087190.859697,3152149783.7318196,0.6882292088286972,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Asia,any_HML,4580087190.859697,3430071640.4077415,0.7489096817311693,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Asia,all_HML,4580087190.859697,2243169805.8659697,0.4897657429628363,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Europe,H,835759908.2255396,809496105.0342888,0.9685749424771842,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Europe,M,835759908.2255396,797755947.5257626,0.9545276576134576,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Europe,L,835759908.2255396,813362592.1902298,0.9732012557495572,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Europe,any_HML,835759908.2255396,823154559.0575904,0.9849174995786619,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Europe,all_HML,835759908.2255396,787177569.6309305,0.9418704605037138,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Africa,H,1424730466.3774343,751096603.0333207,0.5271850506173867,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Africa,M,1424730466.3774343,592786403.8300995,0.41606915681205114,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Africa,L,1424730466.3774343,698322603.0116205,0.490143658391189,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Africa,any_HML,1424730466.3774343,875220916.8609451,0.6143063109237147,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Africa,all_HML,1424730466.3774343,505209382.56681186,0.354599971355546,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,South America,H,428352433.52853984,398254535.62348056,0.9297356672935676,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,South America,M,428352433.52853984,375619940.40447724,0.8768946106137875,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,South America,L,428352433.52853984,404995850.2825914,0.9454734433196765,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,South America,any_HML,428352433.52853984,412558241.7181983,0.9631280446331602,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,South America,all_HML,428352433.52853984,367886855.5896872,0.8588415211260286,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Oceania,H,43518699.04003159,38060212.721529216,0.8745714729780577,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Oceania,M,43518699.04003159,34646153.518438086,0.7961210762887947,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Oceania,L,43518699.04003159,41184352.25607945,0.946359913429286,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Oceania,any_HML,43518699.04003159,41748752.68455021,0.9593290609663387,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Oceania,all_HML,43518699.04003159,33956001.11232054,0.780262320826397,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,North America,H,593414301.9546235,561772617.7922437,0.9466785952779424,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,North America,M,593414301.9546235,551091020.4495809,0.9286783595109932,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,North America,L,593414301.9546235,566269440.1264495,0.9542564752167876,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,North America,any_HML,593414301.9546235,578754505.8206706,0.9752958496523162,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,North America,all_HML,593414301.9546235,536355937.7206178,0.903847338956841,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Global,H,7905862999.985866,5307225465.411192,0.6713024834127129,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Global,M,7905862999.985866,4979164379.5198555,0.6298065599579398,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Global,L,7905862999.985866,5676284621.598791,0.7179841873820656,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Global,any_HML,7905862999.985866,6161508616.549696,0.7793593965087318,same global selection mask for all radii/intensities; valid zero accessibility retained
+10000,Global,all_HML,7905862999.985866,4473755552.486338,0.5658782036185469,same global selection mask for all radii/intensities; valid zero accessibility retained

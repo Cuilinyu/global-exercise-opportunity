@@ -1,0 +1,20 @@
+{
+  "source": "outputs/CSEOA_radius_sensitivity_v1/integration_v2/parameters/quantiles_baseline_5km.json",
+  "histogram_bins": 3000,
+  "population_weighted": true,
+  "percentiles": [
+    10,
+    25,
+    50,
+    75,
+    90
+  ],
+  "thresholds": [
+    -0.5961233011928251,
+    -0.5961233011928251,
+    -0.4199164027964123,
+    0.25498926464645166,
+    1.325529288866167
+  ],
+  "classification": "np.digitize right=False"
+}

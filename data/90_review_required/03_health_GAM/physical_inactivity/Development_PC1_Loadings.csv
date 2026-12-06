@@ -1,5 +1,0 @@
-﻿Section,Item,Value,N,Inputs
-PCA,PC1_Explained_Variance,0.8141574358549147,165,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership
-PCA_Loading,Log_GDP,0.5983849297862096,165,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership
-PCA_Loading,Urbanization_Rate,0.5442314898516204,165,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership
-PCA_Loading,Log_Vehicle_Ownership,0.588003028273357,165,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership

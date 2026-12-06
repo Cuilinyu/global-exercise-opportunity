@@ -1,0 +1,9 @@
+{
+  "pass_all": true,
+  "country": "AND",
+  "native_cells": 401,
+  "reference_percentile_and_city_multiplicity_matches": true,
+  "CSDI_matches_original_function_with_float32_output_tolerance": true,
+  "source_sha256": "285630cc060c9cd7858065845b33654bdd00730d0e01d396a81c3263b9d35cf4",
+  "zero_epsilon_and_ideal_anchor_verified": true
+}

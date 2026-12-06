@@ -1,0 +1,19 @@
+{
+  "country_id": "PRK",
+  "n_cells": 54480,
+  "classified_cells": 54239,
+  "missing_cells": 241,
+  "population": 26183095.906387113,
+  "classified_population": 26153686.51597036,
+  "missing_population": 29409.390416752336,
+  "classification_coverage": 0.9988767794869674,
+  "n_units": 179,
+  "overlapping_units_conflicting_zones": 0,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

@@ -1,0 +1,25 @@
+source_country,display_country,country_label
+Ethiopia,Ethiopia,L-L-L
+Kenya,Kenya,L-M-M
+Rwanda,Rwanda,L-M-L
+Tanzania,Tanzania,M-L-M
+Mozambique,Mozambique,M-L-L
+Ghana,Ghana,M-M-L
+China,China,M-M-M
+India,India,L-L-M
+Japan,Japan,M-M-M
+South_Korea,South Korea,M-M-H
+Yemen,Yemen,L-L-L
+France,France,H-H-H
+Belgium,Belgium,H-M-H
+Norway,Norway,H-H-M
+Italy,Italy,M-H-H
+Croatia,Croatia,H-M-M
+Montenegro,Montenegro,M-H-M
+United_Kingdom,United Kingdom,M-M-H
+Canada,Canada,M-H-H
+Us,United States,M-M-H
+Brazil,Brazil,M-M-M
+Australia,Australia,H-H-H
+Niue,Niue,M-L-H
+Fiji,Fiji,M-M-M

@@ -1,0 +1,3 @@
+Trend,Start_X_Model_Scale,End_X_Model_Scale,N_Grid_Points,Analysis_Group,Outcome,Exposure,Start_X_Display,End_X_Display
+increasing,0.04384406501824315,1.2243404767977981,70,Health,Obesity_Rate,Medium_Intensity_Sports_accessibility,0.04481941828808608,2.4019216964688503
+decreasing,2.2850763830345,3.260269071026306,58,Health,Obesity_Rate,Medium_Intensity_Sports_accessibility,8.826436768411265,25.0565472612797

@@ -1,0 +1,19 @@
+{
+  "country_id": "TGO",
+  "n_cells": 58065,
+  "classified_cells": 58008,
+  "missing_cells": 57,
+  "population": 8953003.592099272,
+  "classified_population": 8945163.775912244,
+  "missing_population": 7839.8161870274735,
+  "classification_coverage": 0.9991243367539865,
+  "n_units": 39,
+  "overlapping_units_conflicting_zones": 7,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

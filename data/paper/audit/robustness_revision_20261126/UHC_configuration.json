@@ -1,0 +1,11 @@
+{
+  "formula": "s(accessibility)+s(Development_PC1)+s(UHC); supplementary +continent fixed effects",
+  "cv_folds": 5,
+  "cv_seed": 42,
+  "original_function": "uhc_sensitivity_rows",
+  "UHC_year_counts": {
+    "2021.0": 165
+  },
+  "N": 165,
+  "original_reference_PC1_retained": true
+}

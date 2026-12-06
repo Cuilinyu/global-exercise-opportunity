@@ -1,0 +1,21 @@
+level,region,settlement,metric,transformation,mean,effective_population,weighted_sum,valid_cells,population_in_scope,statistical_denominator,unit,radius_m,version
+north_south,S,All,H,raw,0.1996724934360784,6503845270.481882,1298639002.0795631,32896229,6503845270.481882,original population count,m2/person,5000,updated_5km_v2
+north_south,S,All,M,raw,0.29918397615907294,6503845270.481882,1945846288.3461506,32896229,6503845270.481882,original population count,m2/person,5000,updated_5km_v2
+north_south,S,All,L,raw,2.597251193073616,6503845270.481882,16892119888.325264,32896229,6503845270.481882,original population count,m2/person,5000,updated_5km_v2
+north_south,S,All,H,log1p_winsorized,0.12460095422764787,6503845270.481882,810385326.8510171,32896229,6503845270.481882,original population count,log1p(m2/person),5000,updated_5km_v2
+north_south,S,All,M,log1p_winsorized,0.12683284026827038,6503845270.481882,824901168.3205743,32896229,6503845270.481882,original population count,log1p(m2/person),5000,updated_5km_v2
+north_south,S,All,L,log1p_winsorized,0.5064855337414662,6503845270.481882,3294103543.191927,32896229,6503845270.481882,original population count,log1p(m2/person),5000,updated_5km_v2
+north_south,S,All,H,global_population_z,-0.3076581621464196,6503845270.481882,-2000961082.8011394,32896229,6503845270.481882,original population count,z_score,5000,updated_5km_v2
+north_south,S,All,M,global_population_z,-0.30522612891542383,6503845270.481882,-1985143514.9740725,32896229,6503845270.481882,original population count,z_score,5000,updated_5km_v2
+north_south,S,All,L,global_population_z,-0.2861009105102727,6503845270.481882,-1860756053.7027974,32896229,6503845270.481882,original population count,z_score,5000,updated_5km_v2
+north_south,S,All,CSEOA,composite_index,-0.2998410748947562,6503845270.481882,-1950119956.8504639,32896229,6503845270.481882,original population count,composite_index,5000,updated_5km_v2
+north_south,N,All,H,raw,3.1146793121180907,1402017729.5039861,4366835617.308843,17864543,1402017729.5039861,original population count,m2/person,5000,updated_5km_v2
+north_south,N,All,M,raw,12.59816491479892,1402017729.5039861,17662850569.76316,17864543,1402017729.5039861,original population count,m2/person,5000,updated_5km_v2
+north_south,N,All,L,raw,33.65341520130438,1402017729.5039861,47182684770.58769,17864543,1402017729.5039861,original population count,m2/person,5000,updated_5km_v2
+north_south,N,All,H,log1p_winsorized,0.9820855787023802,1402017729.5039861,1376901393.2309194,17864543,1402017729.5039861,original population count,log1p(m2/person),5000,updated_5km_v2
+north_south,N,All,M,log1p_winsorized,1.208826186292677,1402017729.5039861,1694795745.0710216,17864543,1402017729.5039861,original population count,log1p(m2/person),5000,updated_5km_v2
+north_south,N,All,L,log1p_winsorized,2.3393797629420443,1402017729.5039861,3279851903.687578,17864543,1402017729.5039861,original population count,log1p(m2/person),5000,updated_5km_v2
+north_south,N,All,H,global_population_z,1.4272009837629323,1402017729.5039861,2000961082.8011618,17864543,1402017729.5039861,original population count,z_score,5000,updated_5km_v2
+north_south,N,All,M,global_population_z,1.4159189810505484,1402017729.5039861,1985143514.9740872,17864543,1402017729.5039861,original population count,z_score,5000,updated_5km_v2
+north_south,N,All,L,global_population_z,1.3271986612902056,1402017729.5039861,1860756053.7028239,17864543,1402017729.5039861,original population count,z_score,5000,updated_5km_v2
+north_south,N,All,CSEOA,composite_index,1.3909381570662518,1402017729.5039861,1950119956.850485,17864543,1402017729.5039861,original population count,composite_index,5000,updated_5km_v2

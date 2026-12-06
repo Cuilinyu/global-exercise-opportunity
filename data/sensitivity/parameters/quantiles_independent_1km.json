@@ -1,0 +1,31 @@
+{
+  "probabilities": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "exact_population_weighted": [
+    -0.415688516950532,
+    -0.415688516950532,
+    -0.415688516950532,
+    0.06587553044037753,
+    1.0171223951749935
+  ],
+  "table1_population_histogram3000": [
+    -0.41400356734206517,
+    -0.41400356734206517,
+    -0.41400356734206517,
+    0.0645221214625149,
+    1.0182035998547414
+  ],
+  "histogram_edges": [
+    -0.415688516950532,
+    9.694009133850455,
+    3000
+  ],
+  "top_quartile_rule": "CSEOA >= exact weighted inverse-CDF P75; include all tied values; actual population share reported",
+  "rank_definition": "population-weighted mid-CDF, exact ties; Pearson correlation of weighted ranks",
+  "population": 7905862999.9858675
+}

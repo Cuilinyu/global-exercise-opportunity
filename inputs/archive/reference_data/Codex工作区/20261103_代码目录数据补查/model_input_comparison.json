@@ -1,0 +1,37 @@
+[
+  {
+    "model": "development",
+    "matched_countries": 166,
+    "available_model_country_rows": 166,
+    "max_CSEOA_difference_vs_latest_input": 0.0,
+    "n_different_gt1e-8": 0
+  },
+  {
+    "model": "CPHI",
+    "matched_countries": 186,
+    "available_model_country_rows": 186,
+    "max_CSEOA_difference_vs_latest_input": 0.0,
+    "n_different_gt1e-8": 0
+  },
+  {
+    "model": "life",
+    "matched_countries": 186,
+    "available_model_country_rows": 186,
+    "max_CSEOA_difference_vs_latest_input": 0.0,
+    "n_different_gt1e-8": 0
+  },
+  {
+    "model": "obesity",
+    "matched_countries": 164,
+    "available_model_country_rows": 164,
+    "max_CSEOA_difference_vs_latest_input": 0.0,
+    "n_different_gt1e-8": 0
+  },
+  {
+    "model": "inactivity",
+    "matched_countries": 186,
+    "available_model_country_rows": 186,
+    "max_CSEOA_difference_vs_latest_input": 0.0,
+    "n_different_gt1e-8": 0
+  }
+]

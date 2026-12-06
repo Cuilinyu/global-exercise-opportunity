@@ -1,0 +1,40 @@
+{
+  "all_tasks_success": true,
+  "task_counts": {
+    "SUCCESS": 602
+  },
+  "expected_tasks": 602,
+  "failures": 0,
+  "blocked": 0,
+  "formal_paper_tables_created": false,
+  "formal_figures_created": false,
+  "radius_baseline_m": 5000,
+  "no_2sfca_recomputed": true,
+  "sources": {
+    "project": "code/paper",
+    "output": "outputs/SEOA_paper_updated_5km_v2",
+    "base": "inputs/raw",
+    "radius_input": "outputs/SEOA_radius_sensitivity_v1",
+    "sensitivity": "outputs/CSEOA_radius_sensitivity_v1/integration_v2",
+    "archive": "inputs/archive",
+    "workers": 2,
+    "threads": 1,
+    "soft_gib": 24,
+    "budget_gib": 32,
+    "reserve_gib": 128,
+    "worker_rss_gib": 12,
+    "worker_address_space_gib": 15,
+    "bootstrap_n": 300,
+    "bootstrap_seed": 20260927,
+    "cv_seed": 42,
+    "systemd_unit": "seoa-paper-5km-v2.service",
+    "sustained_swap_bytes_per_second": 0,
+    "sustained_swap_seconds": 30,
+    "formal_tables": false,
+    "formal_figures": false,
+    "rerun_2sfca": false
+  },
+  "review_notes": [
+    "Settlement coverage has explicitly reported unclassified population; inspect coverage report before publication."
+  ]
+}

@@ -1,0 +1,537 @@
+[
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B3",
+    "row_1based": 3,
+    "col_1based": 2,
+    "new_value": "765 to 75,061 ↑",
+    "old_paper_display": "765 to 75,061 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B4",
+    "row_1based": 4,
+    "col_1based": 2,
+    "new_value": "71.85 to 94.88 ↓",
+    "old_paper_display": "41.99 to 45.12 ↓\n70.71 to 94.88 ↓",
+    "source": {
+      "source_file": "07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B5",
+    "row_1based": 5,
+    "col_1based": 2,
+    "new_value": "39.76 to 779.84 ↑",
+    "old_paper_display": "39.01 to 779.84 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B7",
+    "row_1based": 7,
+    "col_1based": 2,
+    "new_value": "1.07 to 2.21 ↑",
+    "old_paper_display": "1.07 to 2.21 ↑",
+    "source": {
+      "source_file": "08_health_associations/cphi/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B8",
+    "row_1based": 8,
+    "col_1based": 2,
+    "new_value": "0.47 to 2.17 ↓",
+    "old_paper_display": "0.27 to 2.15 ↓",
+    "source": {
+      "source_file": "08_health_associations/inactivity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B9",
+    "row_1based": 9,
+    "col_1based": 2,
+    "new_value": "-0.51 to -0.07 ↑\n1.80 to 2.25 ↑",
+    "old_paper_display": "1.79 to 2.23 ↑",
+    "source": {
+      "source_file": "08_health_associations/life/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "B10",
+    "row_1based": 10,
+    "col_1based": 2,
+    "new_value": "-0.51 to 0.73 ↑\n1.75 to 2.20 ↓",
+    "old_paper_display": "−0.52 to 0.74 ↑\n1.80 to 2.21 ↓",
+    "source": {
+      "source_file": "08_health_associations/obesity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C3",
+    "row_1based": 3,
+    "col_1based": 3,
+    "new_value": "765 to 75,061 ↑",
+    "old_paper_display": "765 to 75,061 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C4",
+    "row_1based": 4,
+    "col_1based": 3,
+    "new_value": "55.07 to 94.88 ↓",
+    "old_paper_display": "55.64 to 94.88 ↓",
+    "source": {
+      "source_file": "07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C5",
+    "row_1based": 5,
+    "col_1based": 3,
+    "new_value": "47.17 to 779.84 ↑",
+    "old_paper_display": "46.29 to 779.84 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C7",
+    "row_1based": 7,
+    "col_1based": 3,
+    "new_value": "2.28 to 6.44 ↑",
+    "old_paper_display": "2.46 to 7.15 ↑",
+    "source": {
+      "source_file": "08_health_associations/cphi/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C8",
+    "row_1based": 8,
+    "col_1based": 3,
+    "new_value": "0.04 to 6.28 ↓",
+    "old_paper_display": "0.05 to 6.79 ↓",
+    "source": {
+      "source_file": "08_health_associations/inactivity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C9",
+    "row_1based": 9,
+    "col_1based": 3,
+    "new_value": "3.60 to 6.70 ↑",
+    "old_paper_display": "3.43 to 7.24 ↑",
+    "source": {
+      "source_file": "08_health_associations/life/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "C10",
+    "row_1based": 10,
+    "col_1based": 3,
+    "new_value": "0.05 to 1.54 ↑\n3.97 to 6.44 ↓",
+    "old_paper_display": "0.05 to 1.61 ↑\n4.13 to 7.06 ↓",
+    "source": {
+      "source_file": "08_health_associations/obesity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D3",
+    "row_1based": 3,
+    "col_1based": 4,
+    "new_value": "765 to 75,061 ↑",
+    "old_paper_display": "765 to 75,061 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D4",
+    "row_1based": 4,
+    "col_1based": 4,
+    "new_value": "34.60 to 94.88 ↓",
+    "old_paper_display": "36.30 to 94.88 ↓",
+    "source": {
+      "source_file": "07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D5",
+    "row_1based": 5,
+    "col_1based": 4,
+    "new_value": "42.09 to 779.84 ↑",
+    "old_paper_display": "41.30 to 779.84 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D7",
+    "row_1based": 7,
+    "col_1based": 4,
+    "new_value": "5.55 to 25.76 ↑",
+    "old_paper_display": "5.64 to 27.22 ↑",
+    "source": {
+      "source_file": "08_health_associations/cphi/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D8",
+    "row_1based": 8,
+    "col_1based": 4,
+    "new_value": "5.55 to 22.73 ↓",
+    "old_paper_display": "7.33 to 24.42 ↓",
+    "source": {
+      "source_file": "08_health_associations/inactivity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D9",
+    "row_1based": 9,
+    "col_1based": 4,
+    "new_value": "0.04 to 1.83 ↑\n5.67 to 26.69 ↑",
+    "old_paper_display": "0.05 to 1.88 ↑\n6.00 to 28.23 ↑",
+    "source": {
+      "source_file": "08_health_associations/life/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "D10",
+    "row_1based": 10,
+    "col_1based": 4,
+    "new_value": "0.04 to 2.47 ↑\n8.89 to 25.30 ↓",
+    "old_paper_display": "0.05 to 2.54 ↑\n9.09 to 27.22 ↓",
+    "source": {
+      "source_file": "08_health_associations/obesity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E3",
+    "row_1based": 3,
+    "col_1based": 5,
+    "new_value": "765 to 50,471 ↑",
+    "old_paper_display": "765 to 49,371 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_GDP"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E4",
+    "row_1based": 4,
+    "col_1based": 5,
+    "new_value": "85.78 to 94.88 ↓",
+    "old_paper_display": "84.93 to 94.88 ↓",
+    "source": {
+      "source_file": "07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Urbanization_Rate"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E5",
+    "row_1based": 5,
+    "col_1based": 5,
+    "new_value": "29.85 to 779.84 ↑",
+    "old_paper_display": "29.28 to 779.84 ↑",
+    "source": {
+      "source_file": "07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {
+        "Exposure": "Log_Vehicle"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E7",
+    "row_1based": 7,
+    "col_1based": 5,
+    "new_value": "7.06 to 7.94 ↑\n9.37 to 11.21 ↑",
+    "old_paper_display": "10.10 to 11.15 ↑",
+    "source": {
+      "source_file": "08_health_associations/cphi/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E8",
+    "row_1based": 8,
+    "col_1based": 5,
+    "new_value": "4.81 to 33.07 ↓",
+    "old_paper_display": "4.82 to 30.28 ↓",
+    "source": {
+      "source_file": "08_health_associations/inactivity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E9",
+    "row_1based": 9,
+    "col_1based": 5,
+    "new_value": "0.18 to 2.66 ↑\n14.49 to 30.17 ↓",
+    "old_paper_display": "0.19 to 2.77 ↑\n17.50 to 20.50 ↓\n24.74 to 28.02 ↓",
+    "source": {
+      "source_file": "08_health_associations/life/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2,
+        3
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Supplementary_Table_2",
+    "cell": "E10",
+    "row_1based": 10,
+    "col_1based": 5,
+    "new_value": "0.18 to 4.81 ↑",
+    "old_paper_display": "0.19 to 5.00 ↑",
+    "source": {
+      "source_file": "08_health_associations/obesity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+      "selection": {},
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "Start_X_Display,End_X_Display,Trend",
+    "assembly_rule": "format existing significant intervals; no new derivative test",
+    "source_version": "fault_isolation_fixture"
+  }
+]

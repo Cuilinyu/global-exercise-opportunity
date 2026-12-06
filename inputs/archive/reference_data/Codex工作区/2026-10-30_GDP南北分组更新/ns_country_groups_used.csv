@@ -1,0 +1,187 @@
+Country,Continent,NS
+Israel,Asia,N
+Japan,Asia,N
+Singapore,Asia,N
+South_Korea,Asia,N
+Albania,Europe,S
+Andorra,Europe,N
+Austria,Europe,N
+Belarus,Europe,S
+Belgium,Europe,N
+Bosnia_Herzegovina,Europe,S
+Bulgaria,Europe,N
+Croatia,Europe,N
+Cyprus,Europe,N
+Czech_Republic,Europe,N
+Denmark,Europe,N
+Estonia,Europe,N
+Faroe_Islands,Europe,N
+Finland,Europe,N
+France,Europe,N
+Georgia,Europe,S
+Germany_Latest,Europe,N
+Greece,Europe,N
+Hungary,Europe,N
+Iceland,Europe,N
+Ireland_And_Northern_Ireland,Europe,N
+Isle_Of_Man,Europe,N
+Italy,Europe,N
+Latvia,Europe,N
+Liechtenstein,Europe,N
+Lithuania,Europe,N
+Luxembourg,Europe,N
+Macedonia,Europe,S
+Malta,Europe,N
+Moldova,Europe,S
+Monaco,Europe,N
+Montenegro,Europe,S
+Netherlands,Europe,N
+Norway,Europe,N
+Poland,Europe,N
+Portugal,Europe,N
+Romania,Europe,N
+Russia,Europe,N
+Serbia,Europe,S
+Slovakia,Europe,N
+Slovenia,Europe,N
+Spain,Europe,N
+Sweden,Europe,N
+Switzerland,Europe,N
+Ukraine,Europe,S
+United_Kingdom,Europe,N
+Canada,North America,N
+Us,North America,N
+Australia,Oceania,N
+New_Zealand,Oceania,N
+Algeria,Africa,S
+Angola,Africa,S
+Benin,Africa,S
+Botswana,Africa,S
+Burkina_Faso,Africa,S
+Burundi,Africa,S
+Cameroon,Africa,S
+Cape_Verde,Africa,S
+Central_African_Republic,Africa,S
+Chad,Africa,S
+Comores,Africa,S
+Congo_Brazzaville,Africa,S
+Congo_Democratic_Republic,Africa,S
+Djibouti,Africa,S
+Egypt,Africa,S
+Equatorial_Guinea,Africa,S
+Eritrea,Africa,S
+Ethiopia,Africa,S
+Gabon,Africa,S
+Gambia,Africa,S
+Ghana,Africa,S
+Guinea,Africa,S
+Guinea_Bissau,Africa,S
+Ivory_Coast,Africa,S
+Kenya,Africa,S
+Lesotho,Africa,S
+Liberia,Africa,S
+Libya,Africa,S
+Madagascar,Africa,S
+Malawi,Africa,S
+Mali,Africa,S
+Mauritania,Africa,S
+Mauritius,Africa,S
+Morocco,Africa,S
+Mozambique,Africa,S
+Namibia,Africa,S
+Niger,Africa,S
+Nigeria,Africa,S
+Rwanda,Africa,S
+Sao_Tome_And_Principe,Africa,S
+Senegal,Africa,S
+Seychelles,Africa,N
+Sierra_Leone,Africa,S
+Somalia,Africa,S
+South_Africa,Africa,S
+South_Sudan,Africa,S
+Sudan,Africa,S
+Tanzania,Africa,S
+Togo,Africa,S
+Tunisia,Africa,S
+Uganda,Africa,S
+Zambia,Africa,S
+Zimbabwe,Africa,S
+Afghanistan,Asia,S
+Armenia,Asia,S
+Azerbaijan,Asia,S
+Bahrain,Asia,N
+Bangladesh,Asia,S
+Bhutan,Asia,S
+Brunei Darussalam,Asia,N
+Cambodia,Asia,S
+China,Asia,S
+East_Timor,Asia,S
+India,Asia,S
+Indonesia,Asia,S
+Iran,Asia,S
+Iraq,Asia,S
+Jordan,Asia,S
+Kazakhstan,Asia,S
+Kuwait,Asia,N
+Kyrgyzstan,Asia,S
+Laos,Asia,S
+Lebanon,Asia,S
+Malaysia,Asia,S
+Maldives,Asia,S
+Mongolia,Asia,S
+Myanmar,Asia,S
+Nepal,Asia,S
+North_Korea,Asia,S
+Oman,Asia,N
+Pakistan,Asia,S
+Philippines,Asia,S
+Qatar,Asia,N
+Saudi Arabia,Asia,N
+Sri_Lanka,Asia,S
+Syria,Asia,S
+Tajikistan,Asia,S
+Thailand,Asia,S
+Turkmenistan,Asia,S
+United Arab Emirates,Asia,N
+Uzbekistan,Asia,S
+Vietnam,Asia,S
+Yemen,Asia,S
+Bahamas,Central America,N
+Belize,Central America,S
+Costa_Rica,Central America,S
+Cuba,Central America,S
+Dominican Republic,Central America,S
+El_Salvador,Central America,S
+Guatemala,Central America,S
+Haiti,Central America,S
+Honduras,Central America,S
+Jamaica,Central America,S
+Nicaragua,Central America,S
+Panama,Central America,N
+Turkey,Europe,S
+Mexico,North America,S
+Cook_Islands,Oceania,N
+Fiji,Oceania,S
+Marshall_Islands,Oceania,S
+Micronesia,Oceania,S
+Nauru,Oceania,S
+New_Caledonia,Oceania,N
+Niue,Oceania,N
+Palau,Oceania,S
+Papua_New_Guinea,Oceania,S
+Samoa,Oceania,S
+Solomon_Islands,Oceania,S
+Tonga,Oceania,S
+Vanuatu,Oceania,S
+Argentina,South America,N
+Bolivia,South America,S
+Brazil,South America,S
+Chile,South America,N
+Colombia,South America,S
+Ecuador,South America,S
+Guyana,South America,N
+Paraguay,South America,S
+Peru,South America,S
+Suriname,South America,S
+Uruguay,South America,N
+Venezuela,South America,S

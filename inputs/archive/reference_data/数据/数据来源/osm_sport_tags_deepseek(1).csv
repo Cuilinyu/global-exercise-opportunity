@@ -1,0 +1,1062 @@
+category,key,value,description,sport_rank
+Amenity,amenity,bar,,0
+Amenity,amenity,biergarten,,0
+Amenity,amenity,cafe,,0
+Amenity,amenity,fast_food,,0
+Amenity,amenity,food_court,,0
+Amenity,amenity,ice_cream,,0
+Amenity,amenity,pub,,0
+Amenity,amenity,restaurant,,0
+Amenity,amenity,college,,0
+Amenity,amenity,dancing_school,,0
+Amenity,amenity,driving_school,,0
+Amenity,amenity,first_aid_school,,0
+Amenity,amenity,kindergarten,,0
+Amenity,amenity,language_school,,0
+Amenity,amenity,library,,0
+Amenity,amenity,surf_school,,0
+Amenity,amenity,toy_library,,0
+Amenity,amenity,research_institute,,0
+Amenity,amenity,training,,0
+Amenity,amenity,music_school,,0
+Amenity,amenity,school,,0
+Amenity,amenity,traffic_park,,0
+Amenity,amenity,university,,0
+Amenity,amenity,bicycle_parking,,0
+Amenity,amenity,bicycle_repair_station,,0
+Amenity,amenity,bicycle_rental,,0
+Amenity,amenity,bicycle_wash,,0
+Amenity,amenity,boat_rental,,0
+Amenity,amenity,boat_storage,,0
+Amenity,amenity,boat_sharing,,0
+Amenity,amenity,bus_station,,0
+Amenity,amenity,car_rental,,0
+Amenity,amenity,car_sharing,,0
+Amenity,amenity,car_wash,,0
+Amenity,amenity,compressed_air,,0
+Amenity,amenity,vehicle_inspection,,0
+Amenity,amenity,charging_station,,0
+Amenity,amenity,driver_training,,0
+Amenity,amenity,ferry_terminal,,0
+Amenity,amenity,fuel,,0
+Amenity,amenity,grit_bin,,0
+Amenity,amenity,motorcycle_parking,,0
+Amenity,amenity,parking,,0
+Amenity,amenity,parking_entrance,,0
+Amenity,amenity,parking_space,,0
+Amenity,amenity,taxi,,0
+Amenity,amenity,weighbridge,,0
+Amenity,amenity,atm,,0
+Amenity,amenity,payment_terminal,,0
+Amenity,amenity,bank,,0
+Amenity,amenity,bureau_de_change,,0
+Amenity,amenity,money_transfer,,0
+Amenity,amenity,payment_centre,,0
+Amenity,amenity,baby_hatch,,0
+Amenity,amenity,clinic,,0
+Amenity,amenity,dentist,,0
+Amenity,amenity,doctors,,0
+Amenity,amenity,hospital,,0
+Amenity,amenity,nursing_home,,0
+Amenity,amenity,pharmacy,,0
+Amenity,amenity,social_facility,,0
+Amenity,amenity,veterinary,,0
+Amenity,amenity,arts_centre,,0
+Amenity,amenity,brothel,,0
+Amenity,amenity,casino,,0
+Amenity,amenity,cinema,,0
+Amenity,amenity,community_centre,,0
+Amenity,amenity,conference_centre,,0
+Amenity,amenity,events_venue,,0
+Amenity,amenity,exhibition_centre,,0
+Amenity,amenity,fountain,,0
+Amenity,amenity,gambling,,0
+Amenity,amenity,love_hotel,,0
+Amenity,amenity,music_venue,,0
+Amenity,amenity,nightclub,,0
+Amenity,amenity,planetarium,,0
+Amenity,amenity,public_bookcase,,0
+Amenity,amenity,social_centre,,0
+Amenity,amenity,stage,,0
+Amenity,amenity,stripclub,,0
+Amenity,amenity,studio,,0
+Amenity,amenity,swingerclub,,0
+Amenity,amenity,theatre,,0
+Amenity,amenity,courthouse,,0
+Amenity,amenity,fire_station,,0
+Amenity,amenity,police,,0
+Amenity,amenity,post_box,,0
+Amenity,amenity,post_depot,,0
+Amenity,amenity,post_office,,0
+Amenity,amenity,prison,,0
+Amenity,amenity,ranger_station,,0
+Amenity,amenity,townhall,,0
+Amenity,amenity,bbq,,0
+Amenity,amenity,bench,,0
+Amenity,amenity,check_in,,0
+Amenity,amenity,dog_toilet,,0
+Amenity,amenity,dressing_room,,0
+Amenity,amenity,drinking_water,,0
+Amenity,amenity,give_box,,0
+Amenity,amenity,lounge,,0
+Amenity,amenity,mailroom,,0
+Amenity,amenity,parcel_locker,,0
+Amenity,amenity,shelter,,0
+Amenity,amenity,shower,,0
+Amenity,amenity,telephone,,0
+Amenity,amenity,toilets,,0
+Amenity,amenity,water_point,,0
+Amenity,amenity,watering_place,,0
+Amenity,amenity,sanitary_dump_station,,0
+Amenity,amenity,recycling,,0
+Amenity,amenity,waste_basket,,0
+Amenity,amenity,waste_disposal,,0
+Amenity,amenity,waste_transfer_station,,0
+Amenity,amenity,animal_boarding,,0
+Amenity,amenity,animal_breeding,,0
+Amenity,amenity,animal_shelter,,0
+Amenity,amenity,animal_training,,0
+Amenity,amenity,baking_oven,,0
+Amenity,amenity,clock,,0
+Amenity,amenity,crematorium,,0
+Amenity,amenity,dive_centre,,0
+Amenity,amenity,funeral_hall,,0
+Amenity,amenity,grave_yard,,0
+Amenity,amenity,hunting_stand,,0
+Amenity,amenity,internet_cafe,,0
+Amenity,amenity,kitchen,,0
+Amenity,amenity,kneipp_water_cure,,0
+Amenity,amenity,lounger,,0
+Amenity,amenity,marketplace,,0
+Amenity,amenity,monastery,,0
+Amenity,amenity,mortuary,,0
+Amenity,amenity,photo_booth,,0
+Amenity,amenity,place_of_mourning,,0
+Amenity,amenity,place_of_worship,,0
+Amenity,amenity,public_bath,,0
+Amenity,amenity,public_building,,0
+Amenity,amenity,refugee_site,,0
+Amenity,amenity,vending_machine,,0
+Amenity,amenity,hydrant,,0
+Amenity,amenity,user defined,,0
+Boundary,boundary,aboriginal_lands,,0
+Boundary,boundary,administrative,,0
+Boundary,boundary,border_zone,,0
+Boundary,boundary,census,,0
+Boundary,boundary,forest,,0
+Boundary,boundary,forest_compartment,,0
+Boundary,boundary,hazard,,0
+Boundary,boundary,health,,0
+Boundary,boundary,historic,,0
+Boundary,boundary,limited_traffic_zone,,0
+Boundary,boundary,local_authority,,0
+Boundary,boundary,low_emission_zone,,0
+Boundary,boundary,maritime,,0
+Boundary,boundary,marker,,0
+Boundary,boundary,national_park,,0
+Boundary,boundary,place,,0
+Boundary,boundary,political,,0
+Boundary,boundary,postal_code,,0
+Boundary,boundary,protected_area,,0
+Boundary,boundary,religious_administration,,0
+Boundary,boundary,special_economic_zone,,0
+Boundary,boundary,statistical,,0
+Boundary,boundary,disputed,,0
+Boundary,boundary,timezone,,0
+Boundary,boundary,public_transport,,0
+Boundary,boundary,user defined,,0
+Boundary,admin_level,(number),,0
+Boundary,religious_level,(number),,0
+Boundary,border_type,*,,0
+Boundary,start_date,(date),,0
+Building,building,apartments,"A building arranged into individual dwellings, often on separate floors. May also have retail outlets on the ground floor.",0
+Building,building,barracks,Buildings built to house military personnel or laborers.,0
+Building,building,bungalow,"A single-storey detached small house, Dacha.",0
+Building,building,cabin,"Acabinis a small, roughly built house usually with a wood exterior and typically found in rural areas.",0
+Building,building,detached,"A detached house, a free-standing residential building usually housing a single family.",0
+Building,building,annexe,"An annexe is a small self contained apartments, collages, or small residential building on the same property as the main residential unit.",0
+Building,building,dormitory,"A shared building intended for college/university students (not a share room for multiple occupants as implied by the term in British English). Alternatively, use building=residential plusresidential=universityand loose the information that it is for students.",0
+Building,building,farm,"A residential building on a farm (farmhouse). For other buildings see belowbuilding=farm_auxiliary,building=barn, ＃ If in your country farmhouse looks same as general residential house then you can tag asbuilding=houseas well. See alsolanduse=farmyardfor the surrounding area",0
+Building,building,ger,A permanent or seasonal round yurt or ger.,0
+Building,building,hotel,A building designed with separate rooms available for overnight accommodation. Normally used in conjunction withtourism=hotelfor the hotel grounds including recreation areas and parking.,0
+Building,building,house,"A dwelling unit inhabited by a single household (a family or small group sharing facilities such as a kitchen). Houses forming half of a semi-detached pair, or one of a row of terraced houses, should share at least two nodes with joined neighbours, thereby defining theparty wallbetween the properties.",0
+Building,building,houseboat,A boat used primarily as a home,0
+Building,building,residential,"A general tag for a building used primarily for residential purposes. Where additional detail is available consider using 'apartments', 'terrace', 'house', 'detached' or 'semidetached_house'.",0
+Building,building,semidetached_house,A residential house that shares a common wall with another on one side. Typically called a "duplex" in American English.,0
+Building,building,static_caravan,A mobile home (semi)permanently left on a single site,0
+Building,building,stilt_house,A building raised on piles over the surface of the soil or a body of water,0
+Building,building,terrace,"A single way used to define the outline of a linear row of residential dwellings, each of which normally has its own entrance, which form a terrace (""row-house"" or ""townhouse"" in North American English). Consider defining each dwelling separately using 'house'.",0
+Building,building,tree_house,"An accommodation, often designed as a small hut, sometimes also as a room or small apartment. Built on tree posts or on a natural tree. A tree house has no contact with the ground. Access via ladders, stairs or bridgeways.",0
+Building,building,trullo,A stone hut with a conical roof.,0
+Building,building,commercial,"A building for non-specific commercial activities, not necessarily an office building. Consider tagging the surrounding area usinglanduse=commercialif there is such use. Use 'retail' if the building consists primarily of shops.",0
+Building,building,industrial,A building for industrial purposes. Use warehouse if the purpose is known to be primarily for storage/distribution. Consider usinglanduse=industrialfor the surrounding area and appropriate tags likeman_made=worksto describe the industrial activity.,0
+Building,building,kiosk,A small one-room retail building.,0
+Building,building,office,An office building. Useoffice=*where applicable for the business(es) that use the building. Consider tagging the surrounding area usinglanduse=commercialif it applies. Preferlanduse=retailif the building consists primarily of shops.,0
+Building,building,retail,"A building primarily used for selling goods that are sold to the public; useshop=*to identify the sort of goods sold or an appropriateamenity=*(pub, cafe, restaurant, etc.). Consider uselanduse=retailfor the surrounding area.",0
+Building,building,supermarket,A building constructed to house a self-service large-area store.,0
+Building,building,warehouse,A building primarily intended for the storage or goods or as part of a distribution system.,0
+Building,building,religious,Unspecific building related to religion. Prefer more specific values if possible.,0
+Building,building,cathedral,"A building that was built as a cathedral. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the cathedral grounds where it is in current use.",0
+Building,building,chapel,"A building that was built as a chapel. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the chapel grounds where it is in current use.",0
+Building,building,church,"A building that was built as a church. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the church grounds where it is in current use.",0
+Building,building,kingdom_hall,"A building that was built as aKingdom Hall. Often used in conjunction withamenity=place_of_worship,religion=christian,denomination=jehovahs_witnessandlanduse=religiousfor the grounds where it is in current use.",0
+Building,building,monastery,"A building constructed asmonastery. Often, monasteries consist of several distinct buildings with specific functions. For active monasteries (communities), useamenity=monastery, for the grounds of a former monastery, have a look athistoric=monastery",0
+Building,building,mosque,"A building errected as mosque. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the grounds where it is in current use.",0
+Building,building,presbytery,A building where priests live and work.,0
+Building,building,shrine,"A building that was built as a shrine. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the grounds where it is in current use. Small structures should considerhistoric=wayside_shrine.",0
+Building,building,synagogue,"A building that was built as a synagogue. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the grounds where it is in current use.",0
+Building,building,temple,"A building that was built as a temple. Used in conjunction withamenity=place_of_worship,religion=*,denomination=*andlanduse=religiousfor the grounds where it is in current use.",0
+Building,building,bakehouse,A building that was built as a bakehouse (i.e. for baking bread). Often used in conjunction with another nodeamenity=baking_ovenandoven=wood_fired.,0
+Building,building,bridge,A building used as a bridge (skyway). To map a gatehouse usebuilding=gatehouse. See alsobridge=yesforhighway=*.Don't use this tag just for marking bridges (their outlines). For such purposes useman_made=bridge.,0
+Building,building,civic,"A generic tag for a building created to house some civic amenity, for exampleamenity=community_centre,amenity=library,amenity=toilets,leisure=sports_centre,leisure=swimming_pool,amenity=townhalletc. Useamenity=*orleisure=*etc. to provide further details. Seebuilding=publicand more specific tags likebuilding=libraryas well.",0
+Building,building,clock_tower,"Clock towers are very high towers, visible from its surroundings, usually in central parts of town and squares, housing a turret clock with one or more clock faces, most often four. They are freestanding structures but can also be adjoined or located on top of another building.",0
+Building,building,college,A college building. Useamenity=collegeon the whole college area to represent the college as an institution.,0
+Building,building,fire_station,"A building constructed as fire station, i.e. to house fire fighting equipment and officers, regardless of current use. Addamenity=fire_stationon the grounds for an active fire station.",0
+Building,building,government,"For government buildings in general, including municipal, provincial and divisional secretaries, government agencies and departments, town halls, (regional) parliaments and court houses.",0
+Building,building,gatehouse,"An entry control point building, spanning over a highway that enters a city or compound.",0
+Building,building,hospital,A building errected for a hospital. Useamenity=hospitalfor the hospital grounds.,0
+Building,building,kindergarten,"For any generic kindergarten buildings. Buildings for specific uses (sports halls etc.) should be tagged for their purpose. If there is currently a kindergarten in the building, useamenity=kindergartenon the perimeter of the kindergarten grounds.",0
+Building,building,museum,A building which was designed as a museum.,0
+Building,building,public,"A building constructed as accessible to the general public (a town hall, police station, court house, etc.).",0
+Building,building,school,"A building errected as school. Buildings for specific uses (sports halls etc.) should be tagged for their purpose. If there is currently a school, useamenity=schoolon the  perimeter of the school grounds.",0
+Building,building,toilets,A toilet block.,0
+Building,building,train_station,"A building constructed to be a train station building, including buildings that are abandoned and used nowadays for a different purpose.",0
+Building,building,transportation,"A building related to public transport. You will probably want to tag it with proper transport related tag as well, such aspublic_transport=station. Note that there is a special tag for train station buildings -building=train_station.",0
+Building,building,university,A university building. Useamenity=universityfor the university as an institution.,0
+Building,building,barn,An agricultural building that can be used for storage and as a covered workplace.,0
+Building,building,conservatory,A building or room having glass or tarpaulin roofing and walls used as an indoor garden or a sunroom (winter garden).,0
+Building,building,cowshed,"A cowshed (cow barn, cow house) is a building for housing cows, usually found on farms.",0
+Building,building,farm_auxiliary,A building on a farm that is not a dwelling (use 'farm' or 'house' for the farm house).,0
+Building,building,greenhouse,Agreenhouseis a glass or plastic covered building used to grow plants. Uselanduse=greenhouse_horticulturefor an area containing multiple greenhouses,0
+Building,building,slurry_tank,A circular building built to hold a liquid mix of primarily animal excreta (also known as slurry).,0
+Building,building,stable,A building constructed as a stable for horses.,0
+Building,building,sty,"Asty(pigsty, pig ark, pig-shed) is a building for raising domestic pigs, usually found on farms.",0
+Building,building,livestock,"A building for housing/rising other livestock (apart from cows, horses or pigs covered above), or when the livestock changes.",0
+Building,building,grandstand,"The main stand, usually roofed, commanding the best view for spectators at racecourses or sports grounds.",0
+Building,building,pavilion,"A sports pavilion usually with changing rooms, storage areas and possibly an space for functions & events. Avoid using this term for other structures called pavilions by architects (seePavilion)",0
+Building,building,riding_hall,A building that was built as a riding hall.,2
+Building,building,sports_hall,A building that was built as a sports hall.,2
+Building,building,sports_centre,A building that was built as a sports centre.,2
+Building,building,stadium,"A building constructed to be a stadium building, including buildings that are abandoned and used nowadays for a different purpose.",2
+Building,building,allotment_house,A small outbuilding for short visits in a allotment garden.,0
+Building,building,boathouse,A boathouse is a building used for the storage of boats.,0
+Building,building,hangar,"Ahangaris a building used for the storage of airplanes, helicopters or space-craft. Consider addingaeroway=hangar, when appropriate.",0
+Building,building,hut,"Ahutis a small and crude shelter. Note that this word hastwo meanings- it may be synonym ofbuilding=shed, it may be a residential building of low quality.",0
+Building,building,shed,"Ashedis a simple, single-storey structure that is used for storage, hobbies, or as a workshop.",0
+Building,building,carport,"Acarportis a covered structure used to offer limited protection to vehicles, primarily cars, from the elements. Unlike most structures a carport does not have four walls, and usually has one or two.",0
+Building,building,garage,"Agarageis a building suitable for the storage of one or possibly more motor vehicle or similar. Seebuilding=garagesfor larger shared buildings. For an aircraft garage, seebuilding=hangar.",0
+Building,building,garages,A building that consists of a number of discrete storage spaces for different owners/tenants. See alsobuilding=garage.,0
+Building,building,parking,Structure purpose-built for parking cars.,0
+Building,building,digester,A digester is a bioreactor for the production of biogas from biomass.,0
+Building,building,service,Service building usually is a small unmanned building with certain machinery (like pumps or transformers).,0
+Building,building,tech_cab,"This article or section containsquestionable, contentiousorcontroversial information. See thetalk pagefor more information.Overlaps with predominatebuilding=service+building:prefabricated=yesSmall prefabricated cabin structures for the air-conditioned accommodation of different technology.",0
+Building,building,transformer_tower,A transformer tower is a characteristic tall building comprising a distribution transformer and constructed to connect directly  to a medium voltage overhead power line. Quite often the power line has since been undergrounded but the building may still serve as a substation. If the building is still in use as a substation it should additionally be tagged aspower=substation+substation=minor_distribution.,0
+Building,building,water_tower,A water tower.,0
+Building,building,storage_tank,Storage tanks are containers that hold liquids,0
+Building,building,silo,A silo is a building for storing bulk materials,0
+Building,building,beach_hut,"A small, usually wooden, and often brightly coloured cabin or shelter above the high tide mark on popular bathing beaches.",0
+Building,building,bunker,A hardened military building. Also usemilitary=bunker.,0
+Building,building,castle,A building constructed as a castle. Can be further specified withhistoric=castle+castle_type=*.,0
+Building,building,construction,Used for buildings under construction. Useconstruction=*to hold the value for the completed building.,0
+Building,building,container,"For a container used as a permanent building.Do not map containers placed temporarily, for example used in shipping or construction.",0
+Building,building,guardhouse,Poste de garde.,0
+Building,building,military,A military building. Also usemilitary=*.,0
+Building,building,outbuilding,A less important building near to and on the same piece of land as a larger building.,0
+Building,building,pagoda,A building constructed as a pagoda.,0
+Building,building,quonset_hut,A lightweight prefabricated structure in the shape of a semicircle.,0
+Building,building,roof,"A structure that consists of a roof with open sides, such as a rain shelter, and also gas stations",0
+Building,building,ruins,"Frequently used for a house or other building that is abandoned and in poor repair. However, some believe this usage is incorrect, and the tag should only be used for buildings constructed as fake ruins (for example sham ruins in an English landscape garden). See alsolifecycle tagging.",0
+Building,building,ship,A decommissioned ship/submarine which stays in one place.,0
+Building,building,tent,For a permanently placed tent.Do not map tents placed temporarily.,0
+Building,building,tower,A tower-building. Best combined withtower:type=*. See alsoman_made=towerfor a tag with a similar definition.,0
+Building,building,triumphal_arch,A free-standing monumental structure in the shape of an archway with one or more arched passageways.,0
+Building,building,windmill,"A building constructed as a traditional windmill, historically used to mill grain with wind power.",0
+Building,building,[[Too many Data Items entities accessed.|  yes  ]],Use this value where it is not possible to determine a more specific value.,0
+Building,building,user defined,"All commonly used valuesaccording toTaginfo, generallybuilding types",0
+Building,building:architecture,<architectural style>,,0
+Building,building:colour,<RGB hex triplet> | <W3C colour name>,,0
+Building,building:fireproof,yes | no,,0
+Building,building:flats,<number>,,0
+Building,building:levels,<number>,,0
+Building,building:material,<material type>,,0
+Building,building:min_level,<number>,,0
+Building,building:part,As building,,0
+Building,building:soft_storey,yes | no | reinforced,,0
+Building,construction_date,<date>,,0
+Building,entrance,yes|main|exit|service|emergency,,0
+Building,height,<number>,,0
+Building,max_level,<number>,,0
+Building,min_level,<number>,,0
+Building,non_existent_levels,<number>,,0
+Building,start_date,<date>,,0
+Healthcare,healthcare[en],alternative[en],Someone practisingalternative or complementary medicinebut is not amedical practitioneror a place where alternative or complementary medicine is practices that does not fit into the other categories (excepthealthcare=yes),0
+Healthcare,healthcare,audiologist[en],Audiologist; if linked with a shop please useshop=hearing_aidsinstead,0
+Healthcare,healthcare,birthing_centre[en],A non-clinicalbirthing centreoperated by midwives.,0
+Healthcare,healthcare,blood_bank[en],Blood bank,0
+Healthcare,healthcare,blood_donation[en],"A facility where you can donate blood, plasma and/or platelets, and possibly have stem cell samples taken.",0
+Healthcare,healthcare,counselling[en],"Healthcare counselling, e.g. an addiction centre, a nutritionist, or a sex therapist. Also seehealthcare=nutrition_counselling",0
+Healthcare,healthcare,dialysis[en],A clinic for day patients to get a haemodialysisDialysis,0
+Healthcare,healthcare,hospice[en],A Hospice which provides palliative care to terminal ill people and support to their relatives.,0
+Healthcare,healthcare,laboratory[en],"Medical laboratoryalso called (analytical, diagnostic) is a place that analyses body fluids such as blood, urine, faeces etc .",0
+Healthcare,healthcare,midwife[en],"AMidwife, a health professional who cares for mothers and newborns around childbirth.",0
+Healthcare,healthcare,nurse[en],Nursing. A facility where some nurses may receive their patients.,0
+Healthcare,healthcare,occupational_therapist[en],Someone who practicesoccupational therapybut is not amedical practitioner.,0
+Healthcare,healthcare,optometrist[en],Optometrist; If linked with a shop please useshop=opticianinstead.,0
+Healthcare,healthcare,physiotherapist[en],Someone who practicesphysical therapy(orkinesiotherapyin French-speaking countries) but is not amedical practitioner.,0
+Healthcare,healthcare,podiatrist[en],Someone who practicespodiatrybut is not aPhysicianon Wikipedia.,0
+Healthcare,healthcare,psychotherapist[en],Someone who practicespsychotherapybut is not aPhysicianon Wikipedia.,0
+Healthcare,healthcare,rehabilitation[en],Medical rehabilitation facility; should not be used for a wellness clinic or hotel.,0
+Healthcare,healthcare,sample_collection[en],Site or dedicated healthcare facility where samples of blood/urine/etc are obtained or collected for purpose of analysing them for healthcare diagnostics.,0
+Healthcare,healthcare,speech_therapist[en],Someone who practicesspeech and language therapy.,0
+Healthcare,healthcare,vaccination_centre[en],"a healthcare facility specifically dedicated to administering vaccinations to individuals, to provide immunisation against infectious diseases.",0
+Highway,highway,motorway,,0
+Highway,highway,trunk,,0
+Highway,highway,primary,,0
+Highway,highway,secondary,,0
+Highway,highway,tertiary,,0
+Highway,highway,unclassified,,0
+Highway,highway,residential,,0
+Highway,highway,motorway_link,,0
+Highway,highway,trunk_link,,0
+Highway,highway,primary_link,,0
+Highway,highway,secondary_link,,0
+Highway,highway,tertiary_link,,0
+Highway,highway,living_street,,0
+Highway,highway,service,,0
+Highway,highway,pedestrian,,0
+Highway,highway,track,,0
+Highway,highway,bus_guideway,,0
+Highway,highway,escape,,0
+Highway,highway,raceway,,0
+Highway,highway,road,,0
+Highway,highway,busway,,0
+Highway,highway,footway,,0
+Highway,highway,bridleway,,0
+Highway,highway,steps,,0
+Highway,highway,corridor,,0
+Highway,highway,path,,0
+Highway,highway,via_ferrata,,0
+Highway,footway,sidewalk,,0
+Highway,footway,crossing,,0
+Highway,footway,traffic_island,,0
+Highway,sidewalk,both | left | right | no,,0
+Highway,highway,cycleway,,0
+Highway,cycleway,lane,,0
+Highway,cycleway,opposite,,0
+Highway,cycleway,opposite_lane,,0
+Highway,cycleway,track,,0
+Highway,cycleway,opposite_track,,0
+Highway,cycleway,share_busway,,0
+Highway,cycleway,opposite_share_busway,,0
+Highway,cycleway,shared_lane,,0
+Highway,busway,lane,,0
+Highway,busway,opposite,,0
+Highway,busway,opposite_lane,,0
+Highway,parking:left / :right / :both(hereafter:parking:side),lane | street_side | on_kerb | half_on_kerb | shoulder | no | separate | yes,,0
+Highway,parking:sideorientation=*,parallel | diagonal | perpendicular,,0
+Highway,highway,proposed,,0
+Highway,highway,construction,,0
+Highway,abutters,commercial | industrial | mixed | residential | retail etc.,,0
+Highway,bicycle_road,yes,,0
+Highway,bus_bay,both | left | right,,0
+Highway,change,yes | no | not_right | not_left | only_right | only_left,,0
+Highway,destination,<place name of destination>,,0
+Highway,embankment,yes | dyke,,0
+Highway,embedded_rails,yes | <type of railway>,,0
+Highway,ford,yes,,0
+Highway,frontage_road,yes,,0
+Highway,ice_road,yes,,0
+Highway,incline,Number?% | ～ | up | down,,0
+Highway,junction,roundabout,,0
+Highway,lanes,<number>,,0
+Highway,lane_markings,yes | no,,0
+Highway,lit,yes | no,,0
+Highway,maxspeed,<number>,,0
+Highway,motorroad,yes | no,,0
+Highway,mountain_pass,yes,,0
+Highway,mtb:scale,0-6,,0
+Highway,mtb:scale:uphill,0-5,,0
+Highway,mtb:scale:imba,0-4,,0
+Highway,mtb:description,Text,,0
+Highway,oneway,yes | no | reversible,,0
+Highway,oneway:bicycle,yes | no |,,0
+Highway,overtaking,yes | no | caution | both | forward | backward,,0
+Highway,parking:lane,parallel | diagonal | perpendicular | marked | no_parking | no_stopping | fire_lane.,,0
+Highway,parking:condition,free | ticket | disc | residents | customers | private,,0
+Highway,passing_places,yes,,0
+Highway,priority,forward | backward,,0
+Highway,priority_road,designated | yes_unposted | end,,0
+Highway,sac_scale,strolling | hiking | mountain_hiking | demanding_mountain_hiking | alpine_hiking | demanding_alpine_hiking | difficult_alpine_hiking,,0
+Highway,service,alley|driveway|parking_aisleetc.,,0
+Highway,shoulder,no | yes | right | both | left,,0
+Highway,side_road,yes,,0
+Highway,smoothness,excellent | good | intermediate | bad | very_bad | horrible | very_horrible | impassable,,0
+Highway,surface,paved | unpaved | asphalt | concrete | paving_stones | sett | cobblestone | metal | wood | compacted | fine_gravel | gravel | pebblestone | plastic | grass_paver | grass | dirt | earth | mud | sand | ground,,0
+Highway,tactile_paving,yes | no,,0
+Highway,tracktype,grade1 | grade2 | grade3 | grade4 | grade5,,0
+Highway,traffic_calming,bump | hump | table | island | cushion | yes | etc.,,0
+Highway,trail_visibility,excellent | good | intermediate | bad | horrible | no,,0
+Highway,trailblazed,yes | no | poles | cairns | symbols,,0
+Highway,trailblazed:visibility,excellent | good | intermediate | bad | horrible | no,,0
+Highway,turn,left | slight_left | through | right | slight_right | merge_to_left | merge_to_right | reverse,,0
+Highway,width,<number>,,0
+Highway,winter_road,yes,,0
+Highway,highway,bus_stop,,0
+Highway,highway,crossing,,0
+Highway,highway,cyclist_waiting_aid,,0
+Highway,highway,elevator,,0
+Highway,highway,emergency_bay,,0
+Highway,highway,emergency_access_point,,0
+Highway,highway,give_way,,0
+Highway,emergency,phone,,0
+Highway,highway,hitchhiking,,0
+Highway,highway,ladder,,0
+Highway,highway,milestone,,0
+Highway,highway,mini_roundabout,,0
+Highway,highway,motorway_junction,,0
+Highway,highway,passing_place,,0
+Highway,highway,platform,,0
+Highway,highway,rest_area,,0
+Highway,highway,services,,0
+Highway,highway,speed_camera,,0
+Highway,highway,speed_display,,0
+Highway,highway,stop,,0
+Highway,highway,street_lamp,,0
+Highway,highway,toll_gantry,,0
+Highway,highway,traffic_mirror,,0
+Highway,highway,traffic_signals,,0
+Highway,highway,trailhead,,0
+Highway,highway,turning_circle,,0
+Highway,highway,turning_loop,,0
+Highway,highway,User Defined,,0
+Landuse,landuse,commercial,,0
+Landuse,landuse,construction,,0
+Landuse,landuse,education,,0
+Landuse,landuse,fairground,,0
+Landuse,landuse,industrial,,0
+Landuse,landuse,residential,,0
+Landuse,landuse,retail,,0
+Landuse,landuse,institutional,,0
+Landuse,Key,Value,Element,0
+Landuse,landuse,aquaculture,,0
+Landuse,landuse,allotments,,0
+Landuse,landuse,farmland,,0
+Landuse,landuse,farmyard,,0
+Landuse,landuse,animal_keeping,,0
+Landuse,landuse,flowerbed,,0
+Landuse,landuse,forest,,0
+Landuse,landuse,logging,,0
+Landuse,landuse,greenhouse_horticulture,,0
+Landuse,landuse,meadow,,0
+Landuse,landuse,orchard,,0
+Landuse,landuse,plant_nursery,,0
+Landuse,landuse,vineyard,,0
+Landuse,landuse,depot,,0
+Landuse,landuse,garages,,0
+Landuse,landuse,highway,,0
+Landuse,landuse,port,,0
+Landuse,landuse,railway,,0
+Landuse,landuse,basin,,0
+Landuse,landuse,reservoir,,0
+Landuse,landuse,salt_pond,,0
+Landuse,landuse,brownfield,,0
+Landuse,landuse,cemetery,,0
+Landuse,landuse,conservation,,0
+Landuse,landuse,grass,,1
+Landuse,landuse,greenfield,,0
+Landuse,landuse,landfill,,0
+Landuse,landuse,military,,0
+Landuse,landuse,quarry,,0
+Landuse,landuse,recreation_ground,,1
+Landuse,landuse,religious,,0
+Landuse,landuse,village_green,,0
+Landuse,landuse,greenery,,0
+Landuse,landuse,winter_sports,,2
+Landuse,landuse,user defined,,0
+Leisure,leisure,adult_gaming_centre,,0
+Leisure,leisure,amusement_arcade,,0
+Leisure,leisure,beach_resort,,0
+Leisure,leisure,bandstand,,0
+Leisure,leisure,bird_hide,,0
+Leisure,leisure,common,,0
+Leisure,leisure,dance,,1
+Leisure,leisure,disc_golf_course,,1
+Leisure,leisure,dog_park,,1
+Leisure,leisure,escape_game,,0
+Leisure,leisure,firepit,,0
+Leisure,leisure,fishing,,0
+Leisure,leisure,fitness_centre,,2
+Leisure,leisure,fitness_station,,2
+Leisure,leisure,garden,,1
+Leisure,leisure,hackerspace,,0
+Leisure,leisure,horse_riding,,2
+Leisure,leisure,ice_rink,,2
+Leisure,leisure,marina,,0
+Leisure,leisure,miniature_golf,,1
+Leisure,leisure,nature_reserve,,0
+Leisure,leisure,paddling_pool[en],,1
+Leisure,leisure,park,,1
+Leisure,leisure,picnic_table,,0
+Leisure,leisure,pitch,,1
+Leisure,leisure,playground,,2
+Leisure,leisure,slipway,,0
+Leisure,leisure,sports_centre,,2
+Leisure,leisure,stadium,,2
+Leisure,leisure,summer_camp,,0
+Leisure,leisure,swimming_area,,0
+Leisure,leisure,swimming_pool,,2
+Leisure,leisure,track,,0
+Leisure,leisure,water_park,,1
+Railway,railway,abandoned,,0
+Railway,railway,construction,,0
+Railway,railway,proposed,,0
+Railway,railway,disused,,0
+Railway,railway,funicular,,0
+Railway,railway,light_rail,,0
+Railway,railway,miniature,,0
+Railway,railway,monorail,,0
+Railway,railway,narrow_gauge,,0
+Railway,railway,preserved,,0
+Railway,railway,rail,,0
+Railway,railway,subway,,0
+Railway,railway,tram,,0
+Railway,bridge,yes,,0
+Railway,cutting,yes,,0
+Railway,electrified,contact_linerailyesno,,0
+Railway,embankment,yes,,0
+Railway,embedded_rails,yes / <type of railway>,,0
+Railway,frequency,<number> [Hz],,0
+Railway,passenger_lines,<number>,,0
+Railway,railway:track_ref,<number>,,0
+Railway,service,crossover,,0
+Railway,service,siding,,0
+Railway,service,spur,,0
+Railway,service,yard,,0
+Railway,tunnel,yes,,0
+Railway,tracks,<number>,,0
+Railway,usage,mainbranchindustrialmilitarytourismscientifictest,,0
+Railway,voltage,<number>,,0
+Railway,railway,halt,,0
+Railway,public_transport,stop_position,,0
+Railway,public_transport,platform,,0
+Railway,railway,platform,,0
+Railway,public_transport,station,,0
+Railway,railway,station,,0
+Railway,railway,stop,,0
+Railway,railway,subway_entrance,,0
+Railway,railway,tram_stop,,0
+Railway,railway,buffer_stop,,0
+Railway,railway,crossing,,0
+Railway,railway,derail,,0
+Railway,railway,level_crossing,,0
+Railway,railway,railway_crossing,,0
+Railway,railway,roundhouse,,0
+Railway,railway,signal,,0
+Railway,railway,switch,,0
+Railway,railway,tram_level_crossing,,0
+Railway,railway,traverser,,0
+Railway,railway,turntable,,0
+Railway,railway,ventilation_shaft,,0
+Railway,railway,wash,,0
+Railway,railway,water_crane,,0
+Railway,railway,workshop,,0
+Railway,railway,user defined,,0
+Route,route,bicycle,,0
+Route,route,bus,,0
+Route,route,canoe,,0
+Route,route,detour,,0
+Route,route,ferry,,0
+Route,route,fitness_trail,,0
+Route,route,foot,,0
+Route,route,hiking,,0
+Route,route,horse,,0
+Route,route,inline_skates,,0
+Route,route,light_rail,,0
+Route,route,mtb,,0
+Route,route,piste,,0
+Route,route,railway,,0
+Route,route,road,,0
+Route,route,running,,0
+Route,route,ski,,0
+Route,route,subway,,0
+Route,route,train,,0
+Route,route,tracks,,0
+Route,route,tram,,0
+Route,route,trolleybus,,0
+Route,route,User defined,,0
+Shop,shop,alcohol,Shop selling alcohol to take away,0
+Shop,shop,bakery,Shop focused on selling bread,0
+Shop,shop,beverages,Shop focused on selling alcoholic and non-alcoholic beverages. See alsoshop=alcohol.,0
+Shop,shop,brewing_supplies,"Shop focused on selling supplies for home brewing of beer, wine and spirits (where permitted).",0
+Shop,shop,butcher,Shop focused on selling meat,0
+Shop,shop,cheese,Shop focused on selling cheese.,0
+Shop,shop,chocolate,Shop focused on selling chocolate.,0
+Shop,shop,coffee,Shop focused on selling coffee.,0
+Shop,shop,confectionery,Shop focused on selling sweets or candy,0
+Shop,shop,convenience,A small local shop carrying a small subset of the items you would find in a supermarket,0
+Shop,shop,dairy,Shop focused on selling dairy products.,0
+Shop,shop,deli,"Shop focused on sellingdelicatessen(fine foods, gourmet foods), possibly also fine wine. Not to be confused with the US delis.",0
+Shop,shop,farm,Shop or roadside stand focused on selling freshly harvested farm produce,0
+Shop,shop,food,"Shop focused on selling food, more specific value should be used if possible.shop=food+food=prepared_mealswas also proposed/used for type of shop selling prepared meals, not ready for eating immediately (and requiring for example heating/boiling or other simple preparation).",0
+Shop,shop,frozen_food,Shop focused on selling frozen food.,0
+Shop,shop,greengrocer,Shop focused on selling vegetables and fruits.,0
+Shop,shop,health_food,"A health food shop; selling wholefoods, vitamins, nutrition supplements and meat and dairy alternatives.",0
+Shop,shop,ice_cream,Shop selling ice cream. See alsoamenity=ice_cream.,0
+Shop,shop,nuts,"Shop selling dried nuts/fruits, edible seeds, etc. Not to be confused withshop=spices.",0
+Shop,shop,pasta,"Shop focused on selling (fresh) pasta, ravioli, etc.",0
+Shop,shop,pastry,"Shop focused on selling baked sweets like cakes, biscuits, strudel and pies.",0
+Shop,shop,seafood,Shop focused on selling fish/seafood.,0
+Shop,shop,spices,Shop focused on selling spices.,0
+Shop,shop,tea,Shop focused on selling tea.,0
+Shop,shop,tortilla,Shop focused on selling tortillas.,0
+Shop,shop,water,Shop focused on selling drinking water.,0
+Shop,shop,wine,Shop selling wine.,0
+Shop,shop,department_store,A single large store 每 often multiple storeys high 每 selling a large variety of goods (see alsoshop=mall),0
+Shop,shop,general,A store that carries a general line of merchandise. (see alsoshop=convenienceif it sells food).,0
+Shop,shop,kiosk,"A small shop on the pavement that sells magazines, tobacco, newspapers, sweets and stamps.",0
+Shop,shop,mall,A shopping mall 每 multiple stores under one roof (also known as a shopping centre),0
+Shop,shop,supermarket,Supermarket 每 a large store with groceries and other items,0
+Shop,shop,wholesale,Wholesale/warehouse club or cash and carry 每 a store that sells items in bulk to retailers. The branch of industry can be defined withwholesale=*.,0
+Shop,shop,baby_goods,"Shop focused on selling objects for babies (clothes, prams, cots, toys).",0
+Shop,shop,bag,Shop focused on selling bags.,0
+Shop,shop,boutique,"A small shopping outlet, especially one that specializes in elite and fashionable items. This is deprecated, please useshop=clothes",0
+Shop,shop,clothes,Shop focused on selling clothes and/or underwear,0
+Shop,shop,fabric,"Shop focused on selling fabric and other materials for the purpose of making clothes and other products, eg dress making.",0
+Shop,shop,fashion,"Shop focused on selling fashion. This is deprecated, please useshop=clothes.",0
+Shop,shop,fashion_accessories,Shop focused on selling fashion accessories.,0
+Shop,shop,jewelry,Jewellers shops.,0
+Shop,shop,leather,Shop focused on selling products made out of leather.,0
+Shop,shop,sewing,"A shop that sells sewing supplies (fabric, thread, yarn, knitting needles, sewing machines, etc.)",0
+Shop,shop,shoes,Shop focused on selling shoes.,0
+Shop,shop,shoe_repair,Shop focused on repairing shoes.,0
+Shop,shop,tailor,"A place where clothing is made, repaired, or altered professionally, especially suits and men's clothing",0
+Shop,shop,watches,Shop focused on selling watches.,0
+Shop,shop,wool,Shop selling wool for making of clothes or other products.,0
+Shop,shop,charity,"A charity shop is a shop operated by a charity, for the purposes of fundraising.",0
+Shop,shop,second_hand,A shop buying and selling used clothes and other things. See alsoshop=pawnbroker,0
+Shop,shop,variety_store,"A variety store retailer is a retail store that sells inexpensive items, sometimes with a single price point for all items in the store.",0
+Shop,shop,beauty,"A non-hairdresser beauty shop, spa, nail salon, etc.. See alsoshop=hairdresser.",0
+Shop,shop,chemist,"Shop focused on selling articles of personal hygiene, cosmetics, and household cleaning products (for a shop that potentially dispenses prescription drugs, cf. pharmacy. U.S. drug store, seeamenity=pharmacy)",0
+Shop,shop,cosmetics,Shop focused on selling cosmetics,0
+Shop,shop,erotic,"Shop focused on selling erotic toys, -clothes or other erotic stuff.",0
+Shop,shop,hairdresser,"Here you can get your hair cut, coloured, ＃ See alsoshop=beauty",0
+Shop,shop,hairdresser_supply,"A shop, where you can buy hairdressing supplies.",0
+Shop,shop,hearing_aids,Shop focused on selling hearing aids devices,0
+Shop,shop,herbalist,"Shop focused on selling herbs, often for medical purposes. (See also:healthcare:speciality=herbalismandhealthcare=alternative).",0
+Shop,shop,massage,A massage shop,0
+Shop,shop,medical_supply,Shop focused on selling medical supplies.,0
+Shop,shop,nutrition_supplements,"Shops that sells one or more nutritional supplements (of vitamins, minerals and/or herbs)",0
+Shop,shop,optician,"Shop focused on selling eyeglasses, contact lenses (may also check your eyes).",0
+Shop,shop,perfumery,Shop focused on selling perfumery,0
+Shop,shop,piercing,A piercing studio.,0
+Shop,shop,tattoo,A tattoo parlour.,0
+Shop,shop,agrarian,"Shop focused on selling agrarian products, like seeds, agricultural machinery, animal feed, etc.",0
+Shop,shop,appliance,"Shop focused on selling large electrical items (aka white goods) washing machines, fridges, cookers, ovens, fans, etc.",0
+Shop,shop,bathroom_furnishing,Shop focused on selling bathroom furniture and accessories,0
+Shop,shop,country_store,Shop focused on selling rural supplies 每 a range of goods specifically aimed at country dwellers,0
+Shop,shop,doityourself,"Shop focused on selling tools and supplies to do-it-yourself householders, gardening, ＃",0
+Shop,shop,electrical,Shop focused on selling electrical supplies and devices,0
+Shop,shop,energy,Shop focused on selling energy,0
+Shop,shop,fireplace,"Shop focused on selling electric fireplaces, stoves or masonry heaters and required fuels",0
+Shop,shop,florist,Shop focused on selling bouquets of flowers (seeshop=garden_centrefor potted flowers).,0
+Shop,shop,garden_centre,"Shop focused on selling potted flowers, maybe even trees (see alsoshop=floristfor flower bouquets).",0
+Shop,shop,garden_furniture,"Shop focused on selling garden furniture (sheds, outdoor tables, gates, fences, ...). Seeshop=garden_centreif also plants are sold.",0
+Shop,shop,gas,"Shop focused on selling technical gas, such as argon, oxygen, acetylene, nitrogen, carbon dioxide, etc. in pressurized containers",0
+Shop,shop,glaziery,Shop focused on selling and installing glazing for windows and doors.,0
+Shop,shop,groundskeeping,"Shop focused on selling outdoor groundskeeping equipment (lawnmowers, chainsaws, small tractors, ...",0
+Shop,shop,hardware,"Shop focused on selling building supplies including screws, bolts & paints, ＃ See alsoshop=doityourself",0
+Shop,shop,houseware,"Shop focused on selling crockery, cutlery, kitchenware, small household appliances.",0
+Shop,shop,locksmith,"Shop focused on selling keys, see alsocraft=locksmithandcraft=key_cutter",0
+Shop,shop,paint,Shop focused on selling paints.,0
+Shop,shop,pottery,"Shop focused on selling earthenware, stoneware and porcelain and other ceramic ware.",0
+Shop,shop,security,"Shop focused on selling security items like burglar alarms, vaults, locking systems, video surveillance cameras, firefighting equipment, alarm systems, warning systems, etc.",0
+Shop,shop,tool_hire,Shop hiring out tools,0
+Shop,shop,trade,"A place of business that sells to a particular trade or trades, but normally also retails to normal consumers. See alsoshop=doityourself",0
+Shop,shop,antiques,Shop focused on selling antiques.,0
+Shop,shop,bed,"Shop focused on selling beds, mattresses and other bedding products.",0
+Shop,shop,candles,"Shop focused on selling candles and candle accessories (holders, etc)",0
+Shop,shop,carpet,Shop focused on selling carpets,0
+Shop,shop,curtain,Shop focused on selling curtains or drapes (see alsoshop=fabric),0
+Shop,shop,doors,Shop focused on selling doors,0
+Shop,shop,flooring,Shop focused on selling floorings,0
+Shop,shop,furniture,"Shop focused on selling furniture, might range from small decorational items to a whole flat interior",0
+Shop,shop,household_linen,Shop focused on selling household linen.,0
+Shop,shop,interior_decoration,Shop focused on selling interior decorations.,0
+Shop,shop,kitchen,"A shop where you can plan and buy your kitchen. (Sometimes called ""kitchen studio"" and the like, but plain kitchen is the most frequently used tag so far.)",0
+Shop,shop,lighting,A shop selling lighting fixtures and lamps.,0
+Shop,shop,tiles,Shop focused on selling tiles.,0
+Shop,shop,window_blind,Shop focused on selling window blinds.,0
+Shop,shop,computer,"Shop focused on selling computers, peripherals, software, ＃",0
+Shop,shop,electronics,"Shop focused on selling consumer electronics (TV, radio, ＃). Larger ones may also sell computers, fridges, ＃",0
+Shop,shop,hifi,Shop focused on selling High Fidelity or High End environment to listen music or watch films at home,0
+Shop,shop,mobile_phone,Shop focused on selling mobile phones and accessories,0
+Shop,shop,printer_ink,A shop that sells or refills printer ink cartridges.,0
+Shop,shop,radiotechnics,"Shop focused on selling electronic components, electrical products, radio measuring devices, supplies for radio and electronics.",0
+Shop,shop,telecommunication,"Shop selling internet, television or similar services, and related hardware.",0
+Shop,shop,vacuum_cleaner,Shop focused on selling vacuum cleaners and associated products.,0
+Shop,shop,atv,"Shop focused on sellingatvs(quads), atv equipment and may rent or repair them",0
+Shop,shop,[[Too many Data Items entities accessed.|  bicycle  ]],"Shop focused on selling bicycles, bicycle equipment and may rent or repair them",0
+Shop,shop,boat,"Shop focused on selling boats, boat equipment and may rent or repair them",0
+Shop,shop,car,Car store 每 a place primarily to buy cars or to additionally get your car repaired,0
+Shop,shop,car_parts,"Shop focused on selling auto parts, auto accessories, motor oil, car chemicals, etc.",0
+Shop,shop,car_repair,Shop focused on repairing cars.,0
+Shop,shop,caravan,"A shop for caravans, motorhomes & similar recreational vehicles.",0
+Shop,shop,fishing,Shop focused on selling fishing equipment.,0
+Shop,shop,fuel,"Shop selling fuels (motor fuel, wood, coal, gas) that can't be considered aamenity=fuel(fuel station). Usefuel:*=yes/no to indicate which fuels are available.",0
+Shop,shop,golf,Shop focused on selling golf equipment.,0
+Shop,shop,hunting,Shop focused on selling gun and hunting equipment.,0
+Shop,shop,military_surplus,Shop selling used military equipment,0
+Shop,shop,motorcycle,"Shop focused on selling motorcycles and/or related accessories, clothes, parts, and rental services.",0
+Shop,shop,motorcycle_repair,Shop focused on motorcycle repair.,0
+Shop,shop,outdoor,"Shop focused on selling camping, walking, climbing, and other outdoor sports equipment (GPSes, etc.)",0
+Shop,shop,scooter,"Shop focused on selling scooters (small 2 wheeled, low platformed motorcycles).",0
+Shop,shop,scuba_diving,Shop focused on selling scuba diving equipment.,0
+Shop,shop,ski,"Shop focused on selling skis, ski equipment and may rent or repair them",0
+Shop,shop,snowmobile,"Shop focused on selling snowmobiles, snowmobile equipment and may rent or repair them",0
+Shop,shop,sports,Shop focused on selling sporting goods.,0
+Shop,shop,surf,"Shop selling surfboards, sailboards, wakeboards, and other types of surf style boards. and/or related accessories, clothes, parts, repair and rental services.",0
+Shop,shop,swimming_pool,A store that sells swimming pool equipment and supplies.,0
+Shop,shop,trailer,Shop focused on selling trailers and parts and/or repairing / renting them,0
+Shop,shop,truck,Shop focused on selling trucks and other commercial vehicles,0
+Shop,shop,tyres,Shop focused on selling tyres.,0
+Shop,shop,art,"Shop which sells works of art. May be paintings, sculpture, or other types of art",0
+Shop,shop,camera,A shop mainly selling cameras and lenses,0
+Shop,shop,collector,"A shop for different collector's items like stamps, coins, action figures, etc.",0
+Shop,shop,craft,"An arts and crafts supply store. Commonly sold items are paper, canvas, paint, pencils, crafting wood, crafting tools, etc. 每 look atcraft=*",0
+Shop,shop,frame,Shop focused on selling frames.,0
+Shop,shop,games,"Shop focused on selling board games, card games and/or role-playing games.",0
+Shop,shop,model,Shop specialising in the sale of scale models.,0
+Shop,shop,music,Shop focused on selling recorded music (vinyl/CDs/...),0
+Shop,shop,musical_instrument,"Shop focused on selling musical instruments, lyrics, scores. If focused on a specific instrument, specify with musical_instrument=*",0
+Shop,shop,photo,Shop focused on selling products or services related with photography.,0
+Shop,shop,trophy,"Store selling trophies, awards, plaques etc.",0
+Shop,shop,video,Shop focused on selling or renting out videos/DVDs.,0
+Shop,shop,video_games,Shop focused on selling video games.,0
+Shop,shop,anime,Shop focused on selling anime stuff.,0
+Shop,shop,books,"Shop focused on selling books (for a library that lends books, seeamenity=library)",0
+Shop,shop,gift,"Shop focused on selling gifts, greeting cards, or tourist gifts (souvenirs)",0
+Shop,shop,lottery,A shop of which the main or only purpose is the sale of lottery tickets.,0
+Shop,shop,newsagent,"Shop focused on selling newspapers, cigarettes, other goods",0
+Shop,shop,stationery,Shop focused on selling office supplies,0
+Shop,shop,ticket,"Shop focused on selling tickets for concerts, events, public transport, ＃",0
+Shop,shop,bookmaker,A shop that takes bets on sporting and other events at agreed upon odds.,0
+Shop,shop,cannabis,a shop primarily and legally selling non-medical cannabis products,0
+Shop,shop,copyshop,Shop focused on selling photocopying and printing services.,0
+Shop,shop,dry_cleaning,Shop or kiosk offering a clothes dry cleaning service. The actual cleaning may be done elsewhere.,0
+Shop,shop,e-cigarette,Shop focused on selling electronic cigarettes.,0
+Shop,shop,funeral_directors,"Providing services related to funeral arrangements, may also be known as a ""funeral parlour"" or ""undertakers"".",0
+Shop,shop,laundry,"A shop to get your normal clothes washed. Might be self service coin operated, with service staff for drop off, ＃",0
+Shop,shop,money_lender,A money lender offers small personal loans at high rates of interest.,0
+Shop,shop,outpost,Shop primarily used to pick-up items ordered online.,0
+Shop,shop,party,"A shop for party and festival supplies, like costumes, etc.",0
+Shop,shop,pawnbroker,A pawnbroker (or pawnshop) is an individual or business that offers secured loans to people. See alsoshop=second_hand,0
+Shop,shop,pest_control,"Shop selling pest control goods to exterminate rats, insects etc.",0
+Shop,shop,pet,"A shop for pets, animals and toys or food for them.",0
+Shop,shop,pet_grooming,A shop offering grooming services for pets (most frequently dogs),0
+Shop,shop,pyrotechnics,"Store of pyrotechnics: fireworks, firecrackers, sparklers etc.",0
+Shop,shop,religion,"Shop focused on selling religious articles, church shop. See alsoreligion=*",0
+Shop,shop,rental,Shop that rents different kinds of vehicles or (sport) equipment,0
+Shop,shop,storage_rental,self storage,0
+Shop,shop,tobacco,"Shop focused on selling tobacco, cigarettes and their related accessories. Often called a ""smoke shop"".",0
+Shop,shop,toys,Shop focused on selling toys.,0
+Shop,shop,travel_agency,Shop focused on selling tickets for travelling. Also known as a tour operator.,0
+Shop,shop,vacant,"An unused vacant shop. Can be used for an empty or abandoned retail space that seems to be available for lease or purchase where a retail store (or similar businesses) may be opened. No store is being operated in a vacant shop, and neither goods nor services are being offered. This tag can be used after a store was closed or for a newly built shop before any busisness was operated in the shop.",0
+Shop,shop,vending_machine,"Shop with multiple vending machines in a room, usually without employees",0
+Shop,shop,weapons,"Shop focused on selling weapons like knives, guns etc.",0
+Shop,shop,yes,"A shop of unspecified type 每 it is always better to use another value that gives info about shop type, if possible. Used also as indicator that feature such as fuel station has a shop.",0
+Shop,shop,user defined,"Category:Tag descriptions for key ""shop""listing also values not presented here, only widely used shop tags are added to this page.All commonly used valuesaccording toTaginfo",0
+Addresses,addr:housenumber,user defined,,0
+Addresses,addr:housename,user defined,,0
+Addresses,addr:flats,user defined,,0
+Addresses,addr:conscriptionnumber,user defined,,0
+Addresses,addr:street,user defined,,0
+Addresses,addr:place,user defined,,0
+Addresses,addr:postcode,user defined,,0
+Addresses,addr:city,user defined,,0
+Addresses,addr:country,user defined,,0
+Addresses,addr:postbox,user defined,,0
+Addresses,addr:full,user defined,,0
+Addresses,addr:hamlet,user defined,,0
+Addresses,addr:suburb,user defined,,0
+Addresses,addr:subdistrict,user defined,,0
+Addresses,addr:district,user defined,,0
+Addresses,addr:province,user defined,,0
+Addresses,addr:state,user defined,,0
+Addresses,addr:county,user defined,,0
+Addresses,addr:interpolation,all/even/odd/ alphabetic,,0
+Addresses,addr:interpolation,Numbern,,0
+Addresses,addr:inclusion,actual/estimate/potential,,0
+Name,name,User defined,,0
+Name,name:<xx>,User defined,,0
+Name,"name:left[:<xx>],name:right[:<xx>]",User defined,,0
+Name,int_name[:<xx>],User defined,,0
+Name,loc_name[:<xx>],User defined,,0
+Name,nat_name[:<xx>],User defined,,0
+Name,official_name[:<xx>],User defined,,0
+Name,old_name[:<xx>],User defined,,0
+Name,ref_name[:<xx>],User defined,,0
+Name,reg_name[:<xx>],User defined,,0
+Name,short_name[:<xx>],User defined,,0
+Name,full_name[:<xx>],User defined,,0
+Name,sorting_name[:<xx>],User defined,,0
+Name,alt_name[:<xx>],User defined,,0
+Name,nickname[:<xx>],User defined,,0
+Name,proposed:name[:<xx>],User defined,,0
+Name,bridge:name[:<xx>],User defined,,0
+Name,tunnel:name[:<xx>],User defined,,0
+Properties,area,yes,,0
+Properties,brand,user defined,,0
+Properties,bridge,yes / aqueduct / viaduct / cantilever / movable / covered / ＃,,0
+Properties,capacity,amount,,0
+Properties,charge,amount,,0
+Properties,clothes,seekey's page,,0
+Properties,covered,yes,,0
+Properties,crossing,no / traffic_signals / uncontrolled / island / unmarked,,0
+Properties,crossing:island,yes / no,,0
+Properties,cutting,yes / left / right,,0
+Properties,disused,yes,,0
+Properties,drinking_water,yes / no,,0
+Properties,drive_through,yes / no,,0
+Properties,drive_in,yes / no,,0
+Properties,electrified,contact_line / rail,,0
+Properties,ele,Number,,0
+Properties,end_date,Date,,0
+Properties,energy_class[en],code,,0
+Properties,est_width,Number,,0
+Properties,fee,yes / no,,0
+Properties,fire_object:type,poo / szo,,0
+Properties,fire_operator,Name,,0
+Properties,fire_rank,1bis / 2 to 5,,0
+Properties,frequency,Number,,0
+Properties,gutter[en],yes/no,,0
+Properties,hazard,seehazard,,0
+Properties,hot_water,yes / no,,0
+Properties,inscription,User Defined,,0
+Properties,internet_access,yes / wired / wlan / terminal / no,,0
+Properties,layer,-5 to 5,,0
+Properties,leaf_cycle,evergreen / deciduous / semi_evergreen / semi_deciduous / mixed,,0
+Properties,leaf_type,broadleaved / needleleaved / mixed / leafless,,0
+Properties,location,underground / overground / underwater / roof / indoor,,0
+Properties,narrow,yes,,0
+Properties,nudism,yes / obligatory / designated / no / customary / permissive,,0
+Properties,opening_hours,24/7ormo md hh:mm-hh:mm. (read described syntax),,0
+Properties,opening_hours:drive_through,24/7ormo md hh:mm-hh:mm. (read described syntax),,0
+Properties,operator,User Defined,,0
+Properties,power_supply,yes / no,,0
+Properties,produce,User Defined,,0
+Properties,rental,seekey's page,,0
+Properties,sauna,yes / no,,0
+Properties,service_times,see opening_hours,,0
+Properties,shower,yes / no,,0
+Properties,sport,soccer / tennis / basketball / baseball / multi / ...,,0
+Properties,start_date,Date,,0
+Properties,tactile_paving,yes /no,,0
+Properties,tidal,yes,,0
+Properties,toilets,yes / no,,0
+Properties,topless,yes / no,,0
+Properties,toilets:wheelchair,yes / no,,0
+Properties,wheelchair,yes / no / limited,,0
+Properties,width,Number,,0
+Properties,wood,coniferous / deciduous / mixed,,0
+Restrictions,access,agriculturaldeliverydesignateddestinationforestrynoofficialpermissiveprivateyes,,0
+Restrictions,agricultural,yes / no,,0
+Restrictions,atv,For values seeaccessabove,,0
+Restrictions,bdouble,For values seeaccessabove,,0
+Restrictions,bicycle,For values seeaccessabove + dismount,,0
+Restrictions,boat,For values seeaccessabove,,0
+Restrictions,bus,For values seeaccessabove,,0
+Restrictions,carriage,For values seeaccessabove,,0
+Restrictions,cycle_rickshaw,For values seeaccessabove,,0
+Restrictions,electric_bicycle,For values seeaccessabove,,0
+Restrictions,emergency,yes,,0
+Restrictions,foot,For values seeaccessabove,,0
+Restrictions,forestry,yes / no,,0
+Restrictions,golf_cart,For values seeaccessabove,,0
+Restrictions,goods,For values seeaccessabove,,0
+Restrictions,hand_cart,For values seeaccessabove,,0
+Restrictions,hazmat,For values seeaccessabove,,0
+Restrictions,hgv,For values seeaccessabove,,0
+Restrictions,horse,For values seeaccessabove,,0
+Restrictions,hov,For values seeaccessabove,,0
+Restrictions,inline_skates,yes / no,,0
+Restrictions,lhv,For values seeaccessabove,,0
+Restrictions,mofa,For values seeaccessabove,,0
+Restrictions,moped,For values seeaccessabove,,0
+Restrictions,motorboat,For values seeaccessabove,,0
+Restrictions,motorcar,For values seeaccessabove,,0
+Restrictions,motorcycle,For values seeaccessabove,,0
+Restrictions,motor_vehicle,For values seeaccessabove,,0
+Restrictions,psv,For values seeaccessabove,,0
+Restrictions,roadtrain,For values seeaccessabove,,0
+Restrictions,ski,For values seeaccessabove,,0
+Restrictions,speed_pedelec,For values seeaccessabove,,0
+Restrictions,tank,For values seeaccessabove,,0
+Restrictions,taxi,For values seeaccessabove,,0
+Restrictions,trailer,For values seeaccessabove,,0
+Restrictions,tourist_bus,For values seeaccessabove,,0
+Restrictions,vehicle,For values seeaccessabove,,0
+Restrictions,4wd_only,yes,,0
+Restrictions,alcohol,yes / no,,0
+Restrictions,dog,yes / no,,0
+Restrictions,drinking_water:legal,yes / no,,0
+Restrictions,female,yes,,0
+Restrictions,gender_segregated,yes/no,,0
+Restrictions,male,yes,,0
+Restrictions,max_age,age,,0
+Restrictions,maxaxleload,Weight,,0
+Restrictions,maxheight,Height,,0
+Restrictions,maxlength,Length,,0
+Restrictions,maxspeed,Speed,,0
+Restrictions,maxstay,Duration,,0
+Restrictions,maxweight,Weight,,0
+Restrictions,maxwidth,Width,,0
+Restrictions,min_age,age,,0
+Restrictions,minspeed,Speed,,0
+Restrictions,noexit,yes,,0
+Restrictions,oneway,yes / no / -1,,0
+Restrictions,openfire,yes / no,,0
+Restrictions,smoking,yes / no,,0
+Restrictions,toll,yes,,0
+Restrictions,traffic_sign,city_limit,,0
+Restrictions,unisex,yes,,0
+Sport (Full List),sport,9pin,Nine-pin bowling(Also known askegelnin German)is a bowling game played primarily in Europe with only nine pins.Useful combination:amenity=bar;pub;restaurantandleisure=bowling_alleySee Also:sport=10pin;bowls;horseshoes,1
+Sport (Full List),sport,10pin,"Ten-pin bowlingis a sport in which a player, or ""bowler"" rolls a bowling ball down a lane with the objective of scoring points by knocking down as many pins as possible. In Canada, the United States, United Kingdom and Australia, the game is commonly referred to as just ""Bowling"".Useful combination:amenity=bar;pub;restaurantandleisure=bowling_alleySee Also:sport=9pin;bowls;horseshoes",1
+Sport (Full List),sport,aerobics,Aerobics,2
+Sport (Full List),sport,american_football,"American footballis a sport played by two teams of eleven players on a rectangular field with goalposts at each end.Useful combination:leisure=pitch;stadium;sports_centreSee Also:sport=rugby_league;rugby_union;soccer,orsport=australian_football;canadian_footballTheambiguoussport=footballtag is sometimes confused with this one.",3
+Sport (Full List),sport,aikido,Aikidois a Japanese martial art by blending with the motion of the attacker and redirecting the force of the attack rather than opposing it head-on.Useful combination:amenity=dojoSee Also:sport=judo;taekwondo,3
+Sport (Full List),sport,archery,"Archeryis the art, practice, or skill of propelling arrows with the use of a bow.Useful combination:leisure=pitch;stadium;sports_centre- Indicating thatArcheryis the sport the facility or area is intended for.See Also:sport=shooting;fencing",2
+Sport (Full List),sport,athletics,"Track and fieldathletics is a collection of sports which combines various athletic contests based on the skills of running, jumping, and throwing.Track and fieldis often categorised under the umbrella sport of athletics, which also includes road running, cross country running, and race walking.Useful combination:leisure=track;pitch;stadiumSee Also:sport=running;cycling",3
+Sport (Full List),sport,australian_football,"Australian rules football, officially known asAustralian football, also calledfootball,footy,Aussie rules, orAFLis a sport played between two teams of eighteen players on the field of either an Australian football ground, a modified cricket field, or a similarly sized sports venue.Useful combination:leisure=pitch;stadium;sports_centreSee Also:sport=soccer;american_football;canadian_football",3
+Sport (Full List),sport,badminton,"Badmintonis a racquet sport played by singles or in teams of two, who take positions on opposite halves of a rectangular court (pitch) divided by a net. Players score points by striking a shuttlecock with their racquet so that it passes over the net.Useful combination:leisure=pitch;sports_centreSee Also:sport=tennis;paddle_tennis;table_tennis",3
+Sport (Full List),sport,bandy,"Bandyis a team winter sport played on ice, in which skaters use sticks to direct a ball into the opposing team's goal. The sport has common background with association football, ice hockey and field hockey. The bandy field is about the same size as a football pitch. It is played on ice like ice hockey.Useful combination:leisure=pitch;stadium;sports_centre,surface=*See Also:sport=ice_hockey;soccer;field_hockey",3
+Sport (Full List),sport,base,"BASE jumping, is an activity that employs an initially packed parachute to jump from fixed objects. ""B.A.S.E."" is an acronym that stands for four categories of fixed objects:buildings,antennas,spans, andearth. A more down to earth approach to parachuting.Useful combination:building=*,man_made=*,bridge=*,natural=cliffSee Also:sport=cliff_diving;free_flying",0
+Sport (Full List),sport,baseball,"Baseballis a bat-and-ball game played between two teams of nine players on a field (pitch or stadium) each who take turns batting and fielding.Useful combination:leisure=pitch;stadium;sports_centre,surface=*See Also:sport=cricket",2
+Sport (Full List),sport,basketball,"Basketballis a sport played by two teams of five players on a rectangular court. Played indoors or outdoorsUseful combination:leisure=pitch;stadium;sports_centre,surface=*See Also:sport=volleyball;handball",3
+Sport (Full List),sport,beachvolleyball,"Beach volleyballis a team sport played by two teams of two players on a sand court divided by a net.Useful combination:leisure=pitch;beach_resort;sports_centre,natural=sand;beach,surface=sandSee Also:sport=volleyball;handball",3
+Sport (Full List),sport,biathlon,The biathlon is a winter sport that combines cross-country skiing and rifle shooting.,3
+Sport (Full List),sport,billiards,"Cue sports, also known asbilliard sports, are a wide variety of games of skill generally played with a cue stick which is used to strike billiard balls, moving them around a cloth-covered billiards table bounded by rubber cushions.Useful combination:leisure=bowling_alley,amenity=bar;pub;restaurantSee Also:sport=darts;10pin;horseshoes",1
+Sport (Full List),sport,bmx,"BMXorBicycle motocrossis a cycle sport performed on BMX bikes, either in competitive BMX racing or freestyle BMX, or else in general on- or off-road recreation.Useful combination:leisure=track;pitch;sports_centre,surface=earth,length=*,lanes=*,surface=*See Also:sport=cycling",3
+Sport (Full List),sport,bobsleigh,"Bobsleigh(or Bobsled),Luge, andSkeletonare winter sports in which one person or teams of two or four make timed runs down narrow, twisting, banked, iced tracks in a gravity-powered sled.Useful combination:leisure=track;sports_centre,surface=*See Also:sport=toboggan,Piste Maps,Winter sports",2
+Sport (Full List),sport,boules,"Boules(P谷tanque,lyonnaise,bocce, andbocce volo) is a group of games in which the objective is to throw or roll heavy balls as close as possible to a small target ball.DO NOT USEthis old style combined with the tagtype=*when describing the type of game. This is meant to specify the type ofrelations.Useful combination:leisure=pitch;sports_centre,surface=*, For game type useboules=petanque;lyonnaise;bocceSee Also:sport=bowls;pelota;10pin,sport=9pin;horseshoes",1
+Sport (Full List),sport,bowls,"Bowlsorlawn bowlsis a sport in which the objective is to roll biased balls so that they stop close to a smaller ball called a  ""jack"" or ""kitty"". It is played on a pitch which may be flat (for ""flat-green bowls"") or convex or uneven (for ""crown-green bowls""). It is normally played outdoors (although there are many indoor venues) and the outdoor surface is either natural grass, artificial turf, or cotula (in New Zealand).Useful combination:leisure=pitch;stadium;sports_centre,surface=*See Also:sport=boules;pelota;10pin,sport=9pin;horseshoes",0
+Sport (Full List),sport,boxing,"Boxing(pugilism,prize fighting,the sweet scienceor in Greek pygmachia) is a combat sport played in a boxing ring in which two people engage in a contest of strength, speed, reflexes, endurance, and will, by throwing punches  with gloved hands against each other.Useful combination:leisure=stadium;sports_centre;pitch,surface=*See Also:sport=aikido;fencing;athletics",3
+Sport (Full List),sport,bullfighting,"Bullfighting, both on foot and on horseback, is a physical contest in which bulls are fought by humans.Useful combination:leisure=stadium;pitch",3
+Sport (Full List),sport,canadian_football,"Canadian football(CFL) is a form of gridiron football played in Canada in which two teams of 12 players each compete for territorial control of a field of play called a pitch. In Canada, the termfootballmay refer to Canadian football and American football collectively, or either sport specifically, depending on context.Useful combination:leisure=pitch;stadium;sports_centreandsurface=*See Also:sport=american_football;australian_football;rugby_league,sport=soccer;rugby_union",3
+Sport (Full List),sport,canoe,"CanoeandKayakare a narrow human-powered boats, primarily designed to be manually propelled by means of a paddle for the use of racing, whitewater canoeing, touring and camping, freestyle, and general recreation. The intended use of the canoe dictates its hull shape and construction material.Useful combination:landuse=recreation_ground,leisure=sports_centre,amenity=canoe_hire;boat_rental,club=*,shop=*See Also:sport=water_ski;swimming;surfing",2
+Sport (Full List),sport,chess,Chessis a two-player strategy board game played on a chessboard.The intended use is for big chess-boards in the open air.Useful combination:leisure=pitchoramenity=tableSee Also:club=chess,0
+Sport (Full List),sport,cliff_diving,"Non-competitive divingis jumping from a cliff or a rock into water. Such non-competitive diving can occur indoors and outdoors.  Outdoor diving typically takes place from cliffs or other rock formations either into fresh or salt water.  However, man-made diving platforms are sometimes constructed in popular swimming destinations.  Outdoor diving requires knowledge of the water depth and currents as conditions can be dangerous.Useful combination:natural=cliff,height=*,depth=*,tidal=*,surface=*,note=*See Also:sport=climbing;swimming",0
+Sport (Full List),sport,climbing,"Rock climbingmarks elements to represent natural climbing sites (climbing areas, sectors, crags, halls, frozen waterfalls, etc.) or artificial climbs (Climbing walls, Indoor climbing, etc.).Useful combination:landuse=recreation_ground,leisure=sports_centre,surface=*See Also:name=*,ele=*,website=*,url=*,opening_hours=*,fee=*",0
+Sport (Full List),sport,climbing_adventure,"Climbing Adventureoften called""Adventure Park"",""Ropes Courses"",""Climbing Adventure"",""Zip-line"", or""Treetop Adventure"", can be used for the recreational sport when people get mountain hiking accessories and try to climb, walk or otherwise move on prebuilt wires and other objects high above on the trees using continuous safety measures. These are usually open for everyone including kids and do not require special abilities apart from good physical condition.Useful combination:landuse=recreation_ground,leisure=sports_centreSee Also:sport=climbing",0
+Sport (Full List),sport,cockfighting,"Cockfightingis a common spectator sport in many countries between two roosters (cocks), held in a ring called a cockpit.Useful combination:leisure=pitchfor informal rings.",0
+Sport (Full List),sport,cricket,"Cricketis a bat-and-ball sport contested by two teams, usually of eleven players, each on a large grass Cricket pitch. Played on a large circular or oval-shaped grassy Cricket field ground.Useful combination:leisure=pitch;stadium;sports_centre,landuse=recreation_ground,surface=*See Also:sport=baseball",2
+Sport (Full List),sport,cricket_nets,"This is not a sport! No not use this tag.Instead consider usingleisure=practice_pitch,sport=cricket,barrier=fence",0
+Sport (Full List),sport,crossfit,"CrossFit, a branded fitness regimen",3
+Sport (Full List),sport,croquet,"Croquetis a sport or game that is played between two or more players embedded on a small grass playing court or pitch which involves hitting plastic or wooden balls with a mallet through hoops (often called ""wickets"" in the United States).Useful combination:leisure=pitch;stadium;sports_centre,landuse=recreation_ground,surface=*See Also:sport=field_hockey",1
+Sport (Full List),sport,curling,"Curlingis a sport in which players slide stones on a sheet of ice towards a target area which is segmented into four concentric rings. It is related tobowls,boulesandshuffleboard. Indicating that curling is the sport the facility is intended for.Useful combination:leisure=pitch;stadium;sports_centreSee Also:sport=ice_stock;bowls;boules,surface=*",2
+Sport (Full List),sport,cycle_polo,A cycle polo,2
+Sport (Full List),sport,cycling,"Cycle sportis competitive physical activity using bicycles. Thecyclingtag generally refers to road cycling or track cycling; for other categories, use more specific tags such asmtb,bmxorcycle_polo.Useful combination:leisure=track;stadium;sports_centre,surface=*}}}",2
+Sport (Full List),sport,dance,Generic dance sport.,2
+Sport (Full List),sport,darts,"Dartsis a form of throwing game in which small missiles are thrown at a circular target (dartboard) fixed to a wall.Useful combination:amenity=bar;pub;restaurant,leisure=bowling_alleySee Also:sport=billiards;10pin;horseshoes",0
+Sport (Full List),sport,diving,The Olympic discipline Diving.sport=scuba_divingis the means for "swimming under the water".,0
+Sport (Full List),sport,dog_agility,Dog agility is a dog sport in which a handler directs a dog through an obstacle course in a race for both time and accuracy.,0
+Sport (Full List),sport,dog_racing,"Greyhound racingbeing the most common type of this sport. There are other sports that involves dog racing, such asDogsled,Dachshund,Dog scootering,Lure coursing, andSkijoringracing.Useful combination:leisure=track;stadium;sports_centre,surface=*See Also:sport=horse_racing",0
+Sport (Full List),sport,dragon_boat,Ancient Chinese boat,2
+Sport (Full List),sport,equestrian,"Equestrianism/equestrian sportis a sport that is practised with the horse as a partner. Often associated internationally with show jumping and dressage, but also including other disciplines like  eventing, endurance riding, horseball, reining, tent pegging, vaulting, polo, driving, rodeo and more (seeList of equestrian sports).Forhorse racinguse the separate tagsport=horse_racing.",2
+Sport (Full List),sport,fencing,"Fencingis the martial art of fighting with blades. The most common version of fencing today, also called olympic fencing or competitive fencing, is divided into three weapon categories: foil, sabre (spelled saber in the United States) and 谷p谷e. Classical fencing uses the same three weapons, but approaches fencing as a martial art.Useful combination:leisure=pitch;stadium;sports_centre,surface=*See Also:sport=boxing;wrestling",3
+Sport (Full List),sport,field_hockey,"Field hockeyis a team sport of the hockey family. Players use sticks made out of wood or fiber glass to hit a round, hard, rubber like ball. The game can be played on a grass field or a turf field as well as an indoor board surface.Useful combination:leisure=pitch;sports_centre;stadiumSee Also:sport=ice_hockey;ice_skating",3
+Sport (Full List),sport,fitness,To develop physical fitness,3
+Sport (Full List),sport,five-a-side,A variation of soccer with only 5 persons per team on a smaller pitch,3
+Sport (Full List),sport,floorball,Floorball is a type of floor hockey with five players and a goalkeeper in each team.,3
+Sport (Full List),sport,four_square,A hand ball game played on a square court.,3
+Sport (Full List),sport,football,"DO NOT USE THIS TAG, as it isambiguous.See:FootballInstead use:sport=soccer;rugby_league;rugby_union, orsport=american_football;australian_football;canadian_football, etc...",3
+Sport (Full List),sport,free_flying,"Hang glidingand/orParaglidingthat is a foot launched aircraft, without motorisation. Paragliding/Hanggliding/... takeoff, landings, towing, etc. and related amenities and properties",0
+Sport (Full List),sport,futnet,"Futnet, also known asfootball tennis, orsoccer tennisis a ball sport played by singles or in teams of two or three players on a rectangular court divided by a low net.",3
+Sport (Full List),sport,futsal,Futsal is a sport played by two teams of five players on a rectangular court.,3
+Sport (Full List),sport,gaelic_games,"Gaelic gamessuch asHurling,Gaelic Football,Camogie, predominantly played in Ireland.For tagging individual games under this category see the tag page.",3
+Sport (Full List),sport,gaga,Gaga (or gaga ball) is a variant of dodgeball that is played in a gaga "pit",2
+Sport (Full List),sport,golf,"Golffor golf courses, useleisure=golf_course",2
+Sport (Full List),sport,gymnastics,Gymnastics,2
+Sport (Full List),sport,handball,Handball,3
+Sport (Full List),sport,hapkido,"Hapkidois a dynamic and highly eclectic Korean martial art. It is a form of self-defense that employs joint locks, grappling and throwing techniques of other martial arts, as well as kicks, punches, and other striking attacks.Useful combination:amenity=dojoSee Also:sport=aikido;judo;taekwondo",3
+Sport (Full List),sport,hiking,"Going for a long, vigorous walk, usually on trails or footpaths in the countryside.",3
+Sport (Full List),sport,hockey,HockeyDisambiguous.Seesport=hockey. Instead consider othertags. For example:ForIce hockeyUse:sport=ice_hockeyForField hockeyUse:sport=field_hockeyForRoller hockeyUse:sport=roller_hockeyJoin theTalk:Tag:sport=hockeydiscussion about how to indicate the type of hockey.ForStreet hockeyUse:sport=street_hockeyJoin theTalk:Tag:sport=hockeydiscussion about how to indicate the type of hockey.,3
+Sport (Full List),sport,horseshoes,Horseshoes,0
+Sport (Full List),sport,horse_racing,Horse racingis an equestrian sport in which several horses simultaneously race against each other.,2
+Sport (Full List),sport,ice_hockey,Ice Hockeyis a team sport played on ice in which two teams of skaters use sticks to shoot a hard rubber hockey puck into their opponent's net to score points.Useful combination:leisure=ice_rink;stadium;sports_centreSee Also:sport=field_hockey;ice_skating,3
+Sport (Full List),sport,ice_skating,Ice skatingis a sport or pastime by moving on ice while using ice skates.Useful combination:leisure=ice_rink;sports_centre;pitchSee Also:sport=ice_hockey;roller_skatingThedisambiguoussport=skatingtag is sometimes confused with this one.,3
+Sport (Full List),sport,ice_stock,"Ice stock sport, also known asBavarian Curling, is a winter sport, somewhat similar toCurling. In German, it is known asEisstockschie?enUseful combination:leisure=pitch;stadium;sports_centreSee Also:sport=curling",1
+Sport (Full List),sport,judo,Judo,3
+Sport (Full List),sport,karate,Karate.,3
+Sport (Full List),sport,karting,"Kart racing. When used together withhighway=racewaythen please add alsoarea=no, otherwise the raceway is not rendered.See alsosport=motor;motocross",0
+Sport (Full List),sport,kickboxing,Kickboxing is a group of stand-up combat sports based on kicking and punching.,3
+Sport (Full List),sport,kitesurfing,Kitesurfing,0
+Sport (Full List),sport,korfball,Korfball,1
+Sport (Full List),sport,krachtbal,"Team sport played with a heavy ball on a rectangular pitch, originating in West-Flanders, Belgium",1
+Sport (Full List),sport,lacrosse,"A team sport played with a lacrosse stick and a lacrosse ball. Players use the head of the lacrosse stick to carry pass, catch, and shoot the ball into the goal.",3
+Sport (Full List),sport,laser_tag,Laser tag is a tag game played in an arena.,1
+Sport (Full List),sport,longbowl,"The object of longbowl is to throw a ball with as few throws as possible over a defined distance on open areas (fields, meadows), public roads and paved paths.",0
+Sport (Full List),sport,martial_arts,Martial artsare codified systems and traditions of combat,1
+Sport (Full List),sport,miniature_golf,"Miniature golf, also known as minigolf, mini-putt, crazy golf, or putt-putt, is an offshoot of the sport of golf focusing solely on the putting aspect of its parent game.",2
+Sport (Full List),sport,model_aerodrome,Radio-controlled aircraft,0
+Sport (Full List),sport,motocross,Motocrossis a form of motorcycle racing held on enclosed off-road circuits.See alsosport=motor;karting,0
+Sport (Full List),sport,motor,Motorsport.See alsosport=karting;motocross,0
+Sport (Full List),sport,multi,"Use this to indicate that that this pitch can be used to practise different kinds of sport.This is a shortcut to indicate that several unspecified sports are catered for, while you might instead use asemi-colon separatedlist of sports as a value (to be more precise)",0
+Sport (Full List),sport,netball,Netballis asportplayed by two teams on a rectangularcourt.,3
+Sport (Full List),sport,obstacle_course,Obstacle course. A series of challenging physical obstacles an individual or team must navigate usually while being timed.,2
+Sport (Full List),sport,orienteering,Orienteering. Navigation sport with Map and compass.,3
+Sport (Full List),sport,paddle_tennis,Paddle tennis,3
+Sport (Full List),sport,padel,"A racket sport played in pairs. It consists of bouncing the ball in the opponent's court, with the possibility of bouncing it off the walls.",3
+Sport (Full List),sport,paintball,A game in which players mark their opponents with colored paint capsules shot out of an air gun.,3
+Sport (Full List),sport,parachuting,Parachutingor skydiving take-off or landing site,0
+Sport (Full List),sport,paragliding,Paragliding. Paragliding take-off or landing site,0
+Sport (Full List),sport,parkour,Parkour is a training discipline using movement that developed from military obstacle course training.,3
+Sport (Full List),sport,pelota,"Pelota. Spanish Group name for a number of ball games (Baseball, Basque pelota, Bocce, Jai alai, Valencian pilota).",1
+Sport (Full List),sport,pes?pallo,"Pes?pallo, sometimes known as Finnish baseball, is a fast-moving bat-and-ball sport where the offense tries to score by hitting the ball successfully and running through the bases, while the defense tries to put the batter and runners out.",3
+Sport (Full List),sport,pickleball,"Pickleball, a tennis-like game played with a slower ball on a smaller court.",3
+Sport (Full List),sport,pilates,Pilates is a physical fitness system developed in the early 20th century by Joseph Pilates.,1
+Sport (Full List),sport,pole_dance,Pole dance as kind of sport,2
+Sport (Full List),sport,powerlifting,Powerlifting,2
+Sport (Full List),sport,racquet,Racquetball. Group name of sports that are played with a racquet,3
+Sport (Full List),sport,rc_car,Radio-controlled car,0
+Sport (Full List),sport,roller_skating,Roller skatingis a sport or recreational activity by travelling on surfaces with roller skates.See Also:sport=ice_skating;skateboard;field_hockeyThedisambiguoussport=skatingtag is sometimes confused with this one.,3
+Sport (Full List),sport,rowing,Rowing,3
+Sport (Full List),sport,rugby_league,"Rugby league. One of the two codes of rugby football, split from rugby union in 1895, along with subsequent rule changes",3
+Sport (Full List),sport,rugby_union,"Rugby union. Rugby union is a full contact team sport, a form of football which originated in England in the early 19th century.",3
+Sport (Full List),sport,running,Running,2
+Sport (Full List),sport,safety_training,"Safety Training. To ensure that people are aware of their surrounding hazards and can respond appropriately in an emergency.The definition of this tag is unclear (self defense training? workplace health and safety training? vehicle driving training?,...) and the classification as 'sport' is questionable.",1
+Sport (Full List),sport,sailing,Sailing,2
+Sport (Full List),sport,scuba_diving,Scuba diving,2
+Sport (Full List),sport,seatball,Seatball is a team sport in disability sports. Comparable to sitting volleyball.,3
+Sport (Full List),sport,shooting,Shooting sportSee alsosport=archery,0
+Sport (Full List),sport,shot-put,Shot-put is a sport involving throwing a heavy spherical object as far as possible.,2
+Sport (Full List),sport,skating,Disambiguous.Seesport=skating. Instead consider othertags.ForIce skatingUse:sport=ice_skatingForRoller skatingUse:sport=roller_skating,3
+Sport (Full List),sport,skateboard,Skateboard,3
+Sport (Full List),sport,ski_jumping,Ski jumping is a winter sport in which competitors aim to achieve the longest jump after descending from a specially designed ramp on their skis.,3
+Sport (Full List),sport,skiing,Skiingis moving on skies.,3
+Sport (Full List),sport,snooker,Snooker is a cue sport that is played on a rectangular table covered with a green cloth with pockets at each of the four corners and in the middle of each long side.,0
+Sport (Full List),sport,soccer,"Soccer. Association football, more commonly known as football or soccer, a team sport played between two teams of eleven players. Note: While called ""football"" (fussball, fotball, ＃) in many countries, and by the International Olympic Committee, it is best to tag it as ""soccer"" to avoid confusion with other usages of""football""",3
+Sport (Full List),sport,softball,A bat-and-ball game similar to baseball.,2
+Sport (Full List),sport,speedway,"Motorcycle speedway, usually referred to as speedway, is a motorcycle sport involving four and sometimes up to six riders competing over four anti-clockwise laps of an oval circuit.",0
+Sport (Full List),sport,squash,"Squash is a racket and ball sport played by two or four players in a four-walled court with a small, hollow rubber ball.",3
+Sport (Full List),sport,sumo,Sumo. A traditional martial arts of Japan.,3
+Sport (Full List),sport,surfing,Surfing,2
+Sport (Full List),sport,swimming,Swimming(Olympic discipline),2
+Sport (Full List),sport,table_tennis,Table tennis,2
+Sport (Full List),sport,table_soccer,"Table Socceror Table Football, also known as Foosball, Fussball, Kicker, or Tecball, is a table-top game and sport based off association football (soccer).Useful combination:amenity=pub;bar;restaurantSee Also:sport=soccer;table_tennis;billiards,leisure=amusement_arcade;adult_gaming_centre,club=table_soccer",3
+Sport (Full List),sport,taekwondo,Taekwondo,3
+Sport (Full List),sport,tennis,Tennis,3
+Sport (Full List),sport,teqball,Place for playing teqball.,3
+Sport (Full List),sport,toboggan,"Toboggan. public toboggan run; see alsoPiste Maps(piste:type=sled, piste:difficulty=advanced, piste:lit=yes)",3
+Sport (Full List),sport,trampoline,Trampoline sport is a sport that is carried on large trampolines indoor or outdoors,3
+Sport (Full List),sport,ultimate,"Ultimate, also known as ultimate frisbee, is a team sport played with a flying disc (frisbee).",3
+Sport (Full List),sport,ultralight_aviation,Ultralight aviation,1
+Sport (Full List),sport,volleyball,Volleyball,3
+Sport (Full List),sport,wakeboarding,"Wakeboarding is a water sport in which the rider, standing on a wakeboard, is towed behind a motorboat in order to perform aerial maneuvers.",1
+Sport (Full List),sport,water_polo,Water polo. It can happen in aleisure=swimming_poolor in a multi-purpose water body (s.a. a canal).,3
+Sport (Full List),sport,water_ski,"Waterskiingeither on a cable ski course, or pulled by a boat. Requiresarea=yes/noon closed ways, to distinguish between closed-loop cables and areas.",1
+Sport (Full List),sport,weightlifting,Olympic weightlifting,2
+Sport (Full List),sport,windsurfing,Wind powered board on water.,2
+Sport (Full List),sport,wrestling,Wrestling,2
+Sport (Full List),sport,yoga,Yoga,1
+Sport (Full List),sport,zurkhaneh_sport,A traditional system of athletics.,2
+Sport (Full List),sport,user defined,All commonly used valuesaccording toTaginfo,0

@@ -1,0 +1,619 @@
+country,continent,kind,path,exact
+Afghanistan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Afghanistan,True
+Afghanistan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Afghanistan,True
+Afghanistan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Afghanistan_AFG/afg_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Albania,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Albania,True
+Albania,Europe,boundary,inputs/raw/data/city_boundary/Europe/Albania,True
+Albania,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Albania_ALB/alb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Algeria,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Algeria,True
+Algeria,Africa,boundary,inputs/raw/data/city_boundary/Africa/Algeria,True
+Algeria,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Algeria_DZA/dza_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Andorra,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Andorra,True
+Andorra,Europe,boundary,inputs/raw/data/city_boundary/Europe/Andorra,True
+Andorra,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Andorra_AND/and_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Angola,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Angola,True
+Angola,Africa,boundary,inputs/raw/data/city_boundary/Africa/Angola,True
+Angola,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Angola_AGO/ago_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Argentina,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Argentina,True
+Argentina,South America,boundary,inputs/raw/data/city_boundary/South America/Argentina,True
+Argentina,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Argentina_ARG/arg_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Armenia,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Armenia,True
+Armenia,Asia,boundary,inputs/raw/data/city_boundary/Asia/Armenia,True
+Armenia,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Armenia_ARM/arm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Australia,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Australia,True
+Australia,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Australia,True
+Australia,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Australia_AUS/aus_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Austria,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Austria,True
+Austria,Europe,boundary,inputs/raw/data/city_boundary/Europe/Austria,True
+Austria,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Austria_AUT/aut_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Azerbaijan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Azerbaijan,True
+Azerbaijan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Azerbaijan,True
+Azerbaijan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Azerbaijan_AZE/aze_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bahamas,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Bahamas,True
+Bahamas,Central America,boundary,inputs/raw/data/city_boundary/Central America/Bahamas,True
+Bahamas,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Bahamas_BHS/bhs_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bahrain,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Bahrain,True
+Bahrain,Asia,boundary,inputs/raw/data/city_boundary/Asia/Bahrain,True
+Bahrain,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Bahrain_BHR/bhr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bangladesh,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Bangladesh,True
+Bangladesh,Asia,boundary,inputs/raw/data/city_boundary/Asia/Bangladesh,True
+Bangladesh,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Bangladesh_BGD/bgd_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Belarus,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Belarus,True
+Belarus,Europe,boundary,inputs/raw/data/city_boundary/Europe/Belarus,True
+Belarus,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Belarus_BLR/blr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Belgium,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Belgium,True
+Belgium,Europe,boundary,inputs/raw/data/city_boundary/Europe/Belgium,True
+Belgium,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Belgium_BEL/bel_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Belize,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Belize,True
+Belize,Central America,boundary,inputs/raw/data/city_boundary/Central America/Belize,True
+Belize,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Belize_BLZ/blz_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Benin,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Benin,True
+Benin,Africa,boundary,inputs/raw/data/city_boundary/Africa/Benin,True
+Benin,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Benin_BEN/ben_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bhutan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Bhutan,True
+Bhutan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Bhutan,True
+Bhutan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Bhutan_BTN/btn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bolivia,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Bolivia,True
+Bolivia,South America,boundary,inputs/raw/data/city_boundary/South America/Bolivia,True
+Bolivia,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Bolivia_BOL/bol_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bosnia_Herzegovina,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Bosnia_Herzegovina,True
+Bosnia_Herzegovina,Europe,boundary,inputs/raw/data/city_boundary/Europe/Bosnia_Herzegovina,True
+Bosnia_Herzegovina,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Bosnia and Herzegovina_BIH/bih_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Bosnia_Herzegovina,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Nigeria_NGA/nga_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Bosnia_Herzegovina,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Sierra Leone_SLE/sle_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Bosnia_Herzegovina,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Bahrain_BHR/bhr_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Bosnia_Herzegovina,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Botswana_BWA/bwa_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Botswana,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Botswana,True
+Botswana,Africa,boundary,inputs/raw/data/city_boundary/Africa/Botswana,True
+Botswana,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Botswana_BWA/bwa_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Brazil,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Brazil,True
+Brazil,South America,boundary,inputs/raw/data/city_boundary/South America/Brazil,True
+Brazil,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Brazil_BRA/bra_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Brunei Darussalam,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Brunei Darussalam,True
+Brunei Darussalam,Asia,boundary,inputs/raw/data/city_boundary/Asia/Brunei Darussalam,True
+Brunei Darussalam,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Brunei Darussalam_BRN/brn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Bulgaria,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Bulgaria,True
+Bulgaria,Europe,boundary,inputs/raw/data/city_boundary/Europe/Bulgaria,True
+Bulgaria,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Bulgaria_BGR/bgr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Burkina_Faso,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Burkina_Faso,True
+Burkina_Faso,Africa,boundary,inputs/raw/data/city_boundary/Africa/Burkina_Faso,True
+Burkina_Faso,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Burkina Faso_BFA/bfa_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Burundi,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Burundi,True
+Burundi,Africa,boundary,inputs/raw/data/city_boundary/Africa/Burundi,True
+Burundi,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Burundi_BDI/bdi_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Cambodia,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Cambodia,True
+Cambodia,Asia,boundary,inputs/raw/data/city_boundary/Asia/Cambodia,True
+Cambodia,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Cambodia_KHM/khm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Cameroon,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Cameroon,True
+Cameroon,Africa,boundary,inputs/raw/data/city_boundary/Africa/Cameroon,True
+Cameroon,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Cameroon_CMR/cmr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Canada,North America,facility,inputs/raw/classification(no grass)/North America(no grass)/Canada,True
+Canada,North America,boundary,inputs/raw/data/city_boundary/North America/Canada,True
+Canada,North America,population,inputs/raw/data/pop_data/worldpop_North_America_2022/Canada_CAN/can_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Cape_Verde,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Cape_Verde,True
+Cape_Verde,Africa,boundary,inputs/raw/data/city_boundary/Africa/Cape_Verde,True
+Cape_Verde,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Cabo Verde_CPV/cpv_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Central_African_Republic,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Central_African_Republic,True
+Central_African_Republic,Africa,boundary,inputs/raw/data/city_boundary/Africa/Central_African_Republic,True
+Central_African_Republic,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Central African Republic_CAF/caf_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Chad,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Chad,True
+Chad,Africa,boundary,inputs/raw/data/city_boundary/Africa/Chad,True
+Chad,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Chad_TCD/tcd_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Chile,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Chile,True
+Chile,South America,boundary,inputs/raw/data/city_boundary/South America/Chile,True
+Chile,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Chile_CHL/chl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+China,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/China,True
+China,Asia,boundary,inputs/raw/data/city_boundary/Asia/China,True
+China,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/China_CHN/chn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Colombia,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Colombia,True
+Colombia,South America,boundary,inputs/raw/data/city_boundary/South America/Colombia,True
+Colombia,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Colombia_COL/col_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Comores,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Comores,True
+Comores,Africa,boundary,inputs/raw/data/city_boundary/Africa/Comores,True
+Comores,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Comoros_COM/com_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Congo_Brazzaville,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Congo_Brazzaville,True
+Congo_Brazzaville,Africa,boundary,inputs/raw/data/city_boundary/Africa/Congo_Brazzaville,True
+Congo_Brazzaville,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Congo_COG/cog_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Congo_Democratic_Republic,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Congo_Democratic_Republic,True
+Congo_Democratic_Republic,Africa,boundary,inputs/raw/data/city_boundary/Africa/Congo_Democratic_Republic,True
+Congo_Democratic_Republic,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Democratic Republic of the Congo_COD/cod_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Cook_Islands,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Cook_Islands,True
+Cook_Islands,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Cook_Islands,True
+Cook_Islands,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Cook Islands_COK/cok_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Costa_Rica,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Costa_Rica,True
+Costa_Rica,Central America,boundary,inputs/raw/data/city_boundary/Central America/Costa_Rica,True
+Costa_Rica,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Costa Rica_CRI/cri_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Croatia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Croatia,True
+Croatia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Croatia,True
+Croatia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Croatia_HRV/hrv_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Cuba,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Cuba,True
+Cuba,Central America,boundary,inputs/raw/data/city_boundary/Central America/Cuba,True
+Cuba,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Cuba_CUB/cub_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Cyprus,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Cyprus,True
+Cyprus,Europe,boundary,inputs/raw/data/city_boundary/Europe/Cyprus,True
+Cyprus,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Cyprus_CYP/cyp_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Czech_Republic,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Czech_Republic,True
+Czech_Republic,Europe,boundary,inputs/raw/data/city_boundary/Europe/Czech_Republic,True
+Czech_Republic,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Central African Republic_CAF/caf_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Czech_Republic,Europe,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Dominican Republic_DOM/dom_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Czech_Republic,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Czechia_CZE/cze_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Czech_Republic,Europe,population,inputs/raw/data/pop_data/worldpop_North_America_2022/Dominican Republic_DOM/dom_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Czech_Republic,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Republic of Korea_KOR/kor_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Denmark,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Denmark,True
+Denmark,Europe,boundary,inputs/raw/data/city_boundary/Europe/Denmark,True
+Denmark,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Denmark_DNK/dnk_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Djibouti,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Djibouti,True
+Djibouti,Africa,boundary,inputs/raw/data/city_boundary/Africa/Djibouti,True
+Djibouti,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Djibouti_DJI/dji_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Dominican Republic,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Dominican Republic,True
+Dominican Republic,Central America,boundary,inputs/raw/data/city_boundary/Central America/Dominican Republic,True
+Dominican Republic,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Dominican Republic_DOM/dom_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+East_Timor,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/East_Timor,True
+East_Timor,Asia,boundary,inputs/raw/data/city_boundary/Asia/East_Timor,True
+East_Timor,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Timor-Leste_TLS/tls_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+East_Timor,Asia,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Lesotho_LSO/lso_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+East_Timor,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Austria_AUT/aut_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+East_Timor,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Estonia_EST/est_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+East_Timor,Asia,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Ecuador_ECU/ecu_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Ecuador,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Ecuador,True
+Ecuador,South America,boundary,inputs/raw/data/city_boundary/South America/Ecuador,True
+Ecuador,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Ecuador_ECU/ecu_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Egypt,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Egypt,True
+Egypt,Africa,boundary,inputs/raw/data/city_boundary/Africa/Egypt,True
+Egypt,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Egypt_EGY/egy_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+El_Salvador,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/El_Salvador,True
+El_Salvador,Central America,boundary,inputs/raw/data/city_boundary/Central America/El_Salvador,True
+El_Salvador,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/El Salvador_SLV/slv_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Equatorial_Guinea,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Equatorial_Guinea,True
+Equatorial_Guinea,Africa,boundary,inputs/raw/data/city_boundary/Africa/Equatorial_Guinea,True
+Equatorial_Guinea,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Equatorial Guinea_GNQ/gnq_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Eritrea,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Eritrea,True
+Eritrea,Africa,boundary,inputs/raw/data/city_boundary/Africa/Eritrea,True
+Eritrea,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Eritrea_ERI/eri_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Estonia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Estonia,True
+Estonia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Estonia,True
+Estonia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Estonia_EST/est_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Ethiopia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Ethiopia,True
+Ethiopia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Ethiopia,True
+Ethiopia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Ethiopia_ETH/eth_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Faroe_Islands,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Faroe_Islands,True
+Faroe_Islands,Europe,boundary,inputs/raw/data/city_boundary/Europe/Faroe_Islands,True
+Faroe_Islands,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Faroe Islands_FRO/fro_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Fiji,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Fiji,True
+Fiji,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Fiji,True
+Fiji,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Fiji_FJI/fji_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Finland,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Finland,True
+Finland,Europe,boundary,inputs/raw/data/city_boundary/Europe/Finland,True
+Finland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Finland_FIN/fin_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+France,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/France,True
+France,Europe,boundary,inputs/raw/data/city_boundary/Europe/France,True
+France,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/France_FRA/fra_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Gabon,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Gabon,True
+Gabon,Africa,boundary,inputs/raw/data/city_boundary/Africa/Gabon,True
+Gabon,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Gabon_GAB/gab_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Gambia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Gambia,True
+Gambia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Gambia,True
+Gambia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Gambia_GMB/gmb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Georgia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Georgia,True
+Georgia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Georgia,True
+Georgia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Georgia_GEO/geo_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Germany_Latest,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Germany_Latest,True
+Germany_Latest,Europe,boundary,inputs/raw/data/city_boundary/Europe/Germany_Latest,True
+Germany_Latest,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Germany_DEU/deu_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Germany_Latest,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Bangladesh_BGD/bgd_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Germany_Latest,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Mayotte_MYT/myt_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Germany_Latest,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Romania_ROU/rou_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Germany_Latest,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Malaysia_MYS/mys_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Ghana,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Ghana,True
+Ghana,Africa,boundary,inputs/raw/data/city_boundary/Africa/Ghana,True
+Ghana,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Ghana_GHA/gha_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Greece,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Greece,True
+Greece,Europe,boundary,inputs/raw/data/city_boundary/Europe/Greece,True
+Greece,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Greece_GRC/grc_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Guatemala,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Guatemala,True
+Guatemala,Central America,boundary,inputs/raw/data/city_boundary/Central America/Guatemala,True
+Guatemala,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Guatemala_GTM/gtm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Guinea,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Guinea,True
+Guinea,Africa,boundary,inputs/raw/data/city_boundary/Africa/Guinea,True
+Guinea,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Guinea_GIN/gin_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Guinea_Bissau,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Guinea_Bissau,True
+Guinea_Bissau,Africa,boundary,inputs/raw/data/city_boundary/Africa/Guinea_Bissau,True
+Guinea_Bissau,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Guinea-Bissau_GNB/gnb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Guyana,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Guyana,True
+Guyana,South America,boundary,inputs/raw/data/city_boundary/South America/Guyana,True
+Guyana,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Guyana_GUY/guy_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Haiti,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Haiti,True
+Haiti,Central America,boundary,inputs/raw/data/city_boundary/Central America/Haiti,True
+Haiti,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Haiti_HTI/hti_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Honduras,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Honduras,True
+Honduras,Central America,boundary,inputs/raw/data/city_boundary/Central America/Honduras,True
+Honduras,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Honduras_HND/hnd_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Hungary,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Hungary,True
+Hungary,Europe,boundary,inputs/raw/data/city_boundary/Europe/Hungary,True
+Hungary,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Hungary_HUN/hun_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Iceland,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Iceland,True
+Iceland,Europe,boundary,inputs/raw/data/city_boundary/Europe/Iceland,True
+Iceland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Iceland_ISL/isl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+India,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/India,True
+India,Asia,boundary,inputs/raw/data/city_boundary/Asia/India,True
+India,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/India_IND/ind_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Indonesia,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Indonesia,True
+Indonesia,Asia,boundary,inputs/raw/data/city_boundary/Asia/Indonesia,True
+Indonesia,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Indonesia_IDN/idn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Iran,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Iran,True
+Iran,Asia,boundary,inputs/raw/data/city_boundary/Asia/Iran,True
+Iran,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Iran_IRN/irn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Iraq,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Iraq,True
+Iraq,Asia,boundary,inputs/raw/data/city_boundary/Asia/Iraq,True
+Iraq,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Iraq_IRQ/irq_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Ireland_And_Northern_Ireland,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Ireland_And_Northern_Ireland,True
+Ireland_And_Northern_Ireland,Europe,boundary,inputs/raw/data/city_boundary/Europe/Ireland_And_Northern_Ireland,True
+Ireland_And_Northern_Ireland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/United Kingdom of Great Britain and Northern Ireland_GBR/gbr_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Ireland_And_Northern_Ireland,Europe,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Northern Mariana Islands_MNP/mnp_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Ireland_And_Northern_Ireland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/North Macedonia_MKD/mkd_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Ireland_And_Northern_Ireland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Netherlands (Kingdom of the)_NLD/nld_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Ireland_And_Northern_Ireland,Europe,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Saint Vincent and the Grenadines_VCT/vct_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Isle_Of_Man,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Isle_Of_Man,True
+Isle_Of_Man,Europe,boundary,inputs/raw/data/city_boundary/Europe/Isle_Of_Man,True
+Isle_Of_Man,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Isle of Man_IMN/imn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Israel,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Israel,True
+Israel,Asia,boundary,inputs/raw/data/city_boundary/Asia/Israel,True
+Israel,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Israel_ISR/isr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Italy,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Italy,True
+Italy,Europe,boundary,inputs/raw/data/city_boundary/Europe/Italy,True
+Italy,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Italy_ITA/ita_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Ivory_Coast,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Ivory_Coast,True
+Ivory_Coast,Africa,boundary,inputs/raw/data/city_boundary/Africa/Ivory_Coast,True
+Ivory_Coast,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Côte d'Ivoire_CIV/civ_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Jamaica,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Jamaica,True
+Jamaica,Central America,boundary,inputs/raw/data/city_boundary/Central America/Jamaica,True
+Jamaica,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Jamaica_JAM/jam_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Japan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Japan,True
+Japan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Japan,True
+Japan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Japan_JPN/jpn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Jordan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Jordan,True
+Jordan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Jordan,True
+Jordan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Jordan_JOR/jor_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Kazakhstan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Kazakhstan,True
+Kazakhstan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Kazakhstan,True
+Kazakhstan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Kazakhstan_KAZ/kaz_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Kenya,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Kenya,True
+Kenya,Africa,boundary,inputs/raw/data/city_boundary/Africa/Kenya,True
+Kenya,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Kenya_KEN/ken_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Kuwait,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Kuwait,True
+Kuwait,Asia,boundary,inputs/raw/data/city_boundary/Asia/Kuwait,True
+Kuwait,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Kuwait_KWT/kwt_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Kyrgyzstan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Kyrgyzstan,True
+Kyrgyzstan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Kyrgyzstan,True
+Kyrgyzstan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Kyrgyzstan_KGZ/kgz_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Laos,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Laos,True
+Laos,Asia,boundary,inputs/raw/data/city_boundary/Asia/Laos,True
+Laos,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Lebanon_LBN/lbn_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Laos,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Belarus_BLR/blr_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Laos,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Malaysia_MYS/mys_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Laos,Asia,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Barbados_BRB/brb_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Laos,Asia,population,inputs/raw/data/pop_data/worldpop_North_America_2022/Barbados_BRB/brb_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Latvia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Latvia,True
+Latvia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Latvia,True
+Latvia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Latvia_LVA/lva_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Lebanon,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Lebanon,True
+Lebanon,Asia,boundary,inputs/raw/data/city_boundary/Asia/Lebanon,True
+Lebanon,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Lebanon_LBN/lbn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Lesotho,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Lesotho,True
+Lesotho,Africa,boundary,inputs/raw/data/city_boundary/Africa/Lesotho,True
+Lesotho,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Lesotho_LSO/lso_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Liberia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Liberia,True
+Liberia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Liberia,True
+Liberia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Liberia_LBR/lbr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Libya,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Libya,True
+Libya,Africa,boundary,inputs/raw/data/city_boundary/Africa/Libya,True
+Libya,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Libya_LBY/lby_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Liechtenstein,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Liechtenstein,True
+Liechtenstein,Europe,boundary,inputs/raw/data/city_boundary/Europe/Liechtenstein,True
+Liechtenstein,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Liechtenstein_LIE/lie_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Lithuania,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Lithuania,True
+Lithuania,Europe,boundary,inputs/raw/data/city_boundary/Europe/Lithuania,True
+Lithuania,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Lithuania_LTU/ltu_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Luxembourg,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Luxembourg,True
+Luxembourg,Europe,boundary,inputs/raw/data/city_boundary/Europe/Luxembourg,True
+Luxembourg,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Luxembourg_LUX/lux_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Macedonia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Macedonia,True
+Macedonia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Macedonia,True
+Macedonia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/North Macedonia_MKD/mkd_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Macedonia,Europe,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/New Caledonia_NCL/ncl_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Macedonia,Europe,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Micronesia_FSM/fsm_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Macedonia,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Armenia_ARM/arm_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Macedonia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Armenia_ARM/arm_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Madagascar,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Madagascar,True
+Madagascar,Africa,boundary,inputs/raw/data/city_boundary/Africa/Madagascar,True
+Madagascar,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Madagascar_MDG/mdg_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Malawi,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Malawi,True
+Malawi,Africa,boundary,inputs/raw/data/city_boundary/Africa/Malawi,True
+Malawi,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Malawi_MWI/mwi_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Malaysia,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Malaysia,True
+Malaysia,Asia,boundary,inputs/raw/data/city_boundary/Asia/Malaysia,True
+Malaysia,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Malaysia_MYS/mys_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Maldives,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Maldives,True
+Maldives,Asia,boundary,inputs/raw/data/city_boundary/Asia/Maldives,True
+Maldives,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Maldives_MDV/mdv_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Mali,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Mali,True
+Mali,Africa,boundary,inputs/raw/data/city_boundary/Africa/Mali,True
+Mali,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Mali_MLI/mli_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Malta,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Malta,True
+Malta,Europe,boundary,inputs/raw/data/city_boundary/Europe/Malta,True
+Malta,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Malta_MLT/mlt_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Marshall_Islands,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Marshall_Islands,True
+Marshall_Islands,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Marshall_Islands,True
+Marshall_Islands,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Marshall Islands_MHL/mhl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Mauritania,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Mauritania,True
+Mauritania,Africa,boundary,inputs/raw/data/city_boundary/Africa/Mauritania,True
+Mauritania,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Mauritania_MRT/mrt_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Mauritius,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Mauritius,True
+Mauritius,Africa,boundary,inputs/raw/data/city_boundary/Africa/Mauritius,True
+Mauritius,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Mauritius_MUS/mus_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Mexico,North America,facility,inputs/raw/classification(no grass)/North America(no grass)/Mexico,True
+Mexico,North America,boundary,inputs/raw/data/city_boundary/North America/Mexico,True
+Mexico,North America,population,inputs/raw/data/pop_data/worldpop_North_America_2022/Mexico_MEX/mex_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Micronesia,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Micronesia,True
+Micronesia,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Micronesia,True
+Micronesia,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Micronesia_FSM/fsm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Moldova,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Moldova,True
+Moldova,Europe,boundary,inputs/raw/data/city_boundary/Europe/Moldova,True
+Moldova,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Republic of Moldova_MDA/mda_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Moldova,Europe,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Bolivia_BOL/bol_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Moldova,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Cambodia_KHM/khm_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Moldova,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Maldives_MDV/mdv_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Moldova,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Mongolia_MNG/mng_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Monaco,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Monaco,True
+Monaco,Europe,boundary,inputs/raw/data/city_boundary/Europe/Monaco,True
+Monaco,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Monaco_MCO/mco_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Mongolia,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Mongolia,True
+Mongolia,Asia,boundary,inputs/raw/data/city_boundary/Asia/Mongolia,True
+Mongolia,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Mongolia_MNG/mng_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Montenegro,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Montenegro,True
+Montenegro,Europe,boundary,inputs/raw/data/city_boundary/Europe/Montenegro,True
+Montenegro,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Montenegro_MNE/mne_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Morocco,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Morocco,True
+Morocco,Africa,boundary,inputs/raw/data/city_boundary/Africa/Morocco,True
+Morocco,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Morocco_MAR/mar_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Mozambique,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Mozambique,True
+Mozambique,Africa,boundary,inputs/raw/data/city_boundary/Africa/Mozambique,True
+Mozambique,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Mozambique_MOZ/moz_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Myanmar,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Myanmar,True
+Myanmar,Asia,boundary,inputs/raw/data/city_boundary/Asia/Myanmar,True
+Myanmar,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Myanmar_MMR/mmr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Namibia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Namibia,True
+Namibia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Namibia,True
+Namibia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Namibia_NAM/nam_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Nauru,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Nauru,True
+Nauru,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Nauru,True
+Nauru,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Nauru_NRU/nru_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Nepal,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Nepal,True
+Nepal,Asia,boundary,inputs/raw/data/city_boundary/Asia/Nepal,True
+Nepal,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Nepal_NPL/npl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Netherlands,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Netherlands,True
+Netherlands,Europe,boundary,inputs/raw/data/city_boundary/Europe/Netherlands,True
+Netherlands,Europe,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/New Zealand_NZL/nzl_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Netherlands,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Netherlands (Kingdom of the)_NLD/nld_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Netherlands,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Switzerland_CHE/che_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Netherlands,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Thailand_THA/tha_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Netherlands,Europe,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Northern Mariana Islands_MNP/mnp_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+New_Caledonia,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/New_Caledonia,True
+New_Caledonia,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/New_Caledonia,True
+New_Caledonia,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/New Caledonia_NCL/ncl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+New_Zealand,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/New_Zealand,True
+New_Zealand,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/New_Zealand,True
+New_Zealand,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/New Zealand_NZL/nzl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Nicaragua,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Nicaragua,True
+Nicaragua,Central America,boundary,inputs/raw/data/city_boundary/Central America/Nicaragua,True
+Nicaragua,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Nicaragua_NIC/nic_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Niger,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Niger,True
+Niger,Africa,boundary,inputs/raw/data/city_boundary/Africa/Niger,True
+Niger,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Niger_NER/ner_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Nigeria,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Nigeria,True
+Nigeria,Africa,boundary,inputs/raw/data/city_boundary/Africa/Nigeria,True
+Nigeria,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Nigeria_NGA/nga_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Niue,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Niue,True
+Niue,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Niue,True
+Niue,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Niue_NIU/niu_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+North_Korea,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/North_Korea,True
+North_Korea,Asia,boundary,inputs/raw/data/city_boundary/Asia/North_Korea,True
+North_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Eritrea_ERI/eri_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+North_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Andorra_AND/and_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+North_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/North Macedonia_MKD/mkd_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+North_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Norway_NOR/nor_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+North_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Republic of Korea_KOR/kor_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Norway,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Norway,True
+Norway,Europe,boundary,inputs/raw/data/city_boundary/Europe/Norway,True
+Norway,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Norway_NOR/nor_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Oman,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Oman,True
+Oman,Asia,boundary,inputs/raw/data/city_boundary/Asia/Oman,True
+Oman,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Oman_OMN/omn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Pakistan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Pakistan,True
+Pakistan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Pakistan,True
+Pakistan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Pakistan_PAK/pak_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Palau,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Palau,True
+Palau,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Palau,True
+Palau,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Palau_PLW/plw_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Panama,Central America,facility,inputs/raw/classification(no grass)/Central America(no grass)/Panama,True
+Panama,Central America,boundary,inputs/raw/data/city_boundary/Central America/Panama,True
+Panama,Central America,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Panama_PAN/pan_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Papua_New_Guinea,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Papua_New_Guinea,True
+Papua_New_Guinea,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Papua_New_Guinea,True
+Papua_New_Guinea,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Papua New Guinea_PNG/png_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Paraguay,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Paraguay,True
+Paraguay,South America,boundary,inputs/raw/data/city_boundary/South America/Paraguay,True
+Paraguay,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Paraguay_PRY/pry_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Peru,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Peru,True
+Peru,South America,boundary,inputs/raw/data/city_boundary/South America/Peru,True
+Peru,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Peru_PER/per_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Philippines,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Philippines,True
+Philippines,Asia,boundary,inputs/raw/data/city_boundary/Asia/Philippines,True
+Philippines,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Philippines_PHL/phl_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Poland,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Poland,True
+Poland,Europe,boundary,inputs/raw/data/city_boundary/Europe/Poland,True
+Poland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Poland_POL/pol_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Portugal,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Portugal,True
+Portugal,Europe,boundary,inputs/raw/data/city_boundary/Europe/Portugal,True
+Portugal,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Portugal_PRT/prt_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Qatar,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Qatar,True
+Qatar,Asia,boundary,inputs/raw/data/city_boundary/Asia/Qatar,True
+Qatar,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Qatar_QAT/qat_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Romania,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Romania,True
+Romania,Europe,boundary,inputs/raw/data/city_boundary/Europe/Romania,True
+Romania,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Romania_ROU/rou_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Russia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Russia,True
+Russia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Russia,True
+Russia,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Tunisia_TUN/tun_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Russia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Austria_AUT/aut_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Russia,Europe,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Australia_AUS/aus_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Russia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Russian Federation_RUS/rus_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Russia,Europe,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Guinea_GIN/gin_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Rwanda,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Rwanda,True
+Rwanda,Africa,boundary,inputs/raw/data/city_boundary/Africa/Rwanda,True
+Rwanda,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Rwanda_RWA/rwa_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Samoa,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Samoa,True
+Samoa,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Samoa,True
+Samoa,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Samoa_WSM/wsm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Sao_Tome_And_Principe,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Sao_Tome_And_Principe,True
+Sao_Tome_And_Principe,Africa,boundary,inputs/raw/data/city_boundary/Africa/Sao_Tome_And_Principe,True
+Sao_Tome_And_Principe,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Sao Tome and Principe_STP/stp_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Saudi Arabia,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Saudi Arabia,True
+Saudi Arabia,Asia,boundary,inputs/raw/data/city_boundary/Asia/Saudi Arabia,True
+Saudi Arabia,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Saudi Arabia_SAU/sau_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Senegal,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Senegal,True
+Senegal,Africa,boundary,inputs/raw/data/city_boundary/Africa/Senegal,True
+Senegal,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Senegal_SEN/sen_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Serbia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Serbia,True
+Serbia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Serbia,True
+Serbia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Serbia_SRB/srb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Seychelles,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Seychelles,True
+Seychelles,Africa,boundary,inputs/raw/data/city_boundary/Africa/Seychelles,True
+Seychelles,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Seychelles_SYC/syc_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Sierra_Leone,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Sierra_Leone,True
+Sierra_Leone,Africa,boundary,inputs/raw/data/city_boundary/Africa/Sierra_Leone,True
+Sierra_Leone,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Sierra Leone_SLE/sle_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Singapore,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Singapore,True
+Singapore,Asia,boundary,inputs/raw/data/city_boundary/Asia/Singapore,True
+Singapore,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Singapore_SGP/sgp_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Slovakia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Slovakia,True
+Slovakia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Slovakia,True
+Slovakia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Slovakia_SVK/svk_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Slovenia,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Slovenia,True
+Slovenia,Europe,boundary,inputs/raw/data/city_boundary/Europe/Slovenia,True
+Slovenia,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Slovenia_SVN/svn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Solomon_Islands,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Solomon_Islands,True
+Solomon_Islands,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Solomon_Islands,True
+Solomon_Islands,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Solomon Islands_SLB/slb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Somalia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Somalia,True
+Somalia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Somalia,True
+Somalia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Somalia_SOM/som_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+South_Africa,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/South_Africa,True
+South_Africa,Africa,boundary,inputs/raw/data/city_boundary/Africa/South_Africa,True
+South_Africa,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/South Africa_ZAF/zaf_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+South_Korea,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/South_Korea,True
+South_Korea,Asia,boundary,inputs/raw/data/city_boundary/Asia/South_Korea,True
+South_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Africa_2022/South Africa_ZAF/zaf_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+South_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Africa_2022/South Sudan_SSD/ssd_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+South_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Lesotho_LSO/lso_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+South_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Republic of Korea_KOR/kor_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+South_Korea,Asia,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Côte d'Ivoire_CIV/civ_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+South_Sudan,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/South_Sudan,True
+South_Sudan,Africa,boundary,inputs/raw/data/city_boundary/Africa/South_Sudan,True
+South_Sudan,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/South Sudan_SSD/ssd_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Spain,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Spain,True
+Spain,Europe,boundary,inputs/raw/data/city_boundary/Europe/Spain,True
+Spain,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Spain_ESP/esp_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Sri_Lanka,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Sri_Lanka,True
+Sri_Lanka,Asia,boundary,inputs/raw/data/city_boundary/Asia/Sri_Lanka,True
+Sri_Lanka,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Sri Lanka_LKA/lka_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Sudan,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Sudan,True
+Sudan,Africa,boundary,inputs/raw/data/city_boundary/Africa/Sudan,True
+Sudan,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Sudan_SDN/sdn_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Suriname,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Suriname,True
+Suriname,South America,boundary,inputs/raw/data/city_boundary/South America/Suriname,True
+Suriname,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Suriname_SUR/sur_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Sweden,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Sweden,True
+Sweden,Europe,boundary,inputs/raw/data/city_boundary/Europe/Sweden,True
+Sweden,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Sweden_SWE/swe_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Switzerland,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Switzerland,True
+Switzerland,Europe,boundary,inputs/raw/data/city_boundary/Europe/Switzerland,True
+Switzerland,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Switzerland_CHE/che_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Syria,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Syria,True
+Syria,Asia,boundary,inputs/raw/data/city_boundary/Asia/Syria,True
+Syria,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Serbia_SRB/srb_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Syria,Asia,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Austria_AUT/aut_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Syria,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Sri Lanka_LKA/lka_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Syria,Asia,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Suriname_SUR/sur_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Syria,Asia,population,inputs/raw/data/pop_data/worldpop_Central_America_2022/Costa Rica_CRI/cri_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Tajikistan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Tajikistan,True
+Tajikistan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Tajikistan,True
+Tajikistan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Tajikistan_TJK/tjk_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Tanzania,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Tanzania,True
+Tanzania,Africa,boundary,inputs/raw/data/city_boundary/Africa/Tanzania,True
+Tanzania,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Tanzania_TZA/tza_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Thailand,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Thailand,True
+Thailand,Asia,boundary,inputs/raw/data/city_boundary/Asia/Thailand,True
+Thailand,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Thailand_THA/tha_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Togo,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Togo,True
+Togo,Africa,boundary,inputs/raw/data/city_boundary/Africa/Togo,True
+Togo,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Togo_TGO/tgo_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Tonga,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Tonga,True
+Tonga,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Tonga,True
+Tonga,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Tonga_TON/ton_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Tunisia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Tunisia,True
+Tunisia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Tunisia,True
+Tunisia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Tunisia_TUN/tun_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Turkey,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Turkey,True
+Turkey,Europe,boundary,inputs/raw/data/city_boundary/Europe/Turkey,True
+Turkey,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Turkey_TUR/tur_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Turkmenistan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Turkmenistan,True
+Turkmenistan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Turkmenistan,True
+Turkmenistan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Turkmenistan_TKM/tkm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Uganda,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Uganda,True
+Uganda,Africa,boundary,inputs/raw/data/city_boundary/Africa/Uganda,True
+Uganda,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Uganda_UGA/uga_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Ukraine,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/Ukraine,True
+Ukraine,Europe,boundary,inputs/raw/data/city_boundary/Europe/Ukraine,True
+Ukraine,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Ukraine_UKR/ukr_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+United Arab Emirates,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/United Arab Emirates,True
+United Arab Emirates,Asia,boundary,inputs/raw/data/city_boundary/Asia/United Arab Emirates,True
+United Arab Emirates,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/United Arab Emirates_ARE/are_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+United_Kingdom,Europe,facility,inputs/raw/classification(no grass)/Europe(no grass)/United_Kingdom,True
+United_Kingdom,Europe,boundary,inputs/raw/data/city_boundary/Europe/United_Kingdom,True
+United_Kingdom,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Netherlands (Kingdom of the)_NLD/nld_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+United_Kingdom,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Montenegro_MNE/mne_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+United_Kingdom,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/United Arab Emirates_ARE/are_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+United_Kingdom,Europe,population,inputs/raw/data/pop_data/worldpop_Europe_2022/United Kingdom of Great Britain and Northern Ireland_GBR/gbr_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+United_Kingdom,Europe,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Uzbekistan_UZB/uzb_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Uruguay,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Uruguay,True
+Uruguay,South America,boundary,inputs/raw/data/city_boundary/South America/Uruguay,True
+Uruguay,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Uruguay_URY/ury_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Us,North America,facility,inputs/raw/classification(no grass)/North America(no grass)/Us,True
+Us,North America,boundary,inputs/raw/data/city_boundary/North America/Us,True
+Us,North America,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Cyprus_CYP/cyp_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Us,North America,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Cyprus_CYP/cyp_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Us,North America,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Tunisia_TUN/tun_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Us,North America,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Austria_AUT/aut_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Us,North America,population,inputs/raw/data/pop_data/worldpop_Europe_2022/Belarus_BLR/blr_pop_2022_CN_1km_R2025A_UA_v1.tif,False
+Uzbekistan,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Uzbekistan,True
+Uzbekistan,Asia,boundary,inputs/raw/data/city_boundary/Asia/Uzbekistan,True
+Uzbekistan,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Uzbekistan_UZB/uzb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Vanuatu,Oceania,facility,inputs/raw/classification(no grass)/Oceania(no grass)/Vanuatu,True
+Vanuatu,Oceania,boundary,inputs/raw/data/city_boundary/Oceania/Vanuatu,True
+Vanuatu,Oceania,population,inputs/raw/data/pop_data/worldpop_Oceania_2022/Vanuatu_VUT/vut_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Venezuela,South America,facility,inputs/raw/classification(no grass)/South America(no grass)/Venezuela,True
+Venezuela,South America,boundary,inputs/raw/data/city_boundary/South America/Venezuela,True
+Venezuela,South America,population,inputs/raw/data/pop_data/worldpop_South_America_2022/Venezuela_VEN/ven_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Vietnam,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Vietnam,True
+Vietnam,Asia,boundary,inputs/raw/data/city_boundary/Asia/Vietnam,True
+Vietnam,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Viet Nam_VNM/vnm_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Yemen,Asia,facility,inputs/raw/classification(no grass)/Asia(no grass)/Yemen,True
+Yemen,Asia,boundary,inputs/raw/data/city_boundary/Asia/Yemen,True
+Yemen,Asia,population,inputs/raw/data/pop_data/worldpop_Asia_2022/Yemen_YEM/yem_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Zambia,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Zambia,True
+Zambia,Africa,boundary,inputs/raw/data/city_boundary/Africa/Zambia,True
+Zambia,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Zambia_ZMB/zmb_pop_2022_CN_1km_R2025A_UA_v1.tif,True
+Zimbabwe,Africa,facility,inputs/raw/classification(no grass)/Africa(no grass)/Zimbabwe,True
+Zimbabwe,Africa,boundary,inputs/raw/data/city_boundary/Africa/Zimbabwe,True
+Zimbabwe,Africa,population,inputs/raw/data/pop_data/worldpop_Africa_2022/Zimbabwe_ZWE/zwe_pop_2022_CN_1km_R2025A_UA_v1.tif,True

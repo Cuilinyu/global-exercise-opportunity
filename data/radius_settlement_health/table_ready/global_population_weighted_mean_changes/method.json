@@ -1,0 +1,24 @@
+{
+  "mask": "joint finite nonnegative CSDI across 5km baseline and both schemes at 1,3,7,10km, with positive original population; fixed settlement labels",
+  "sources": {
+    "baseline_5": "outputs/SEOA_paper_updated_5km_v2/03_SDI/global_CSDI_R05km.npy",
+    "shared_1": "outputs/SEOA_radius_settlement_health_v1/shared_1km/03_SDI/global_CSDI_R01km.npy",
+    "shared_3": "outputs/SEOA_radius_settlement_health_v1/shared_3km/03_SDI/global_CSDI_R03km.npy",
+    "shared_7": "outputs/SEOA_radius_settlement_health_v1/shared_7km/03_SDI/global_CSDI_R07km.npy",
+    "shared_10": "outputs/SEOA_radius_settlement_health_v1/shared_10km/03_SDI/global_CSDI_R10km.npy",
+    "independent_1": "outputs/SEOA_radius_settlement_health_v1/independent_1km/03_SDI/global_CSDI_R01km.npy",
+    "independent_3": "outputs/SEOA_radius_settlement_health_v1/independent_3km/03_SDI/global_CSDI_R03km.npy",
+    "independent_7": "outputs/SEOA_radius_settlement_health_v1/independent_7km/03_SDI/global_CSDI_R07km.npy",
+    "independent_10": "outputs/SEOA_radius_settlement_health_v1/independent_10km/03_SDI/global_CSDI_R10km.npy"
+  },
+  "population": [
+    3203575278.3753858,
+    1622617635.8909364,
+    3068418815.980433
+  ],
+  "cells": [
+    1621022,
+    3943078,
+    45131466
+  ]
+}

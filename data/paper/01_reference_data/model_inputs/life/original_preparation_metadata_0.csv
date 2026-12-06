@@ -1,0 +1,11 @@
+Section,Item,Value,N,Missing_Countries,Inputs,Sensitivity
+Matching,LifeExpectancy,0.9731182795698925,181,Central African Republic; Cook Islands; Macedonia; Niue; South Africa,,
+Matching,GDP,0.9516129032258065,177,Central African Republic; Cook Islands; Cuba; Eritrea; Niue; North Korea; South Africa; South Sudan; Yemen,,
+Matching,Nutrition,0.8333333333333334,155,Andorra; Bahamas; Bahrain; Bhutan; Brunei; Burundi; Cook Islands; Cuba; Equatorial Guinea; Eritrea; Faroe Islands; Isle Of Man; Japan; Laos; Lesotho; Liechtenstein; Macedonia; Maldives; Marshall Islands; Micronesia; Monaco; Nauru; Niue; North Korea; Palau; Qatar; Sao Tome And Principe; Singapore; Sudan; Tonga; Yemen,,
+Matching,Urbanization,0.989247311827957,184,Cook Islands; Niue,,
+Matching,Vehicle ownership,0.9247311827956989,172,Cook Islands; East Timor; Equatorial Guinea; Faroe Islands; Isle Of Man; Libya; Macedonia; Marshall Islands; Mauritius; New Caledonia; Niue; Palau; Sao Tome And Principe; South Sudan,,
+Matching,UHC,0.978494623655914,182,Faroe Islands; Isle Of Man; Liechtenstein; New Caledonia,,
+PCA,Development_PC1_Explained_Variance,0.8142178965755317,166,,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership,Nutrition and UHC are excluded from PC1 and tested separately
+PCA_Loading,Log_GDP,0.5983867908672065,166,,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership,Nutrition and UHC are excluded from PC1 and tested separately
+PCA_Loading,Urbanization_Rate,0.5442157054343508,166,,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership,Nutrition and UHC are excluded from PC1 and tested separately
+PCA_Loading,Log_Vehicle_Ownership,0.5880157433897822,166,,Log_GDP; Urbanization_Rate; Log_Vehicle_Ownership,Nutrition and UHC are excluded from PC1 and tested separately

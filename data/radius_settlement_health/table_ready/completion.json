@@ -1,0 +1,6 @@
+{
+  "successful": 148,
+  "failed": [],
+  "state": "outputs/SEOA_radius_settlement_health_v1/logs/state.json",
+  "scope": "national health models; settlement population statistics; no subnational health outcomes"
+}

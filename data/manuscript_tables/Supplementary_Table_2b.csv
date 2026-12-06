@@ -1,0 +1,11 @@
+Scheme,Radius (km),Mean change,Gini rank ρ,Mean country rank shift
+Shared,1,-0.225,0.949,11.806
+Shared,3,-0.060,0.993,4.301
+Shared,5,0.000,1.000,0.000
+Shared,7,0.035,0.995,3.161
+Shared,10,0.068,0.986,6.237
+Independent,1,0.000,0.949,11.806
+Independent,3,0.000,0.993,4.301
+Independent,5,0.000,1.000,0.000
+Independent,7,0.000,0.995,3.172
+Independent,10,0.000,0.986,6.215

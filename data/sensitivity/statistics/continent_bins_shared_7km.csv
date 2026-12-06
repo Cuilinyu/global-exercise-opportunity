@@ -1,0 +1,85 @@
+scheme,radius_m,continent,threshold_method,percentile_lower,percentile_upper,population,population_share
+shared,7000,Asia,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,Asia,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,Asia,exact_population_quantiles,25,50,2724934163.572646,0.5949524648811864
+shared,7000,Asia,exact_population_quantiles,50,75,1336901019.5278175,0.29189422904346846
+shared,7000,Asia,exact_population_quantiles,75,90,488116735.51853806,0.1065736775694288
+shared,7000,Asia,exact_population_quantiles,90,100,30135272.240561258,0.0065796285059162045
+shared,7000,Europe,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,Europe,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,Europe,exact_population_quantiles,25,50,35468540.7242711,0.042438672129627944
+shared,7000,Europe,exact_population_quantiles,50,75,114822535.99640325,0.13738698741866273
+shared,7000,Europe,exact_population_quantiles,75,90,269101476.93758065,0.32198418982424365
+shared,7000,Europe,exact_population_quantiles,90,100,416367354.5672724,0.49819015062746574
+shared,7000,Africa,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,Africa,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,Africa,exact_population_quantiles,25,50,1089714565.9106352,0.764856645960156
+shared,7000,Africa,exact_population_quantiles,50,75,273792310.52744573,0.19217130326665469
+shared,7000,Africa,exact_population_quantiles,75,90,53664901.26371117,0.03766670435578186
+shared,7000,Africa,exact_population_quantiles,90,100,7558688.675566124,0.005305346417407281
+shared,7000,South America,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,South America,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,South America,exact_population_quantiles,25,50,41757150.15741937,0.09748316313613033
+shared,7000,South America,exact_population_quantiles,50,75,155468505.04097694,0.36294530594892693
+shared,7000,South America,exact_population_quantiles,75,90,193552946.3796248,0.45185443394180425
+shared,7000,South America,exact_population_quantiles,90,100,37573831.95050119,0.08771709697313833
+shared,7000,Oceania,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,Oceania,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,Oceania,exact_population_quantiles,25,50,6155006.38787105,0.14143360264996244
+shared,7000,Oceania,exact_population_quantiles,50,75,5368358.443011127,0.12335751209090601
+shared,7000,Oceania,exact_population_quantiles,75,90,2245515.8739789487,0.051598874127955725
+shared,7000,Oceania,exact_population_quantiles,90,100,29749818.335169904,0.6836100111311758
+shared,7000,North America,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,North America,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,North America,exact_population_quantiles,25,50,54898570.301779374,0.09251305558519682
+shared,7000,North America,exact_population_quantiles,50,75,90115269.87447251,0.15185894505347206
+shared,7000,North America,exact_population_quantiles,75,90,179197840.9915959,0.301977624066932
+shared,7000,North America,exact_population_quantiles,90,100,269202620.7867815,0.4536503752943993
+shared,7000,Global,exact_population_quantiles,0,10,0.0,0.0
+shared,7000,Global,exact_population_quantiles,10,25,0.0,0.0
+shared,7000,Global,exact_population_quantiles,25,50,3952927997.0546227,0.49999955691893555
+shared,7000,Global,exact_population_quantiles,50,75,1976467999.4101272,0.25000028452475326
+shared,7000,Global,exact_population_quantiles,75,90,1185879416.9650297,0.1499999958217319
+shared,7000,Global,exact_population_quantiles,90,100,790587586.5558524,0.10000016273457929
+shared,7000,Asia,original_table1_histogram3000,0,10,1524701971.8200483,0.3328980231780025
+shared,7000,Asia,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,Asia,original_table1_histogram3000,25,50,1198035811.2450147,0.2615748917697279
+shared,7000,Asia,original_table1_histogram3000,50,75,1337959082.1048973,0.2921252426755197
+shared,7000,Asia,original_table1_histogram3000,75,90,489222613.5692681,0.10681513106248329
+shared,7000,Asia,original_table1_histogram3000,90,100,30167712.120362643,0.006586711314266655
+shared,7000,Europe,original_table1_histogram3000,0,10,21193532.323708203,0.025358397926392474
+shared,7000,Europe,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,Europe,original_table1_histogram3000,25,50,14214135.924229013,0.017007439318796988
+shared,7000,Europe,original_table1_histogram3000,50,75,114672708.0674667,0.13720771592279163
+shared,7000,Europe,original_table1_histogram3000,75,90,269173924.4555125,0.3220708744297368
+shared,7000,Europe,original_table1_histogram3000,90,100,416505607.4546119,0.49835557240228207
+shared,7000,Africa,original_table1_histogram3000,0,10,666282909.9548006,0.46765540969229136
+shared,7000,Africa,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,Africa,original_table1_histogram3000,25,50,422774650.1623633,0.2967400923469696
+shared,7000,Africa,original_table1_histogram3000,50,75,274348140.9812751,0.19256143351721325
+shared,7000,Africa,original_table1_histogram3000,75,90,53758441.495933615,0.03773235904235543
+shared,7000,Africa,original_table1_histogram3000,90,100,7566323.783002488,0.0053107054011704985
+shared,7000,South America,original_table1_histogram3000,0,10,24850506.624195885,0.05801416002120373
+shared,7000,South America,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,South America,original_table1_histogram3000,25,50,16867810.551567968,0.03937834649991477
+shared,7000,South America,original_table1_histogram3000,50,75,155185166.98770756,0.3622838458261575
+shared,7000,South America,original_table1_histogram3000,75,90,193824414.37796268,0.452488183109751
+shared,7000,South America,original_table1_histogram3000,90,100,37624534.98709101,0.08783546454297311
+shared,7000,Oceania,original_table1_histogram3000,0,10,2667471.0680274777,0.06129482560068674
+shared,7000,Oceania,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,Oceania,original_table1_histogram3000,25,50,3474185.3815650214,0.07983201378261011
+shared,7000,Oceania,original_table1_histogram3000,50,75,5380274.274230285,0.12363132154481894
+shared,7000,Oceania,original_table1_histogram3000,75,90,2244092.055209884,0.05156615672600037
+shared,7000,Oceania,original_table1_histogram3000,90,100,29752676.260998398,0.6836756823458838
+shared,7000,North America,original_table1_histogram3000,0,10,28043262.841848593,0.04725747719506885
+shared,7000,North America,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,North America,original_table1_histogram3000,25,50,26781836.64842221,0.04513176807536713
+shared,7000,North America,original_table1_histogram3000,50,75,89978881.35723998,0.15162910813046007
+shared,7000,North America,original_table1_histogram3000,75,90,179302876.6184898,0.3021546262499733
+shared,7000,North America,original_table1_histogram3000,90,100,269307444.48862875,0.4538270203491307
+shared,7000,Global,original_table1_histogram3000,0,10,2267739654.6326294,0.286842771578098
+shared,7000,Global,original_table1_histogram3000,10,25,0.0,0.0
+shared,7000,Global,original_table1_histogram3000,25,50,1682148429.9131622,0.2127722716566438
+shared,7000,Global,original_table1_histogram3000,50,75,1977524253.772817,0.2501338884542268
+shared,7000,Global,original_table1_histogram3000,75,90,1187526362.5723767,0.15020831534451426
+shared,7000,Global,original_table1_histogram3000,90,100,790924299.0946952,0.1000427529665171

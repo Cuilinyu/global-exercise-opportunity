@@ -1,0 +1,19 @@
+{
+  "country_id": "GRC",
+  "n_cells": 146985,
+  "classified_cells": 145549,
+  "missing_cells": 1436,
+  "population": 10352116.945304345,
+  "classified_population": 10252944.706000125,
+  "missing_population": 99172.23930421847,
+  "classification_coverage": 0.9904201005622136,
+  "n_units": 13,
+  "overlapping_units_conflicting_zones": 13,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

@@ -1,0 +1,19 @@
+{
+  "country_id": "VNM",
+  "n_cells": 308462,
+  "classified_cells": 307740,
+  "missing_cells": 722,
+  "population": 99133897.92937604,
+  "classified_population": 98991407.53311634,
+  "missing_population": 142490.39625970795,
+  "classification_coverage": 0.9985626470941231,
+  "n_units": 706,
+  "overlapping_units_conflicting_zones": 759,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

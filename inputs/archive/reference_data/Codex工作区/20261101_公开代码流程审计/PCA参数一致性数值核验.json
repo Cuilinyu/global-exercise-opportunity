@@ -1,0 +1,110 @@
+{
+  "development_pca_recomputed_from_saved_inputs": {
+    "CPHI": {
+      "N": 165,
+      "means": [
+        8.858466789671667,
+        61.0729696969697,
+        5.002957356494592
+      ],
+      "stds": [
+        1.4885117327758022,
+        22.59905056263238,
+        1.3577564684165242
+      ],
+      "loadings": [
+        0.5983849297862095,
+        0.5442314898516207,
+        0.588003028273357
+      ],
+      "explained_variance": 0.8141574358549142,
+      "max_score_difference_from_saved": 1.3322676295501878e-15
+    },
+    "Life": {
+      "N": 166,
+      "means": [
+        8.86215338113016,
+        61.09795180722892,
+        5.006104920245419
+      ],
+      "stds": [
+        1.4847768498346776,
+        22.53316344504364,
+        1.3542643283384526
+      ],
+      "loadings": [
+        0.598386790867206,
+        0.5442157054343506,
+        0.5880157433897824
+      ],
+      "explained_variance": 0.8142178965755315,
+      "max_score_difference_from_saved": 1.1102230246251565e-15
+    }
+  },
+  "SDI_downstream_parameters_and_formula_checks": [
+    {
+      "path": "D:\\科研小组\\服务器下载代码\\deviation_index_sum_1.py",
+      "weights": [
+        0.338806,
+        0.334024,
+        0.32717
+      ],
+      "means": [
+        -0.60080848,
+        -0.99159861,
+        -0.64490887
+      ],
+      "stds": [
+        1.11026585,
+        1.50467378,
+        1.34217942
+      ],
+      "epsilon": 0.0001,
+      "max_raw_index_difference": 0.0,
+      "all_constants_equal": true
+    },
+    {
+      "path": "D:\\科研小组\\代码\\画图\\deviation_index_sum_1.py",
+      "weights": [
+        0.338806,
+        0.334024,
+        0.32717
+      ],
+      "means": [
+        -0.60080848,
+        -0.99159861,
+        -0.64490887
+      ],
+      "stds": [
+        1.11026585,
+        1.50467378,
+        1.34217942
+      ],
+      "epsilon": 0.0001,
+      "max_raw_index_difference": 0.0,
+      "all_constants_equal": true
+    },
+    {
+      "path": "D:\\科研小组\\代码\\deviation_index_sum.txt",
+      "weights": [
+        0.338806,
+        0.334024,
+        0.32717
+      ],
+      "means": [
+        -0.60080848,
+        -0.99159861,
+        -0.64490887
+      ],
+      "stds": [
+        1.11026585,
+        1.50467378,
+        1.34217942
+      ],
+      "epsilon": 0.0001,
+      "max_raw_index_difference": 0.0,
+      "all_constants_equal": true
+    }
+  ],
+  "limits": "No saved spatial PCA parameter output/log or required original H/M/L/SDI input rasters found locally; cannot compare actual fitted spatial thresholds and moments against downstream values."
+}

@@ -1,0 +1,20 @@
+{
+  "H": {
+    "n_country_reference": 186,
+    "log1p_mean": 0.715642858119181,
+    "log1p_std_population": 0.6941794287567211,
+    "weighting": "equal country; before development-variable complete-case filtering"
+  },
+  "M": {
+    "n_country_reference": 186,
+    "log1p_mean": 0.997044475714392,
+    "log1p_std_population": 1.0962715914996715,
+    "weighting": "equal country; before development-variable complete-case filtering"
+  },
+  "L": {
+    "n_country_reference": 186,
+    "log1p_mean": 1.5518272393326773,
+    "log1p_std_population": 1.1376153981149095,
+    "weighting": "equal country; before development-variable complete-case filtering"
+  }
+}

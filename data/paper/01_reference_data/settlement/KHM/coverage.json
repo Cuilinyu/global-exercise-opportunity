@@ -1,0 +1,19 @@
+{
+  "country_id": "KHM",
+  "n_cells": 131055,
+  "classified_cells": 130909,
+  "missing_cells": 146,
+  "population": 17035751.788024455,
+  "classified_population": 17015012.514423355,
+  "missing_population": 20739.27360109587,
+  "classification_coverage": 0.9987826029717292,
+  "n_units": 198,
+  "overlapping_units_conflicting_zones": 40,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

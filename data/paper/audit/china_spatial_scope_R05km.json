@@ -1,0 +1,30 @@
+{
+  "status": "CHECKED_WITH_SCOPE_LIMITATIONS",
+  "actual_selected_CHN_population_inside_TWN_geometry": 23302815.571810313,
+  "actual_selected_cells_inside_TWN_geometry": 27604,
+  "source_worldpop_positive_cells_inside_TWN_geometry": 27701,
+  "source_worldpop_population_inside_TWN_geometry": 23326866.96221186,
+  "facility_centres": [
+    {
+      "intensity": "H",
+      "n_centres_inside_TWN": 7652,
+      "source": "inputs/raw/classification(no grass)/Asia(no grass)/China/High_Intensity_Sports.geojson"
+    },
+    {
+      "intensity": "M",
+      "n_centres_inside_TWN": 4419,
+      "source": "inputs/raw/classification(no grass)/Asia(no grass)/China/Medium_Intensity_Sports.geojson"
+    },
+    {
+      "intensity": "L",
+      "n_centres_inside_TWN": 12712,
+      "source": "inputs/raw/classification(no grass)/Asia(no grass)/China/Low_Intensity_Sports.geojson"
+    }
+  ],
+  "boundary_files_intersecting_TWN": [
+    "inputs/raw/data/city_boundary/Asia/China/Taiwan/Taiwan_boundaries.gpkg"
+  ],
+  "TWN_geometry_source": "inputs/raw/data/global_country_boundaries1.gpkg",
+  "development_health_scope": "Original national loaders use CHN/China labels and original sources/years. Labels alone do not prove subnational Taiwan inclusion; no population-difference inference or unapproved replacement performed.",
+  "all_scope_checks_are_direct_spatial_checks": true
+}

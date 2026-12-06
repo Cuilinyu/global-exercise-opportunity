@@ -1,0 +1,15 @@
+{
+  "year": 2022,
+  "threshold": 13845,
+  "counts": {
+    "N": 62,
+    "S": 124,
+    "Unclassified": 0
+  },
+  "unclassified": [],
+  "changed_known_groups": 24,
+  "method": "Unweighted country distributions of unchanged *_plot values; pooled-variance independent two-sided t-test; sample SD; pooled Cohen d; t-based 95% confidence interval",
+  "original_replacement": "completed; all three original files match verified new files by SHA256",
+  "supplementary_classification": "See supplementary_classification_sources.csv; Niue uses fiscal-year/FX estimate; North_Korea judgement-based, not observed GDP threshold",
+  "backup_before_supplement": "D:\\科研小组\\Codex工作区\\2026-10-30_GDP南北分组更新\\backup_before_supplement_20261030_192900"
+}

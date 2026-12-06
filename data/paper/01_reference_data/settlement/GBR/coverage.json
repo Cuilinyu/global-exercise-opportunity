@@ -1,0 +1,19 @@
+{
+  "country_id": "GBR",
+  "n_cells": 377882,
+  "classified_cells": 375618,
+  "missing_cells": 2264,
+  "population": 67749334.57123236,
+  "classified_population": 67527136.34456232,
+  "missing_population": 222198.22667003344,
+  "classification_coverage": 0.996720289164812,
+  "n_units": 218,
+  "overlapping_units_conflicting_zones": 545,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

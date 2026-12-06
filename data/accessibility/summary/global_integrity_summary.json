@@ -1,0 +1,9 @@
+{
+  "updated_utc": "2026-11-24T11:06:53.967707+00:00",
+  "total": 186,
+  "passed": 186,
+  "failed": 0,
+  "all_complete": true,
+  "failures": [],
+  "scope": "15 radius-intensity arrays and 15 Gini rows per country; source fingerprint, shapes, finite/nonnegative arrays, coordinates/pops, mean and recorded conservation assertions"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "SUCCESS",
+  "model": "5km CPHI CSEOA",
+  "matched": [
+    "N",
+    "R2",
+    "CV_R2",
+    "P_Exposure",
+    "EDF_Exposure"
+  ],
+  "frozen_samples": true
+}

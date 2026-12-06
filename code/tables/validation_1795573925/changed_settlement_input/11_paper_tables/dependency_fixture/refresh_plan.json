@@ -1,0 +1,21 @@
+{
+  "changed_inputs": [
+    "02_accessibility/settlement_accessibility_all_levels_R05km.csv"
+  ],
+  "affected_tables": [
+    "Table_1",
+    "Table_2"
+  ],
+  "numerically_affected_tables": [
+    "Table_1",
+    "Table_2"
+  ],
+  "metadata_only_tables": [],
+  "unchanged_tables": [
+    "Extended_Data_Table_2",
+    "Supplementary_Table_2",
+    "Supplementary_Table_3",
+    "Supplementary_Table_4"
+  ],
+  "research_recompute": false
+}

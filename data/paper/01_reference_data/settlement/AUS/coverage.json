@@ -1,0 +1,19 @@
+{
+  "country_id": "AUS",
+  "n_cells": 860955,
+  "classified_cells": 858585,
+  "missing_cells": 2370,
+  "population": 25945411.16471128,
+  "classified_population": 25793176.84625897,
+  "missing_population": 152234.31845230982,
+  "classification_coverage": 0.9941325147061317,
+  "n_units": 2443,
+  "overlapping_units_conflicting_zones": 398,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

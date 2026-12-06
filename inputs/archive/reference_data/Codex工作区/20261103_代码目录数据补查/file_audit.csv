@@ -1,0 +1,329 @@
+source,bytes,mtime,sha256,status,rows,columns,detail
+D:\科研小组\代码\accessibility_regression_cvd_GAM_plot.txt,39322,2026-06-16T21:04:42,6c7fd57e12700925eb74dd74aaf7d5add7bb19b0d8d835ea9a3b7f78e83c73cd,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Cardiovascular Death Rate vs Accessibility Correlation Analysis
+====="
+D:\科研小组\代码\accessibility_regression_cvd_GAM_plot_sum.txt,51814,2026-06-27T19:25:51,defdb50612fca31807bfa3c34aff1d69f199deebc075aff01207844cb9337930,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+CVD vs Accessibility (Composite + 3 individual accessibilities)
+====="
+D:\科研小组\代码\accessibility_regression_GAM_eco_FAO_vehicle_gini 1.txt,57074,2026-05-05T11:25:47,75d6cb38c2ad7af842334ab58ff1c07565cba7d36c8f84f071a990c395c31643,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Sports Accessib"
+D:\科研小组\代码\accessibility_regression_GAM_eco_FAO_vehicle_gini.txt,49735,2026-04-26T09:49:00,59c62363f351523a7fab6301e277ac792317635192224e2c8fca00899ad1bbe6,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Sports Accessib"
+D:\科研小组\代码\accessibility_regression_GAM_plot.txt,23324,2026-06-16T20:06:56,deb2301ddbcf1d706f79018d001b0a32b6a778bac926d1f76ef83427d4fe84c1,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Sports Accessib"
+D:\科研小组\代码\accessibility_regression_GAM_plot1.txt,26067,2026-06-17T08:02:27,7652a87240154ef8bf9ba585066ec9a33ede5a5d0ecbb7f292d1c1c5d6c25ef1,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Sports Accessib"
+D:\科研小组\代码\accessibility_regression_GAM_plot_sum.txt,32042,2026-06-18T20:42:44,f232f575fb9833da4d7e8017e14283433b79869c80a4ff13f43910e3f3ed6c5b,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Global Composite Sports Accessibility — Driving Factors GAM
+========="
+D:\科研小组\代码\accessibility_regression_life_expectancy_GAM_plot.txt,37790,2026-06-16T15:16:38,ae8243c5dc75bd79d4ccdeb605abacc1b172355fc2dc444394f35dc280339274,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Life Expectancy vs Accessibility Correlation Analysis
+==============="
+D:\科研小组\代码\accessibility_regression_life_expectancy_GAM_plot_check.txt,0,2026-06-17T18:58:02,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,EMPTY,,,
+D:\科研小组\代码\accessibility_regression_life_expectancy_GAM_plot_sum.txt,53958,2026-06-27T19:44:19,587f365bb77ff736ee01cbaf5621cfaac54bf8ec5e53e4893ccb242cc2187d22,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Life Expectancy vs Accessibility (Scheme B only)
+===================="
+D:\科研小组\代码\accessibility_regression_life_expectancy_GAM_plot_sum1.txt,52957,2026-07-06T19:39:59,25d86702dd12f6f2f92b0bcc5cda22b39f9ee324ff9d2397fe2de539b77656ed,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Life Expectancy vs Accessibility (Scheme B only)
+===================="
+D:\科研小组\代码\accessibility_regression_life_expectancy_GAM_plot_sum2.txt,106761,2026-07-22T17:04:54,c21c5ec0a03d2475e606367b629f53f754f43c4736597972e183f388148292c9,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Life Expectancy vs Accessibility (Scheme B only)
+===================="
+D:\科研小组\代码\accessibility_regression_obesity_eco_global.py.txt,44191,2026-05-05T18:58:26,92c3e830594b42a3128b927e39522a04fd563dc39f364809ae7faf56a3bfd1a8,CODE_TEXT,,,"# ==============================================================================
+# 超级增强版GAM分析 - 适配CSV格式基尼系数
+# =========="
+D:\科研小组\代码\accessibility_regression_obesity_GAM_plot.txt,29438,2026-05-23T21:28:06,0b02686423c4681c8846ef2f7c8856b2c05dc39d10d08facfb5306f5b4771890,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Obesity vs. Acc"
+D:\科研小组\代码\accessibility_regression_obesity_GAM_plot_sum.txt,53169,2026-06-27T20:01:49,6c53bfe1649c2e2731934ea1dee1c5ff920ac2e3f7fc5245809c7a8ab5633e92,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Obesity vs Accessibility
+========================
+按用户最新要求改写：
+
+1. 输出风格"
+D:\科研小组\代码\accessibility_regression_obesity_GAM_plot_sum1.txt,54107,2026-07-06T16:28:23,d0bca7719198b782ad88fcdfe9f2df730463af16110db5c35306479d85ea4dad,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+Obesity vs Accessibility
+========================
+按用户最新要求改写：
+
+1. 输出风格"
+D:\科研小组\代码\accessibility_regression_obesity_GAM_plot_sum2.txt,55951,2026-07-22T17:51:45,bb9f7085286bb952cdad0f9c81e4a75562ad66278ef4b11093502de9f16dfe38,CODE_TEXT,,,"""""""
+Obesity vs Accessibility — simplified CVD-style version with two GDP groups
+========================================"
+D:\科研小组\代码\accessibility_regression_obesity_global_pca.txt,31207,2026-05-16T20:30:40,5f3f8b051200268a526843db6906fe6fa175f638da4345ac44979d036abcc013,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Obesity Driving"
+D:\科研小组\代码\accessibility_regression_obesity_global_pca（no gini）.txt,27887,2026-05-16T20:59:19,b100a265bb07ce7b503ffb4cb90210766bd8bb78dc2a30db10f8e90446d4d5ed,CODE_TEXT,,,"# ==============================================================================
+# Nonlinear Analysis of Obesity Driving"
+D:\科研小组\代码\deviation_index_picture_A_picture (2).txt,30413,2026-06-14T14:52:23,e041f79655bcc58f34df52bccd7a91943aeb7d7a08eedce5b34357981d3fdc2f,CODE_TEXT,,,"import numpy as np
+import pandas as pd
+import rasterio
+import matplotlib.pyplot as plt
+import geopandas as gpd
+
+from pat"
+D:\科研小组\代码\deviation_index_picture_A_picture - 副本.txt,16325,2026-06-14T16:56:20,d366aa16c9b8f2c6d9f1db43e62c376e294f5eb5eeac26c6daed4f0370b0d5fb,CODE_TEXT,,,"import numpy as np
+import rasterio
+from rasterio.windows import from_bounds, Window
+from pathlib import Path
+from scipy."
+D:\科研小组\代码\deviation_index_picture_A_picture.txt,14126,2026-06-14T12:15:02,249703f4f571f863ae47547ced7cd4a606bd108df30dde278d34fa670ae7e6e6,CODE_TEXT,,,"import numpy as np
+import rasterio
+import matplotlib.pyplot as plt
+import geopandas as gpd
+from pathlib import Path
+from"
+D:\科研小组\代码\deviation_index_picture_C_picture.txt,10801,2026-06-23T16:40:23,0109967343c115187ea9f4a36d0df23af9e4d95d3c92394a60b9e383bd3e87a0,CODE_TEXT,,,"import numpy as np
+import rasterio
+from rasterio.windows import from_bounds
+import geopandas as gpd
+from pathlib import "
+D:\科研小组\代码\deviation_index_picture_D_picture.txt,14963,2026-07-08T19:43:53,4d9e8d503167a7394dc75c2a8a7c142c578131cc5ab6cd53ab4c7d5e6d360332,CODE_TEXT,,,"import os
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+# ===================================="
+D:\科研小组\代码\deviation_index_sum.txt,24773,2026-07-09T21:03:21,2f107e4217ee1820a938b76943262c3853eea0407a4cae244d78bc9992e90812,CODE_TEXT,,,"import numpy as np
+import rasterio
+from rasterio.windows import from_bounds
+import geopandas as gpd
+from pathlib import "
+D:\科研小组\代码\Diagnostic_Merge.txt,8389,2026-05-16T17:01:51,4289a40fae3b0c1a2e2e81856ef3d9467588e348c0edc11e69f2a8f33b060b2b,CODE_TEXT,,,"import os
+import numpy as np
+import rasterio
+from rasterio.merge import merge
+from rasterio.enums import Resampling
+impo"
+D:\科研小组\代码\gini picture.txt,20018,2026-07-08T17:58:30,7a9d3558a4c040f9a28b3ba891d6f3223fe2493506bef14449001f74f7a7b013,CODE_TEXT,,,"# -*- coding: utf-8 -*-
+
+import warnings
+warnings.filterwarnings(""ignore"")
+
+from pathlib import Path
+import numpy as np
+"
+D:\科研小组\代码\intensity_xuanran.txt,8444,2026-07-09T20:25:32,465937df3225a80649e2668ab953f44ee42604a2a5595d2af95184597c775bb8,CODE_TEXT,,,"import numpy as np
+import rasterio
+from rasterio.enums import Resampling
+import geopandas as gpd
+from pathlib import Pat"
+D:\科研小组\代码\intensity_xuanran_raincloud.txt,6051,2026-07-08T18:02:13,34f6208a6db75b38c393a6afacd4e27e0f475a968ee53725e88de0563a126030,CODE_TEXT,,,"import os
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+# ===================================="
+D:\科研小组\代码\intensity_xuanran_sum.txt,23035,2026-09-17T14:38:04,7cf1093ec5d38afcdbe062d7c40c997204029685f0c302d025ca6437d9d75c27,CODE_TEXT,,,"import numpy as np
+import rasterio
+from rasterio.enums import Resampling
+from rasterio.windows import Window
+import geop"
+D:\科研小组\代码\life_expectancy_accessibility_3_5_development_pc1.txt,40306,2026-06-17T19:05:28,c9d245f32ca3ed71449c038fc9d5779e40c23f0437b24e3c1fbf7ea2de3885e3,CODE_TEXT,,,"#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+""""""
+3.5 运动可达性与预期寿命：Development-PC1 调整分析
+================================="
+D:\科研小组\代码\mosaic_global_gray_1km.txt,26675,2026-05-18T17:02:31,957ad97a569c9a428159aeead67c34b49a98e13359901fc3fb13440a021b9eab,CODE_TEXT,,,"#!/usr/bin/env python3
+""""""
+Mosaic global grayscale accessibility rasters to a 1km grid (EPSG:4326),
+export colorized pro"
+D:\科研小组\代码\multi_accessibility5.txt,27112,2026-06-06T17:20:10,cc58069cc0f51a0551d4b45d39563ac4cd69d4cb836ff04dfffb4d54293aaeba,CODE_TEXT,,,"import os
+import re
+import time
+import csv
+import glob
+import argparse
+import builtins
+import numpy as np
+import pandas "
+D:\科研小组\代码\multi_accessibility_GEE.py.txt,39247,2026-04-29T21:27:44,51929241a18441ce1affee4ed47c002900f3eb96bb7aa92ae2edc986331b2ea8,CODE_TEXT,,,"import os
+import re
+import time
+import csv
+import glob
+import argparse
+import builtins
+import numpy as np
+import pandas "
+D:\科研小组\代码\plot_global_accessibility_mosaic_copy_1.txt,10943,2026-07-08T18:21:17,e85d8ad688112b5dad3e0b3d4e2983908801bf4e13f9f64776fe3ffd5cf17cd4,CODE_TEXT,,,"#!/usr/bin/env python3
+""""""绘制全球国家可达性标签图，并在图例中显示颜色对应标签。""""""
+
+from __future__ import annotations
+
+import unicodedata
+from pa"
+D:\科研小组\代码\plot_global_accessibility_mosaic_copy_2.txt,8415,2026-07-08T18:21:46,0fe1b265bf62ddb3d751155f50c5bb170ceaeec65ed93ceccad8c220a7441501,CODE_TEXT,,,"#!/usr/bin/env python3
+""""""绘制全球国家可达性标签图（椭球投影版本）""""""
+
+from __future__ import annotations
+
+import unicodedata
+from pathlib i"
+D:\科研小组\代码\RGB_mix.txt,17394,2026-06-11T13:54:59,0e4e0a025ec698b003c3575bfcefc89fc99e97829995f68f84084ee2c11dae9c,CODE_TEXT,,,"import numpy as np
+import rasterio
+import matplotlib.pyplot as plt
+import geopandas as gpd
+from pathlib import Path
+from"
+D:\科研小组\代码\RGB_mix1.txt,8842,2026-04-24T21:44:52,83413d6c176e570483be70155ec6e48bddff8e1528d727aac5ed23c0d7de3172,CODE_TEXT,,,"import numpy as np
+import rasterio
+import matplotlib.pyplot as plt
+import geopandas as gpd
+from pathlib import Path
+from"
+D:\科研小组\代码\sports_ratio_map.txt,9073,2026-09-16T18:28:24,b333bb2215ced13010b6d0cad0840c13a5241a55a5f05fe8c52d577376d647ad,CODE_TEXT,,,"import os
+from pathlib import Path
+import geopandas as gpd
+import pandas as pd
+import matplotlib.pyplot as plt
+from matp"
+D:\科研小组\代码\tmp_code_new.txt,27977,2026-04-24T09:40:50,5a4a974b7f26ad59b082203580ed42c21f147e25c368352e6e5a36a9c0fe1593,CODE_TEXT,,,"#!/usr/bin/env python3
+""""""
+Mosaic global grayscale accessibility rasters to a 1km x 1km grid,
+and export a colorized pro"
+D:\科研小组\代码\urbanrural_accessibility.txt,10148,2026-05-05T16:55:31,5f57e1aefae349c09dcd8486ece144862068317fec425fe19ef244e6713b169c,CODE_TEXT,,,"import os
+os.environ['VSI_CACHE'] = 'TRUE'
+os.environ['VSI_CACHE_SIZE'] = '1000000000'
+os.environ['GDAL_DISABLE_READDIR_"
+D:\科研小组\代码\urbanrural_accessibility_map_global.txt,7383,2026-06-06T17:18:21,3b0e77d1bd117851b1c2bd3fd6350e54a5a67fd01a4faa721ac5828539ceef12,CODE_TEXT,,,"import os
+import numpy as np
+import rasterio
+import geopandas as gpd
+from rasterio.merge import merge
+from rasterio.enum"
+D:\科研小组\代码\urbanrural_accessibility_regression_GAM.txt,22778,2026-04-26T11:00:00,d3c998a39ab13a4db927f24556379aabf5eaf77188c7eb9c2f9bb2d17168e786,CODE_TEXT,,,"import os
+import re
+import io
+import contextlib
+import glob
+from difflib import SequenceMatcher
+import numpy as np
+impor"
+D:\科研小组\代码\urbanrural_analysis_map.txt,7383,2026-05-18T17:16:33,3b0e77d1bd117851b1c2bd3fd6350e54a5a67fd01a4faa721ac5828539ceef12,CODE_TEXT,,,"import os
+import numpy as np
+import rasterio
+import geopandas as gpd
+from rasterio.merge import merge
+from rasterio.enum"
+D:\科研小组\代码\urban_accessibility_new.txt,10662,2026-05-05T17:00:31,39ae97ced642dc232c2919dc16f55ee1218e7cd98030b1613e580b19092f053d,CODE_TEXT,,,"import os
+os.environ['VSI_CACHE'] = 'TRUE'
+os.environ['VSI_CACHE_SIZE'] = '1000000000'
+os.environ['GDAL_DISABLE_READDIR_"
+D:\科研小组\代码\weight_comfirm.txt,32668,2026-06-20T18:56:24,a8f4f5295256e7d781b0cdee67f20de30b2ad463a0ec405c94487317cc8cff10,CODE_TEXT,,,"from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import rasterio
+from rasterio.enums import Resampling
+f"
+D:\科研小组\代码\xuanran.txt,15783,2026-05-05T16:18:56,9146c743509146b4a07bc83ff0d7fd5250947c7ed262bc752bf104b49eadfad1,CODE_TEXT,,,"import numpy as np
+import rasterio
+import matplotlib.pyplot as plt
+import matplotlib.gridspec as gridspec
+import geopand"
+D:\科研小组\代码\新建 文本文档 (2).txt,0,2026-07-06T20:24:45,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,EMPTY,,,
+D:\科研小组\代码\sdi_horizontal_final\plotted_data_Composite.csv,5883,2026-09-22T18:44:07,31a7c1aa4e4da247766dbc579567144ed46da2ed3ea0bff09bd9f8870bf4f8bf,READABLE,21,20,
+D:\科研小组\代码\sdi_horizontal_final\README.md,1245,2026-09-22T18:45:38,b172457349f3ebda9ed3e8e3aa3c08178c7b5bb6cf7640208971bb3db7a8262e,TEXT,,,"# 横版最终包：取消独立均值数值列
+
+固定四色：#C6C6FF、#EBBCDA、#FFD17D、#FF9898。
+
+- A_clean：无纹理，只保留均值点与刻度（标准推荐）。
+- B_light_texture：稀疏浅纹理，同布局。
+- "
+D:\科研小组\代码\sdi_horizontal_final\validation.json,2786,2026-09-22T18:44:07,a03c122cdfa1919442ebfa86ea25a58f76041c7f3e0bc61e815abd51dd0039d7,READABLE,,,
+D:\科研小组\代码\sdi_horizontal_final\导师汇报_排版依据.md,6322,2026-09-22T18:45:38,fe4297f11ee322b96a3f6a5ae9d243cd4822c9dfb51655bfe56e387ecc29bd9c,TEXT,,,"# 横向 SDI 分布图：修改说明与论文参考
+
+## 向导师汇报的简要说明
+
+保留原函数的“左侧横向 100% 堆叠条、右侧人口加权均值”结构。固定使用 #C6C6FF、#EBBCDA、#FFD17D、#FF9898，按 SDI 区间从低到"
+D:\科研小组\代码\sdi_publication_figures\plotted_data_Composite.csv,3515,2026-09-22T17:51:28,1315fbb989d23edea3041f4b296bc4c3b6f8856ffc70f57e2bd066afe3daf73a,READABLE,21,12,
+D:\科研小组\代码\sdi_publication_figures\README.md,3745,2026-09-22T17:53:15,2a96c4da05cfdc547994ce5c00eb0b8a828eb62f6bf0d3d75a84d7ab94fc911b,TEXT,,,"# SDI 单图重绘
+
+推荐：SDI_Composite_map_echo.svg / .pdf。备用：SDI_Composite_ordered_purple.svg / .pdf。
+图件实际尺寸 90 × 64 mm；PNG 为 600"
+D:\科研小组\代码\sdi_publication_figures\validation.json,1041,2026-09-22T17:51:28,47e6e6212905ac5fc2fdc2de2bd2940c2bb32d104de9e751253c0143cabe8fe8,READABLE,,,
+D:\科研小组\代码\sdi_horizontal_final\sdi_horizontal_nature\plotted_data_Composite.csv,5883,2026-09-27T14:45:16,2ec185a46e61d945604486cfb77cdb5eb5567ec5200dff2c356ae99e2d54273f,READABLE,21,20,
+D:\科研小组\代码\sdi_horizontal_final\sdi_horizontal_schemeA\plotted_data_Composite.csv,5883,2026-09-23T15:53:21,31a7c1aa4e4da247766dbc579567144ed46da2ed3ea0bff09bd9f8870bf4f8bf,READABLE,21,20,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\README.txt,1188,2026-09-29T15:56:38,11ed4f39a6445ad65b60c1eba19ea3173810ccce51a649713e3b5fc9dfdc93b0,TEXT,,,"GAM trend diagnostics output
+
+HEALTH folder: Results 3.4
+- health_model_summary.csv: N, R2, CV_R2, EDF, AIC/GCV
+- health"
+D:\科研小组\代码\画图\统一画图\SEOA_highest_share_inset\data.csv,95,2026-09-28T20:47:19,0f6d67455f2cfbd711049f0466069f405bdcbe23cb14dd06260ff8e9c0fcb5c2,READABLE,3,3,
+D:\科研小组\代码\画图\统一画图\accessibility_16plots_GAM\tables\Analysis_Summary_16plots.csv,4955,2026-10-23T13:21:43,60ffddbf398ba8393cf6e7de5a62df6b92a926bca078e9c78f61fe54da6c87fb,READABLE,16,15,
+D:\科研小组\代码\画图\统一画图\accessibility_16plots_GAM\tables\Country_Matching_Summary.csv,503,2026-10-23T13:21:43,fa3b7c98c9b404e27fdedb0edc4ea224805aa19148eaff713711fc840c98821d,READABLE,3,5,
+D:\科研小组\代码\画图\统一画图\accessibility_16plots_GAM\tables\GAM_Term_Statistics_16plots.csv,6441,2026-10-23T13:21:43,05d6dff8cd29d9b493293069f2c69cf5064fa03a336d0e8c41aed98320721dd5,READABLE,48,6,
+D:\科研小组\代码\画图\统一画图\accessibility_16plots_GAM\tables\Model_Data_16plots.csv,432594,2026-10-23T13:21:43,955540a2dd480dc5848dfbe52a9a4b281efc602f45d75a690f22742b84cd29f5,READABLE,1328,21,
+D:\科研小组\代码\画图\统一画图\accessibility_16plots_GAM\tables\Variable_Contribution_16plots.csv,15242,2026-10-23T13:21:43,8954dad0df0d8a4fd385f5907200dad9166a051c0d3f66ffc74094b29e5c03a9,READABLE,48,16,
+D:\科研小组\代码\画图\统一画图\CPHI_distance_GAM\tables\CPHI_Distance_GAM_Summary.csv,4030,2026-10-23T12:57:50,a6c687e16f2cac690c34f5f41c5bea0d6bbd8854f0d04ab13e12283e5a409031,READABLE,16,14,
+D:\科研小组\代码\画图\统一画图\CPHI_distance_GAM\tables\CPHI_Distance_Model_Data.csv,31769,2026-10-23T12:57:50,27746a94c9d374d31896205d4ea24023f5995e1732c966aacef34a991394df64,READABLE,186,15,
+D:\科研小组\代码\画图\统一画图\CPHI_distance_GAM\tables\Development_PC1_Loadings.csv,171,2026-10-23T14:14:49,d982a7cda29c94a1e77b516fbac7dd98669addbddd9590a4e2a16b0f5ae750f6,READABLE,4,2,
+D:\科研小组\代码\画图\统一画图\CPHI_distance_GAM\tables\Matching_Summary.csv,702,2026-10-23T14:14:49,24819b88e30e1beb82c36c87ba31825542750381a7812f3d032d1d61b8805f09,READABLE,4,5,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_country_model_data.csv,717455,2026-09-29T15:56:38,27fec8e708e01c70aa3d7ecdcee5df50314e109bbbdd225ef7f0f15416c1b400,READABLE,1992,25,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_curve_grid_and_derivatives.csv,943029,2026-09-29T15:56:38,28bb8359f483def606b164fe760e51fabb9e17a17519f5d5d144287f0b01b328,READABLE,3612,15,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_distribution_summary.csv,12583,2026-09-29T15:56:38,452fde1d800e250d1b047960b40132b3fd472438f49bccb5622d21b024a588f5,READABLE,53,15,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_histogram_bins.csv,126265,2026-09-29T15:56:38,1ab25cc7ce675b6ea965ef109542b589366b9d43390a508b5cf8cfa75c06bd9b,READABLE,1015,9,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_model_summary.csv,3566,2026-09-29T15:56:38,e5990f908351fabfdabafd54890529a12f37ca1bd5d05cebedd11d78d0c87aed,READABLE,12,19,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_significant_trend_intervals.csv,1573,2026-09-29T15:56:38,7a054d9140db37f5575e2f69f3b7e39dae93c0826db0d23ec05976fe0b408a1f,READABLE,12,9,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\development\development_turning_points.csv,1044,2026-09-29T15:56:38,1f99c3c22f56391016c4573c44dd4067bb87a7b30a63434dad7f11ec1a35e8c7,READABLE,6,9,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_country_model_data.csv,1123269,2026-09-29T15:55:45,f44b21ad756f625e0e18f08d0c23247e733b825a4f9d66a9ebe2ac39453a2c5c,READABLE,2596,56,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_curve_grid_and_derivatives.csv,1278942,2026-09-29T15:55:45,071cb35393875a1e4de122fdd8dd270ab2f55ccd185b16cee758299e0cf2a79b,READABLE,4816,15,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_distribution_summary.csv,15175,2026-09-29T15:55:45,97b49110cfd244da1f7ea4d37b309e5a5e282336ec7b2886ddc98713468f3e3f,READABLE,64,15,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_histogram_bins.csv,141350,2026-09-29T15:55:45,88095317cf8faa26bec9448a2d23d2f0a3f8d996fcdd1bb55d28f037613e8dda,READABLE,1120,9,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_model_summary.csv,5264,2026-09-29T15:55:45,8a501c83e6ab814922289e538edb4d150744736899875b2e3497a8b3ebbec8e9,READABLE,16,19,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_significant_trend_intervals.csv,3323,2026-09-29T15:55:45,3f929486d935c6933b4fb219bcc0be1aaab639f4a8dd2712682ed41a5b4b65f7,READABLE,22,9,
+D:\科研小组\代码\画图\统一画图\gam_trend_diagnostics\health\health_turning_points.csv,1892,2026-09-29T15:55:45,bf923f2528a1941750cc2b140bbf732ca34953ff6200f2cce4b86a9ed2b1a571,READABLE,11,9,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Analysis_Summary.csv,4510,2026-10-23T12:51:09,253f92f90ee2f69cdf05a0b7148bc7303da6845958c58555bd7a1222ea3dc354,READABLE,31,16,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Collinearity_Pairwise_Table.csv,1588,2026-10-23T12:51:09,40b1e155167e887da52bd5f029eb8d90d9823db0bd3e4611816770159d1f7873,READABLE,12,7,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Collinearity_VIF_Table.csv,1182,2026-10-23T12:51:09,f578434d9ce613dda1fc1ac5078a6c4f6c73ee83db742aba12fe47a8b33b4e94,READABLE,12,6,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Country_Residuals.csv,247122,2026-10-23T12:51:09,8d22b45835b603307b29b07ca8f9f297af7860c380c0377162d9fc07ec24d314,READABLE,1328,13,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Development_PC1_Input_Diagnostics.csv,2718,2026-10-23T12:51:09,313011d9a934ace917cac09049b03c2da6bbf2195c8aa0b15465e035d1a8f695,READABLE,12,13,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\GAM_Term_Diagnostics.csv,7572,2026-10-23T12:51:09,174bf739c2d26fcc66a036bd09c9489f31edeca6eebf7980baa83373cc8ca05b,READABLE,32,11,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Hierarchical_Partitioning_Results.csv,8287,2026-10-23T12:51:09,a33c1bdf277d2c6d43b2bdda22888fe99eba50a6cdac9c5a7827e40c3daa5373,READABLE,32,14,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Model_Comparison_Table.csv,24480,2026-10-23T12:51:09,addd1ced8ce9bd8ce2ac930e259cba49f1bb831b63938ccd254584c9f150b2e3,READABLE,112,14,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Model_Data_With_Adjusted_Accessibility.csv,74666,2026-10-23T12:51:09,45a7bff9de6f5fde9d3aa47a61b3ed819ebd3049e8c5a42fb5c95bfc912368a6,READABLE,186,31,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Predictor_Set_Comparison_Table.csv,1728,2026-10-23T12:51:09,5cc36dacfc1c9401405e7ee6054072d49343ddcc2bbacaddc41d2d40d2b0a411,READABLE,6,15,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Regional_FE_Robustness_Table.csv,7904,2026-10-23T12:51:09,7cf2cf863f5105ef9ef17687be4bf5465cb271cd846fea7f18c7d0e32f6d1c2e,READABLE,16,23,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\Residual_Diagnostics.csv,7460,2026-10-23T12:51:09,e33aae7389eaaed9c1d19bb5da749a6b3af7f8cf2e8b6c3039e55587ea063dca,READABLE,16,15,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\UHC_Sensitivity_Hierarchical_Partitioning.csv,12700,2026-10-23T12:51:09,d2688f86cab196cb24f84f18849003af7a4f3c35971c872b484c591db42eb263,READABLE,48,11,
+D:\科研小组\代码\画图\统一画图\life_expectancy_unified_PC1_sensitivity\tables\UHC_Sensitivity_Table.csv,11486,2026-10-23T12:51:09,caa9536e812a476b787a88f5b35c70f46c1eb41b4483ba4239253fcb0a735bfd,READABLE,16,32,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Analysis_Summary.csv,4629,2026-10-23T12:40:06,7f0dc15d4f64b74dbb0ba06d6e274f1caeb0d60a666e16dd7531327e6527a295,READABLE,27,16,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Collinearity_Check.csv,1520,2026-10-23T12:40:06,91d7c388ddf9f9b8ac53584f0d1cb35e9d8c89c1c7869753c78a500121d205e1,READABLE,12,10,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Country_Residuals.csv,295904,2026-10-23T12:40:06,8666441c9bbd758092e4329a84eb69ecd3ade2ff2a75e48e3c6e6105832c4a5c,READABLE,1312,16,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Derivative_Test_Table.csv,3489,2026-10-23T12:40:06,2340bfe2e58af3183a7a666691dfc7f430faf65ade0351031148acf676a7a2ad,READABLE,16,16,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Development_PC1_Loadings.csv,213,2026-10-23T12:40:06,2b8acc01b2b072da89471bc980d3b49a58faca85404dcc63280eb9e3d8ecb4d4,READABLE,3,3,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Figure_Summary.csv,2780,2026-10-23T12:40:06,6f0fde6b0a988264c457aea90b501db88b08621db1657877e92a5e64784339ec,READABLE,17,11,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\GAM_Term_Diagnostics.csv,5816,2026-10-23T12:40:06,d3e50700cfcfd0f889ae1fe73dcd6e3f19753cfaec12f8682b46946f90f400de,READABLE,32,13,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Independent_Contribution_Table.csv,6951,2026-10-23T12:40:06,af686784867c111941badeb16f794643e62fc48b1a7cad9bf30dfeba3625e9ff,READABLE,32,12,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Model_Comparison_Table.csv,20993,2026-10-23T12:40:06,67eb318a6ebe15fc53224b0facb7781372d9c5c58a9e31fc3ab245d7e9155d82,READABLE,96,14,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Model_Data.csv,29112,2026-10-23T12:40:06,e2a4a8a1a5f6b64c670c3ae6f021278a73a484044bb2865e34d20de463b71d75,READABLE,164,16,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Regional_FE_Robustness_Table.csv,9145,2026-10-23T12:40:06,74a92ba334a06411051545853c7624f0ebaf0c3f3444a3c85a4cba3e350ebb33,READABLE,16,28,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Residual_Diagnostics.csv,7568,2026-10-23T12:40:06,7122d85501ff697b7640188779685b55bd73413adbbb19485cdb5ccc3cceffa4,READABLE,16,15,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Turning_Point_Bootstrap_Table.csv,2417,2026-10-23T12:40:06,2c33635844181092987c71e60c5b490546d9410b1038b3875a1fefd78ffb6209,READABLE,16,14,
+D:\科研小组\代码\画图\统一画图\obesity_unified_PC1_nutrition_sensitivity\tables\Turning_Point_Table.csv,5060,2026-10-23T12:40:06,83cedfbac4d4b9b60d5c0176a7761b40b6cec8a2fb951c3072e13bd3b53b7f7f,READABLE,16,21,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Continent_FE_Robustness_Table.csv,1528,2026-10-23T12:27:43,612d0c27ed5f6aa6df2ac6491bcf7a9378524c381e24c95d5e93bd5d5e5d0ca6,READABLE,4,18,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Country_Residuals.csv,94378,2026-10-23T12:27:43,e8f6286f54b1fe6c0aab7f8817065c02a5b54a2c51c2b0085c668a2e26b12cc3,READABLE,624,11,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Development_PC1_Loadings.csv,438,2026-10-23T12:27:43,171c961d9c826c6354f1bd5c4c59f4fd0d7a2e045fee3907f03e26f5b6e2d2cc,READABLE,4,5,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Figure_Summary.csv,3746,2026-10-23T12:27:43,1fd8fa5b0eaac17601f1af5f3448802d65c831946eeb65825bce49c7111f8dde,READABLE,8,24,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Matching_Summary.csv,927,2026-10-23T12:27:43,ba94e3756a39f8e7c57c23f84966be5d888b5866c28964d264bea26e4bcac6dd,READABLE,4,6,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Model_Comparison_Table.csv,1895,2026-10-23T12:27:43,da3ddda4e2bddf5e196d97ec169a2ff8a94652dda30c862380b4266a5b8c4142,READABLE,8,14,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Model_Data.csv,45369,2026-10-23T12:27:43,77f4212a463cb87a9f2e88ac8cee45d3b485843e0bd94e5a22580c47f3e72af2,READABLE,186,22,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Residual_Diagnostics.csv,1982,2026-10-23T12:27:43,d1485592af09a5095e64e839022b2aec462db7a91a37cbc327bf03b116f676c2,READABLE,4,13,
+D:\科研小组\代码\画图\统一画图\physical_inactivity_accessibility_PC1\tables\Smooth_Term_Diagnostics.csv,2818,2026-10-23T12:27:43,3d766c6243a9c73b61b376cda5d8a9b715e82ccc491a22927b088e3f00d4134b,READABLE,16,11,

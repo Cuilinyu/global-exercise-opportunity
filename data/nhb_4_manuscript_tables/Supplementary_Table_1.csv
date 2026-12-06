@@ -1,0 +1,14 @@
+Dataset,Role,Year,Data type / units,Source
+OpenStreetMap,Sports-facility supply and tag classification,2022,OSM key/value tags; facility polygons in processing code,Geofabrik
+WorldPop,Population demand,2022,Population raster,WorldPop
+GAUL,Country boundary and spatial aggregation,2024,Vector country boundaries; gaul0_name field,FAO GAUL
+NPP–VIIRS / LongNTL,Settlement-class stratification,2022,Night-time-light raster; LongNTL_2022.tif,Harvard Dataverse
+Adult Compendium of Physical Activities,Activity intensity / MET reference,2024,MET values and activity-intensity categories,Adult Compendium
+GDP per capita,Development covariate,2022,Current US$ per person,World Bank WDI
+Urban population share,Development covariate,2022,% of total population,World Bank WDI
+Motor vehicle ownership,Development covariate,Country-specific,"Motor vehicles per 1,000 people",Countryeconomy
+Insufficient physical activity,Health outcome; CPHI component,2021,"Age-standardized adult prevalence (18+ years; both sexes), %",WHO GHO
+Adult obesity,Health outcome; CPHI component,2022; 2021,"Age-standardized adult prevalence (BMI ≥30 kg/m²; both sexes), %",WHO GHO
+Life expectancy at birth,Health outcome; CPHI component,2022; 2021,"Total population, years; SP.DYN.LE00.IN",World Bank WDI
+Composite population health index (CPHI),Composite health outcome,2021,Distance-to-ideal index derived from the three health indicators; 0–100,This study
+Prevalence of undernourishment,Obesity sensitivity covariate,2022,"Population share, %; 2021–2023 three-year average",FAOSTAT

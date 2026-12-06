@@ -1,0 +1,19 @@
+{
+  "country_id": "YEM",
+  "n_cells": 86191,
+  "classified_cells": 86050,
+  "missing_cells": 141,
+  "population": 37586505.83673018,
+  "classified_population": 37507150.993846685,
+  "missing_population": 79354.8428834983,
+  "classification_coverage": 0.9978887411554508,
+  "n_units": 333,
+  "overlapping_units_conflicting_zones": 30,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}
