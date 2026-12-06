@@ -8,6 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = {'accessibility': 'accessibility/run.py', 'cseoa': 'cseoa/pipeline.py',
           'paper': 'paper/run_pipeline.py', 'figures': 'figures/run_figures.py',
+          'supplementary-table-2b': 'radius_settlement_health/export_table_2b.py',
           'development-pc1-health': 'paper/development_pc1_health.py',
           'radius-settlement-health': 'radius_settlement_health/run_extension.py',
           'radius-csdi-common-support': 'radius_settlement_health/common_csdi.py',
