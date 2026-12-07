@@ -4,7 +4,9 @@ Code, small tables and derived GeoTIFF data for the updated 5-km global sports-f
 
 ## NHB 4.0 update
 
-This branch includes the final NHB 4.0 table snapshots, primary health FDR, Development-PC1 model data, the 186-country Fig. 2e configuration and the later radius extension. See [the NHB 4.0 update](docs/NHB_4_UPDATE.md).
+This branch includes the final NHB 4.0 table snapshots, primary health FDR, Development-PC1 model data, the 186-country Fig. 2e configuration and the later radius extension. See [the NHB 4.0 update](docs/NHB_4_UPDATE.md) and [the 5-km result provenance](docs/METHOD_AND_DATA_STATUS.md#accessibility-and-gini-provenance).
+
+The saved national runs used preclassified `classification(no grass)` facility layers. The 137-tag dictionary reflects a separate extraction standard described in the manuscript. The full extraction history of the saved layers remains unverified. This release supports checks of saved results and selected downstream stages. A complete raw-OSM reconstruction requires the original inputs and classification provenance.
 
 ## Contents
 
@@ -36,6 +38,7 @@ python tools/validate_package.py
 python tools/configure.py --seed-results
 python tools/run_stage.py accessibility validate
 python tools/run_stage.py cseoa validate
+python tools/verify_nhb_gini.py
 python tools/export_sensitivity_table.py
 ```
 
@@ -65,13 +68,12 @@ The registry is the authoritative map of the actual input filenames. Preserve it
 
 ## GeoTIFF data and Git LFS
 
-The updated distribution includes eight existing global 5-km indicator GeoTIFFs under `data/rasters`. The four SDI/CSDI files are unchanged copies; the four SEOA/CSEOA files are lossless selections of existing 5-km indicator bands. No resampling or indicator recalculation was performed. The archive contains the raster bytes; a Git clone retrieves them through Git LFS. Install Git LFS **before** staging files:
+The updated distribution includes eight existing global 5-km indicator GeoTIFFs under `data/rasters`. The four SDI/CSDI files are unchanged copies; the four SEOA/CSEOA files are lossless selections of existing 5-km indicator bands. No resampling or indicator recalculation was performed. Git stores pointers to the GeoTIFFs. In a fresh checkout with Git LFS installed, retrieve and verify the payloads with:
 
 ```bash
 git lfs install
-git add .gitattributes .gitignore
-git add data/rasters
-git add .
+git lfs pull
+python tools/validate_package.py --hash
 ```
 
 Do not upload these large rasters through a normal non-LFS Git commit. `.gitattributes` tracks TIFF files through LFS, and `.gitignore` explicitly permits the packaged raster directory. Account storage and transfer allowances must accommodate the data. Raw providers' spatial datasets and native NPY/NPZ arrays remain external.
@@ -119,6 +121,6 @@ See `metadata/validation_report.json` for the checks actually performed. Syntax,
 
 ## Reuse
 
-See [LICENSE_NOTES.md](LICENSE_NOTES.md). Packaging does not assign a new licence to the authors' code or to third-party inputs. Preserve WorldPop, OSM/Geofabrik, GAUL, night-light and health/economic source attribution. A source DOI, final citation and author/contact information should be added when established. No Git remote is configured and this directory has not been uploaded automatically.
+See [LICENSE_NOTES.md](LICENSE_NOTES.md). Packaging does not assign a new licence to the authors' code or to third-party inputs. Preserve WorldPop, OSM/Geofabrik, GAUL, night-light and health/economic source attribution. A source DOI, final citation and author/contact information should be added when established.
 
 

@@ -108,7 +108,11 @@ def validate():
  d=haversine_distances(f,x)*6371000
  for k,r in enumerate(RAD):
   w=np.exp(-.5*(d/r)**2)*(d<=r);den=w@p;ref=np.divide(a,den,out=np.zeros_like(a),where=den>0)@w;np.testing.assert_allclose(out[k],ref,rtol=1e-12,atol=1e-12);np.testing.assert_allclose(out[k]@p,s[k])
- assert abs(gini(np.array([0.,1.]),np.ones(2))[0]-.5)<1e-12
+ np.testing.assert_allclose(gini(np.array([0.,1.]),np.ones(2))[0],.5,atol=1e-12)
+ np.testing.assert_allclose(gini(np.array([2.,2.]),np.ones(2))[0],0.,atol=1e-12)
+ values=np.array([3.,0.,3.,7.]);weights=np.array([1.,4.,2.,9.])
+ differences=np.abs(values[:,None]-values[None,:]);pairwise=(weights@differences@weights)/(2*weights.sum()*(values@weights))
+ np.testing.assert_allclose(gini(values,weights)[0],pairwise,rtol=0,atol=1e-12)
  print('Synthetic dense-reference and Gini tests PASS')
 def worker(r):
  imports(); i=r['country_id']; dest=O/'results'/i;dest.mkdir(parents=True,exist_ok=True); cache=O/'cache'/i;cache.mkdir(parents=True,exist_ok=True)
