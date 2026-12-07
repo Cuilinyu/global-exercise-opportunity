@@ -1,5 +1,7 @@
 # Global exercise opportunity and health
 
+> **NHB 4.0 manuscript:** Start with the [NHB 4.0 reproducibility branch](https://github.com/Cuilinyu/global-exercise-opportunity/tree/nhb-reproducibility-update). It identifies the server calculation used for the manuscript's 5-km results, the saved national Gini coefficients and their PCA weights, and the facility input used for those runs. This branch preserves the earlier collection and its [known implementation issues](code/KNOWN_ISSUES.md). See the [NHB 4.0 provenance notes](https://github.com/Cuilinyu/global-exercise-opportunity/blob/nhb-reproducibility-update/docs/METHOD_AND_DATA_STATUS.md#accessibility-and-gini-provenance) for the current analysis and its scope.
+
 This repository is an independent copy of [the original repository](https://github.com/asnoer-bot/global-exercise-opportunity), based on revision `f7d8ee6`. Subsequent changes are maintained separately.
 
 Code and data for geospatial and country-level analyses of sports-facility accessibility, spatial inequality, development context and health associations.
