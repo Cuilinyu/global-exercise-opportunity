@@ -1,0 +1,9 @@
+{
+  "status": "SUCCESS",
+  "version": "fault_isolation_fixture",
+  "source_files": [
+    "06_country_configuration/representative_country_candidates_R05km.csv"
+  ],
+  "cells": 24,
+  "payload_sha256": "acf5f3fd87c2cb272525388ec2619f60b2ca50841da4df23ad9e3496c4f844d9"
+}

@@ -1,0 +1,19 @@
+{
+  "country_id": "PER",
+  "n_cells": 435097,
+  "classified_cells": 434808,
+  "missing_cells": 289,
+  "population": 33244190.1630273,
+  "classified_population": 33184760.734735124,
+  "missing_population": 59429.428292181285,
+  "classification_coverage": 0.9982123364112424,
+  "n_units": 197,
+  "overlapping_units_conflicting_zones": 42,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

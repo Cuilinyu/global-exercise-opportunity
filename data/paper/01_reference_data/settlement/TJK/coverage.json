@@ -1,0 +1,19 @@
+{
+  "country_id": "TJK",
+  "n_cells": 44296,
+  "classified_cells": 44226,
+  "missing_cells": 70,
+  "population": 10061749.253533974,
+  "classified_population": 10053041.187911138,
+  "missing_population": 8708.065622836853,
+  "classification_coverage": 0.9991345376034114,
+  "n_units": 65,
+  "overlapping_units_conflicting_zones": 48,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

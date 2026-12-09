@@ -1,0 +1,10 @@
+{
+  "peak_rss_gib": 0.20506668090820312,
+  "peak_project_rss_gib": 0.20506668090820312,
+  "minimum_available_gib": 463.12100982666016,
+  "elapsed_seconds": 25.96765160560608,
+  "single_process": true,
+  "threads_per_library": 1,
+  "GPU": false,
+  "guard_errors": {}
+}

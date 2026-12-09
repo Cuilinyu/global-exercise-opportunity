@@ -1,0 +1,19 @@
+{
+  "country_id": "MEX",
+  "n_cells": 1073061,
+  "classified_cells": 1072165,
+  "missing_cells": 896,
+  "population": 127954044.21030918,
+  "classified_population": 127872786.0381752,
+  "missing_population": 81258.17213397834,
+  "classification_coverage": 0.9993649425257679,
+  "n_units": 2463,
+  "overlapping_units_conflicting_zones": 1250,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

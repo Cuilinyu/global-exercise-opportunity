@@ -1,0 +1,19 @@
+{
+  "country_id": "BEL",
+  "n_cells": 52392,
+  "classified_cells": 52373,
+  "missing_cells": 19,
+  "population": 11585005.264413735,
+  "classified_population": 11582987.077361083,
+  "missing_population": 2018.1870526521154,
+  "classification_coverage": 0.9998257931691363,
+  "n_units": 11,
+  "overlapping_units_conflicting_zones": 83,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

@@ -1,0 +1,14 @@
+{
+  "UHC_sensitivity": {
+    "status": "SUCCESS",
+    "seconds": 5.56138014793396
+  },
+  "obesity_turning_point_bootstrap": {
+    "status": "SUCCESS",
+    "seconds": 18.36581063270569
+  },
+  "Gini_scope_evidence": {
+    "status": "SUCCESS",
+    "seconds": 0.6760611534118652
+  }
+}

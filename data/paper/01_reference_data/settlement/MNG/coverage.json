@@ -1,0 +1,19 @@
+{
+  "country_id": "MNG",
+  "n_cells": 41310,
+  "classified_cells": 41303,
+  "missing_cells": 7,
+  "population": 3362434.998935298,
+  "classified_population": 3362389.5436599357,
+  "missing_population": 45.455275362357824,
+  "classification_coverage": 0.9999864814411649,
+  "n_units": 337,
+  "overlapping_units_conflicting_zones": 16,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

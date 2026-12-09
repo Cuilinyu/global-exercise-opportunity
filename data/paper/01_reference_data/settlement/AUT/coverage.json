@@ -1,0 +1,19 @@
+{
+  "country_id": "AUT",
+  "n_cells": 115983,
+  "classified_cells": 115971,
+  "missing_cells": 12,
+  "population": 8993251.001487855,
+  "classified_population": 8992556.619140536,
+  "missing_population": 694.3823473192751,
+  "classification_coverage": 0.9999227885058246,
+  "n_units": 34,
+  "overlapping_units_conflicting_zones": 54,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

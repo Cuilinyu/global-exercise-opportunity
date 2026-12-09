@@ -1,0 +1,19 @@
+{
+  "country_id": "BWA",
+  "n_cells": 127666,
+  "classified_cells": 127596,
+  "missing_cells": 70,
+  "population": 2417059.932094247,
+  "classified_population": 2414552.6466363827,
+  "missing_population": 2507.285457864469,
+  "classification_coverage": 0.998962671374188,
+  "n_units": 28,
+  "overlapping_units_conflicting_zones": 11,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

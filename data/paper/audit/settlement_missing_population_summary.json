@@ -1,0 +1,923 @@
+{
+  "population_missing": 11032472.288402231,
+  "population_total": 7905862999.9858675,
+  "missing_fraction": 0.0013954798215478758,
+  "countries_with_missing": [
+    {
+      "country_id": "AFG",
+      "missing_cells": 12,
+      "missing_population": 457.6239059567452
+    },
+    {
+      "country_id": "ALB",
+      "missing_cells": 50,
+      "missing_population": 6194.168513156474
+    },
+    {
+      "country_id": "DZA",
+      "missing_cells": 189,
+      "missing_population": 85599.52290594962
+    },
+    {
+      "country_id": "AGO",
+      "missing_cells": 192,
+      "missing_population": 71202.54671429282
+    },
+    {
+      "country_id": "ARG",
+      "missing_cells": 363,
+      "missing_population": 20269.604950346224
+    },
+    {
+      "country_id": "ARM",
+      "missing_cells": 4,
+      "missing_population": 88.64770299196243
+    },
+    {
+      "country_id": "AUS",
+      "missing_cells": 2370,
+      "missing_population": 152234.31845230982
+    },
+    {
+      "country_id": "AUT",
+      "missing_cells": 12,
+      "missing_population": 694.3823473192751
+    },
+    {
+      "country_id": "AZE",
+      "missing_cells": 20,
+      "missing_population": 1412.5113339498746
+    },
+    {
+      "country_id": "BHS",
+      "missing_cells": 336,
+      "missing_population": 7335.020165323435
+    },
+    {
+      "country_id": "BHR",
+      "missing_cells": 19,
+      "missing_population": 25052.443106438965
+    },
+    {
+      "country_id": "BGD",
+      "missing_cells": 370,
+      "missing_population": 143483.7813811859
+    },
+    {
+      "country_id": "BLR",
+      "missing_cells": 12,
+      "missing_population": 43.138574749292864
+    },
+    {
+      "country_id": "BEL",
+      "missing_cells": 19,
+      "missing_population": 2018.1870526521157
+    },
+    {
+      "country_id": "BLZ",
+      "missing_cells": 62,
+      "missing_population": 6712.41126211736
+    },
+    {
+      "country_id": "BEN",
+      "missing_cells": 83,
+      "missing_population": 9199.253310203563
+    },
+    {
+      "country_id": "BTN",
+      "missing_cells": 11,
+      "missing_population": 1412.135092616144
+    },
+    {
+      "country_id": "BOL",
+      "missing_cells": 42,
+      "missing_population": 4510.384633907562
+    },
+    {
+      "country_id": "BIH",
+      "missing_cells": 15,
+      "missing_population": 235.2696154317904
+    },
+    {
+      "country_id": "BWA",
+      "missing_cells": 70,
+      "missing_population": 2507.285457864469
+    },
+    {
+      "country_id": "BRA",
+      "missing_cells": 905,
+      "missing_population": 220133.20142623695
+    },
+    {
+      "country_id": "BRN",
+      "missing_cells": 21,
+      "missing_population": 2578.641388654709
+    },
+    {
+      "country_id": "BGR",
+      "missing_cells": 42,
+      "missing_population": 3344.9696510073263
+    },
+    {
+      "country_id": "BFA",
+      "missing_cells": 50,
+      "missing_population": 1336.1806021420623
+    },
+    {
+      "country_id": "BDI",
+      "missing_cells": 5,
+      "missing_population": 262.8130526542664
+    },
+    {
+      "country_id": "KHM",
+      "missing_cells": 146,
+      "missing_population": 20739.27360109587
+    },
+    {
+      "country_id": "CMR",
+      "missing_cells": 66,
+      "missing_population": 7357.244528989967
+    },
+    {
+      "country_id": "CAN",
+      "missing_cells": 2131,
+      "missing_population": 48002.97674320548
+    },
+    {
+      "country_id": "CPV",
+      "missing_cells": 58,
+      "missing_population": 9953.72808066279
+    },
+    {
+      "country_id": "CAF",
+      "missing_cells": 42,
+      "missing_population": 784.4824351823464
+    },
+    {
+      "country_id": "TCD",
+      "missing_cells": 92,
+      "missing_population": 12099.204516353666
+    },
+    {
+      "country_id": "CHL",
+      "missing_cells": 1266,
+      "missing_population": 48447.57126424227
+    },
+    {
+      "country_id": "CHN",
+      "missing_cells": 2014,
+      "missing_population": 1569423.0211736625
+    },
+    {
+      "country_id": "COL",
+      "missing_cells": 180,
+      "missing_population": 31576.746084932973
+    },
+    {
+      "country_id": "COM",
+      "missing_cells": 37,
+      "missing_population": 20823.52801924944
+    },
+    {
+      "country_id": "COG",
+      "missing_cells": 63,
+      "missing_population": 3442.2376086419617
+    },
+    {
+      "country_id": "COD",
+      "missing_cells": 162,
+      "missing_population": 17116.301700508673
+    },
+    {
+      "country_id": "COK",
+      "missing_cells": 3,
+      "missing_population": 30.7488207668066
+    },
+    {
+      "country_id": "CRI",
+      "missing_cells": 135,
+      "missing_population": 8895.947887018705
+    },
+    {
+      "country_id": "HRV",
+      "missing_cells": 639,
+      "missing_population": 30576.244816003014
+    },
+    {
+      "country_id": "CUB",
+      "missing_cells": 302,
+      "missing_population": 10739.637762457916
+    },
+    {
+      "country_id": "CYP",
+      "missing_cells": 101,
+      "missing_population": 12397.728765663964
+    },
+    {
+      "country_id": "CZE",
+      "missing_cells": 24,
+      "missing_population": 233.8725598892792
+    },
+    {
+      "country_id": "DNK",
+      "missing_cells": 872,
+      "missing_population": 33050.40649121396
+    },
+    {
+      "country_id": "DJI",
+      "missing_cells": 20,
+      "missing_population": 26094.23124413748
+    },
+    {
+      "country_id": "DOM",
+      "missing_cells": 144,
+      "missing_population": 33108.45505422416
+    },
+    {
+      "country_id": "TLS",
+      "missing_cells": 79,
+      "missing_population": 7932.573651776185
+    },
+    {
+      "country_id": "ECU",
+      "missing_cells": 175,
+      "missing_population": 23075.87273956072
+    },
+    {
+      "country_id": "EGY",
+      "missing_cells": 247,
+      "missing_population": 125432.06624109876
+    },
+    {
+      "country_id": "SLV",
+      "missing_cells": 96,
+      "missing_population": 14090.547890432195
+    },
+    {
+      "country_id": "GNQ",
+      "missing_cells": 34,
+      "missing_population": 21508.12092104554
+    },
+    {
+      "country_id": "ERI",
+      "missing_cells": 76,
+      "missing_population": 37831.889411561206
+    },
+    {
+      "country_id": "EST",
+      "missing_cells": 371,
+      "missing_population": 5786.521557286681
+    },
+    {
+      "country_id": "ETH",
+      "missing_cells": 84,
+      "missing_population": 4888.95365570531
+    },
+    {
+      "country_id": "FRO",
+      "missing_cells": 37,
+      "missing_population": 648.8934887076414
+    },
+    {
+      "country_id": "FJI",
+      "missing_cells": 386,
+      "missing_population": 24632.51963104162
+    },
+    {
+      "country_id": "FIN",
+      "missing_cells": 1103,
+      "missing_population": 19529.23352082124
+    },
+    {
+      "country_id": "FRA",
+      "missing_cells": 1065,
+      "missing_population": 116128.0571880224
+    },
+    {
+      "country_id": "GAB",
+      "missing_cells": 68,
+      "missing_population": 16915.34112681433
+    },
+    {
+      "country_id": "GMB",
+      "missing_cells": 40,
+      "missing_population": 8160.213269457259
+    },
+    {
+      "country_id": "GEO",
+      "missing_cells": 60,
+      "missing_population": 12288.850307867158
+    },
+    {
+      "country_id": "DEU",
+      "missing_cells": 463,
+      "missing_population": 30876.668315770487
+    },
+    {
+      "country_id": "GHA",
+      "missing_cells": 151,
+      "missing_population": 45672.22712088073
+    },
+    {
+      "country_id": "GRC",
+      "missing_cells": 1436,
+      "missing_population": 99172.23930421848
+    },
+    {
+      "country_id": "GTM",
+      "missing_cells": 57,
+      "missing_population": 4369.172531248252
+    },
+    {
+      "country_id": "GIN",
+      "missing_cells": 106,
+      "missing_population": 12541.72829756318
+    },
+    {
+      "country_id": "GNB",
+      "missing_cells": 88,
+      "missing_population": 7156.057039402824
+    },
+    {
+      "country_id": "GUY",
+      "missing_cells": 42,
+      "missing_population": 7528.925620991245
+    },
+    {
+      "country_id": "HTI",
+      "missing_cells": 193,
+      "missing_population": 63503.74804932429
+    },
+    {
+      "country_id": "HND",
+      "missing_cells": 178,
+      "missing_population": 18167.333874589334
+    },
+    {
+      "country_id": "HUN",
+      "missing_cells": 24,
+      "missing_population": 587.2504720110666
+    },
+    {
+      "country_id": "ISL",
+      "missing_cells": 463,
+      "missing_population": 13304.344578806968
+    },
+    {
+      "country_id": "IND",
+      "missing_cells": 1081,
+      "missing_population": 393119.8238412184
+    },
+    {
+      "country_id": "IDN",
+      "missing_cells": 6177,
+      "missing_population": 990619.7481711232
+    },
+    {
+      "country_id": "IRN",
+      "missing_cells": 214,
+      "missing_population": 28740.28297515231
+    },
+    {
+      "country_id": "IRQ",
+      "missing_cells": 43,
+      "missing_population": 2087.061997177442
+    },
+    {
+      "country_id": "IRL",
+      "missing_cells": 791,
+      "missing_population": 21931.389044125102
+    },
+    {
+      "country_id": "IMN",
+      "missing_cells": 18,
+      "missing_population": 715.547729015462
+    },
+    {
+      "country_id": "ISR",
+      "missing_cells": 61,
+      "missing_population": 43214.28541704292
+    },
+    {
+      "country_id": "ITA",
+      "missing_cells": 1026,
+      "missing_population": 203591.17349558923
+    },
+    {
+      "country_id": "CIV",
+      "missing_cells": 102,
+      "missing_population": 12475.687462111317
+    },
+    {
+      "country_id": "JAM",
+      "missing_cells": 54,
+      "missing_population": 10231.396094883616
+    },
+    {
+      "country_id": "JPN",
+      "missing_cells": 2372,
+      "missing_population": 314143.96850286605
+    },
+    {
+      "country_id": "JOR",
+      "missing_cells": 20,
+      "missing_population": 834.1898753643036
+    },
+    {
+      "country_id": "KAZ",
+      "missing_cells": 49,
+      "missing_population": 1706.1261308474518
+    },
+    {
+      "country_id": "KEN",
+      "missing_cells": 195,
+      "missing_population": 41679.77596514719
+    },
+    {
+      "country_id": "KWT",
+      "missing_cells": 28,
+      "missing_population": 19249.85483114794
+    },
+    {
+      "country_id": "KGZ",
+      "missing_cells": 88,
+      "missing_population": 10912.769798518637
+    },
+    {
+      "country_id": "LAO",
+      "missing_cells": 68,
+      "missing_population": 2202.2754174024385
+    },
+    {
+      "country_id": "LVA",
+      "missing_cells": 105,
+      "missing_population": 1032.568820952068
+    },
+    {
+      "country_id": "LBN",
+      "missing_cells": 40,
+      "missing_population": 40931.265414441004
+    },
+    {
+      "country_id": "LSO",
+      "missing_cells": 7,
+      "missing_population": 1184.7263727195073
+    },
+    {
+      "country_id": "LBR",
+      "missing_cells": 102,
+      "missing_population": 34293.51755285713
+    },
+    {
+      "country_id": "LBY",
+      "missing_cells": 134,
+      "missing_population": 10171.64900533614
+    },
+    {
+      "country_id": "LIE",
+      "missing_cells": 4,
+      "missing_population": 414.4553535580635
+    },
+    {
+      "country_id": "LTU",
+      "missing_cells": 51,
+      "missing_population": 1430.1513934732577
+    },
+    {
+      "country_id": "LUX",
+      "missing_cells": 18,
+      "missing_population": 2963.9973566375625
+    },
+    {
+      "country_id": "MKD",
+      "missing_cells": 20,
+      "missing_population": 172.49152432693532
+    },
+    {
+      "country_id": "MDG",
+      "missing_cells": 536,
+      "missing_population": 63820.41538376328
+    },
+    {
+      "country_id": "MWI",
+      "missing_cells": 77,
+      "missing_population": 14065.33761344106
+    },
+    {
+      "country_id": "MYS",
+      "missing_cells": 620,
+      "missing_population": 84101.81043795738
+    },
+    {
+      "country_id": "MDV",
+      "missing_cells": 181,
+      "missing_population": 113279.32064169287
+    },
+    {
+      "country_id": "MLI",
+      "missing_cells": 111,
+      "missing_population": 2231.9366052360906
+    },
+    {
+      "country_id": "MLT",
+      "missing_cells": 28,
+      "missing_population": 9533.115865707396
+    },
+    {
+      "country_id": "MHL",
+      "missing_cells": 56,
+      "missing_population": 4038.032901444397
+    },
+    {
+      "country_id": "MRT",
+      "missing_cells": 59,
+      "missing_population": 4068.798479837709
+    },
+    {
+      "country_id": "MUS",
+      "missing_cells": 37,
+      "missing_population": 4865.861392306187
+    },
+    {
+      "country_id": "MEX",
+      "missing_cells": 896,
+      "missing_population": 81258.17213397834
+    },
+    {
+      "country_id": "FSM",
+      "missing_cells": 35,
+      "missing_population": 5065.017721196033
+    },
+    {
+      "country_id": "MDA",
+      "missing_cells": 5,
+      "missing_population": 317.98434271664786
+    },
+    {
+      "country_id": "MNG",
+      "missing_cells": 7,
+      "missing_population": 45.455275362357824
+    },
+    {
+      "country_id": "MNE",
+      "missing_cells": 38,
+      "missing_population": 5309.997934639473
+    },
+    {
+      "country_id": "MAR",
+      "missing_cells": 175,
+      "missing_population": 71045.4101085561
+    },
+    {
+      "country_id": "MOZ",
+      "missing_cells": 423,
+      "missing_population": 43022.48644959355
+    },
+    {
+      "country_id": "MMR",
+      "missing_cells": 717,
+      "missing_population": 170879.92896782412
+    },
+    {
+      "country_id": "NAM",
+      "missing_cells": 96,
+      "missing_population": 4730.262690604017
+    },
+    {
+      "country_id": "NRU",
+      "missing_cells": 2,
+      "missing_population": 228.44933414459229
+    },
+    {
+      "country_id": "NPL",
+      "missing_cells": 125,
+      "missing_population": 70564.89434343595
+    },
+    {
+      "country_id": "NLD",
+      "missing_cells": 243,
+      "missing_population": 36384.42565887304
+    },
+    {
+      "country_id": "NCL",
+      "missing_cells": 99,
+      "missing_population": 6369.9502175007465
+    },
+    {
+      "country_id": "NZL",
+      "missing_cells": 614,
+      "missing_population": 35454.57235131611
+    },
+    {
+      "country_id": "NIC",
+      "missing_cells": 169,
+      "missing_population": 6147.554499805972
+    },
+    {
+      "country_id": "NER",
+      "missing_cells": 77,
+      "missing_population": 5053.324137698878
+    },
+    {
+      "country_id": "NGA",
+      "missing_cells": 262,
+      "missing_population": 51046.17826088847
+    },
+    {
+      "country_id": "PRK",
+      "missing_cells": 241,
+      "missing_population": 29409.390416752336
+    },
+    {
+      "country_id": "NOR",
+      "missing_cells": 3150,
+      "missing_population": 67952.58274337027
+    },
+    {
+      "country_id": "OMN",
+      "missing_cells": 201,
+      "missing_population": 38423.4822756424
+    },
+    {
+      "country_id": "PAK",
+      "missing_cells": 252,
+      "missing_population": 53936.81938394319
+    },
+    {
+      "country_id": "PLW",
+      "missing_cells": 8,
+      "missing_population": 122.15162026882172
+    },
+    {
+      "country_id": "PAN",
+      "missing_cells": 358,
+      "missing_population": 25156.76146385169
+    },
+    {
+      "country_id": "PNG",
+      "missing_cells": 1053,
+      "missing_population": 124771.9508687306
+    },
+    {
+      "country_id": "PRY",
+      "missing_cells": 82,
+      "missing_population": 6311.3460881571855
+    },
+    {
+      "country_id": "PER",
+      "missing_cells": 289,
+      "missing_population": 59429.428292181285
+    },
+    {
+      "country_id": "PHL",
+      "missing_cells": 2657,
+      "missing_population": 1342231.6128084026
+    },
+    {
+      "country_id": "POL",
+      "missing_cells": 170,
+      "missing_population": 9032.753079204876
+    },
+    {
+      "country_id": "PRT",
+      "missing_cells": 255,
+      "missing_population": 23637.728007167345
+    },
+    {
+      "country_id": "QAT",
+      "missing_cells": 63,
+      "missing_population": 920.5165237530224
+    },
+    {
+      "country_id": "ROU",
+      "missing_cells": 79,
+      "missing_population": 3135.577865675132
+    },
+    {
+      "country_id": "RUS",
+      "missing_cells": 1018,
+      "missing_population": 79449.4074326513
+    },
+    {
+      "country_id": "RWA",
+      "missing_cells": 16,
+      "missing_population": 2561.667104244232
+    },
+    {
+      "country_id": "WSM",
+      "missing_cells": 39,
+      "missing_population": 5197.105257928406
+    },
+    {
+      "country_id": "STP",
+      "missing_cells": 19,
+      "missing_population": 2203.8855447769165
+    },
+    {
+      "country_id": "SAU",
+      "missing_cells": 343,
+      "missing_population": 62974.82940983618
+    },
+    {
+      "country_id": "SEN",
+      "missing_cells": 127,
+      "missing_population": 64485.91077056655
+    },
+    {
+      "country_id": "SRB",
+      "missing_cells": 63,
+      "missing_population": 522.8909835953668
+    },
+    {
+      "country_id": "SYC",
+      "missing_cells": 38,
+      "missing_population": 4157.469295218587
+    },
+    {
+      "country_id": "SLE",
+      "missing_cells": 134,
+      "missing_population": 20211.22799220209
+    },
+    {
+      "country_id": "SGP",
+      "missing_cells": 14,
+      "missing_population": 5599.503419651184
+    },
+    {
+      "country_id": "SVK",
+      "missing_cells": 44,
+      "missing_population": 1060.856011524801
+    },
+    {
+      "country_id": "SVN",
+      "missing_cells": 69,
+      "missing_population": 8516.117163221772
+    },
+    {
+      "country_id": "SLB",
+      "missing_cells": 547,
+      "missing_population": 39800.37951169371
+    },
+    {
+      "country_id": "SOM",
+      "missing_cells": 174,
+      "missing_population": 29018.063263013784
+    },
+    {
+      "country_id": "ZAF",
+      "missing_cells": 431,
+      "missing_population": 51294.47325255965
+    },
+    {
+      "country_id": "KOR",
+      "missing_cells": 865,
+      "missing_population": 107686.01483151093
+    },
+    {
+      "country_id": "SSD",
+      "missing_cells": 66,
+      "missing_population": 5589.968365973647
+    },
+    {
+      "country_id": "ESP",
+      "missing_cells": 765,
+      "missing_population": 279150.61563947296
+    },
+    {
+      "country_id": "LKA",
+      "missing_cells": 230,
+      "missing_population": 96952.726594667
+    },
+    {
+      "country_id": "SDN",
+      "missing_cells": 62,
+      "missing_population": 3253.906203004041
+    },
+    {
+      "country_id": "SUR",
+      "missing_cells": 14,
+      "missing_population": 508.4926466237016
+    },
+    {
+      "country_id": "SWE",
+      "missing_cells": 1381,
+      "missing_population": 51142.53062221942
+    },
+    {
+      "country_id": "CHE",
+      "missing_cells": 13,
+      "missing_population": 763.8794209188782
+    },
+    {
+      "country_id": "SYR",
+      "missing_cells": 61,
+      "missing_population": 72292.0496150557
+    },
+    {
+      "country_id": "TJK",
+      "missing_cells": 70,
+      "missing_population": 8708.065622836853
+    },
+    {
+      "country_id": "TZA",
+      "missing_cells": 366,
+      "missing_population": 56852.15476479301
+    },
+    {
+      "country_id": "THA",
+      "missing_cells": 621,
+      "missing_population": 91405.10604651974
+    },
+    {
+      "country_id": "TGO",
+      "missing_cells": 57,
+      "missing_population": 7839.8161870274735
+    },
+    {
+      "country_id": "TON",
+      "missing_cells": 51,
+      "missing_population": 4321.782106781378
+    },
+    {
+      "country_id": "TUN",
+      "missing_cells": 201,
+      "missing_population": 41733.50186924667
+    },
+    {
+      "country_id": "TUR",
+      "missing_cells": 884,
+      "missing_population": 341369.7492502862
+    },
+    {
+      "country_id": "TKM",
+      "missing_cells": 56,
+      "missing_population": 1608.0377973954955
+    },
+    {
+      "country_id": "UGA",
+      "missing_cells": 73,
+      "missing_population": 17664.41491830536
+    },
+    {
+      "country_id": "UKR",
+      "missing_cells": 450,
+      "missing_population": 34612.15759483762
+    },
+    {
+      "country_id": "ARE",
+      "missing_cells": 228,
+      "missing_population": 69110.05814287838
+    },
+    {
+      "country_id": "GBR",
+      "missing_cells": 2264,
+      "missing_population": 222198.22667003344
+    },
+    {
+      "country_id": "URY",
+      "missing_cells": 113,
+      "missing_population": 8802.408005319096
+    },
+    {
+      "country_id": "USA",
+      "missing_cells": 3044,
+      "missing_population": 489264.2446366516
+    },
+    {
+      "country_id": "UZB",
+      "missing_cells": 142,
+      "missing_population": 17553.055349528924
+    },
+    {
+      "country_id": "VUT",
+      "missing_cells": 197,
+      "missing_population": 14074.634674952238
+    },
+    {
+      "country_id": "VEN",
+      "missing_cells": 370,
+      "missing_population": 48097.99043102761
+    },
+    {
+      "country_id": "VNM",
+      "missing_cells": 722,
+      "missing_population": 142490.39625970795
+    },
+    {
+      "country_id": "YEM",
+      "missing_cells": 141,
+      "missing_population": 79354.8428834983
+    },
+    {
+      "country_id": "ZMB",
+      "missing_cells": 200,
+      "missing_population": 16487.61297768342
+    },
+    {
+      "country_id": "ZWE",
+      "missing_cells": 85,
+      "missing_population": 2137.705567566408
+    }
+  ],
+  "policy": "Unclassified retained in population/accessibility denominators; SDI NoData excluded explicitly, never reassigned to rural"
+}

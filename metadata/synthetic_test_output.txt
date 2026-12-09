@@ -1,0 +1,10 @@
+Linux isolated package test, 2026-11-29
+Configured code/accessibility/config.json
+Configured code/cseoa/config.json
+Configured code/paper/config.json
+Seeded 774 small result files; no research calculation was run.
+Synthetic dense-reference and Gini tests PASS
+PASS weighted ties, expanded-population Spearman, exact quantiles, PCA and composite dense reference
+
+Local standard-library table check:
+PASS: Supplementary Table 2a/2b exactly match the current manuscript cells.

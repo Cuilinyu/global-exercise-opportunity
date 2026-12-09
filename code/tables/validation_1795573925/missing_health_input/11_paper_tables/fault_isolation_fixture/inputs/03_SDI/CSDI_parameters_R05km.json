@@ -1,0 +1,68 @@
+{
+  "transform": "ln(SDI) of joint positive HML cells",
+  "clip_lower": [
+    -6.007199711365376,
+    -8.268476156998567,
+    -8.480496476958631
+  ],
+  "clip_upper": [
+    1.853869536319123,
+    2.4691705849531465,
+    2.3160758145971627
+  ],
+  "weighted_mean": [
+    -0.5795736927187792,
+    -0.9728645418965655,
+    -0.6406061155064041
+  ],
+  "weighted_std": [
+    1.0914435676731122,
+    1.4939223711653433,
+    1.3290122496826664
+  ],
+  "correlation_matrix": [
+    [
+      1.0000000000000029,
+      0.3867063642519529,
+      0.3620320116770478
+    ],
+    [
+      0.3867063642519529,
+      1.000000000000002,
+      0.3494406621446909
+    ],
+    [
+      0.3620320116770478,
+      0.3494406621446909,
+      0.9999999999999996
+    ]
+  ],
+  "pc1_loadings": [
+    0.585994635272504,
+    0.5796231891096825,
+    0.5662572260714794
+  ],
+  "weights": [
+    0.3383584948111599,
+    0.3346795653403805,
+    0.3269619398484596
+  ],
+  "eigenvalues": [
+    1.7323398422896585,
+    0.6556597041012427,
+    0.6120004536091028
+  ],
+  "explained_variance": [
+    0.5774466140965521,
+    0.21855323470041396,
+    0.204000151203034
+  ],
+  "positive_common_cells": 8971805,
+  "total_PCA_population": 3676290619.3786926,
+  "actual_sample_count": 25789,
+  "sample_seed": 42,
+  "sample_probability": 0.0028852235009532777,
+  "epsilon_for_synthesis": 0.0001,
+  "CSDI_formula": "exp(sum(w_i * ln(max(SDI_i,1e-4))/sd_i)); means cancel against SDI=1 anchor; original synthesis does not re-clip SDI at PCA limits",
+  "source": "original weight_confirm.py SDI PCA plus original deviation_sum_tif.py calculate_composite"
+}

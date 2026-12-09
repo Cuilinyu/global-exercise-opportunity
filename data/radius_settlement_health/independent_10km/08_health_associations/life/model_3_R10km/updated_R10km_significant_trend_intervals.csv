@@ -1,0 +1,3 @@
+Trend,Start_X_Model_Scale,End_X_Model_Scale,N_Grid_Points,Analysis_Group,Outcome,Exposure,Start_X_Display,End_X_Display
+increasing,0.17353355922009725,1.3010521133227222,74,Health,Life_Expectancy,Low_Intensity_Sports_accessibility,0.18950060481239825,2.6731592150907924
+decreasing,2.7065889410396937,3.4479710040112828,49,Health,Life_Expectancy,Low_Intensity_Sports_accessibility,13.978097105871878,30.436542936075703

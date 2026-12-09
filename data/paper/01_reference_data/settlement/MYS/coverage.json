@@ -1,0 +1,19 @@
+{
+  "country_id": "MYS",
+  "n_cells": 180171,
+  "classified_cells": 179551,
+  "missing_cells": 620,
+  "population": 34356358.09528432,
+  "classified_population": 34272256.284846365,
+  "missing_population": 84101.81043795738,
+  "classification_coverage": 0.9975520743437152,
+  "n_units": 144,
+  "overlapping_units_conflicting_zones": 178,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

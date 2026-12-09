@@ -1,0 +1,14 @@
+{
+  "renderer_sha256": "42d0bb83b6739beff8d3a20248762a3f5ec2b663664da2b49ee8cd64740de854",
+  "default_entry_updated": true,
+  "input_sha256": "5741311f2c758088b130aa30ea7d76a980d1c2f40681b7d6b273bb62871aea29",
+  "output_dir": "outputs/SEOA_paper_updated_5km_v2/12_paper_figures/versions/20261126_ED1_layout_v3",
+  "outputs": [
+    "render.log",
+    "ED1_country_plot_values.csv",
+    "ED1_updated_5km_layout_v3.pdf",
+    "ED1_updated_5km_layout_v3.svg",
+    "ED1_updated_5km_layout_v3.png",
+    "render_manifest.json"
+  ]
+}

@@ -1,0 +1,17 @@
+Health outcome,SEOA,N,R2,SEOA EDF,SEOA P,FDR P
+Prevalence of insufficient physical activity,CSEOA,156,0.41,3.663,6.62×10−7,1.06 × 10^-5
+Prevalence of insufficient physical activity,HSEOA,156,0.38,3.500,3.09×10−4,6.17 × 10^-4
+Prevalence of insufficient physical activity,MSEOA,156,0.37,3.694,0.047,0.057
+Prevalence of insufficient physical activity,LSEOA,156,0.38,3.692,0.011,0.015
+Obesity,CSEOA,164,0.43,3.539,6.87×10−6,2.75 × 10^-5
+Obesity,HSEOA,164,0.41,3.347,1.26×10−4,3.36 × 10^-4
+Obesity,MSEOA,164,0.40,3.635,3.02×10−4,6.17 × 10^-4
+Obesity,LSEOA,164,0.42,3.517,0.003,0.005
+Life expectancy,CSEOA,166,0.70,3.553,0.108,0.124
+Life expectancy,HSEOA,166,0.70,3.341,0.440,0.440
+Life expectancy,MSEOA,166,0.70,3.655,5.38×10−4,9.57 × 10^-4
+Life expectancy,LSEOA,166,0.71,3.513,0.005,0.008
+CPHI,CSEOA,163,0.13,4.685,3.04×10−6,1.93 × 10^-5
+CPHI,HSEOA,163,0.11,4.432,3.63×10−6,1.93 × 10^-5
+CPHI,MSEOA,163,0.11,4.673,2.47×10−5,7.90 × 10^-5
+CPHI,LSEOA,163,0.01,4.692,0.417,0.440

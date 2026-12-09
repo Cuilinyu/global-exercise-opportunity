@@ -1,0 +1,19 @@
+{
+  "country_id": "FRA",
+  "n_cells": 792640,
+  "classified_cells": 791575,
+  "missing_cells": 1065,
+  "population": 66098521.488972045,
+  "classified_population": 65982393.43178402,
+  "missing_population": 116128.0571880224,
+  "classification_coverage": 0.9982431065843522,
+  "n_units": 96,
+  "overlapping_units_conflicting_zones": 172,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

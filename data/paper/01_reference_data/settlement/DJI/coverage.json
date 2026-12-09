@@ -1,0 +1,19 @@
+{
+  "country_id": "DJI",
+  "n_cells": 10657,
+  "classified_cells": 10637,
+  "missing_cells": 20,
+  "population": 1105800.1865935756,
+  "classified_population": 1079705.955349438,
+  "missing_population": 26094.23124413748,
+  "classification_coverage": 0.9764023993118313,
+  "n_units": 20,
+  "overlapping_units_conflicting_zones": 0,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

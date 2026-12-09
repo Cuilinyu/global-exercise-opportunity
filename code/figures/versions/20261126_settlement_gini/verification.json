@@ -1,0 +1,44 @@
+{
+  "code_sha256_matches_server": true,
+  "updated_original_scripts_match_versioned_renderers": true,
+  "outputs": [
+    {
+      "name": "Composite_Gini_Global_6Regions.pdf",
+      "sha256": "8096ad83f75ea0d0aec6762e095b3428c8bffc28b870be510e64e224f7f4b270"
+    },
+    {
+      "name": "Composite_Gini_Global_6Regions.png",
+      "sha256": "568c6a6d1e242547ae0c6634f896910abdcfac4c47799c8891a7d578bb9577a7"
+    },
+    {
+      "name": "Composite_Gini_Global_6Regions.svg",
+      "sha256": "b5745d977573f867b55b382ada318c8dd15055fb78c45e6dabd40003bf775239"
+    },
+    {
+      "name": "Intensity_Gini_Global_6Regions.pdf",
+      "sha256": "f7134d9d53c93958a5013e9f2b9d974ed8351ad1fb4f6a4260fbd096975335b6"
+    },
+    {
+      "name": "Intensity_Gini_Global_6Regions.png",
+      "sha256": "443ccbac714f78c507fcad3981f95dd62dc39f3ae4156c9ae982179b7c6bdbbf"
+    },
+    {
+      "name": "Intensity_Gini_Global_6Regions.svg",
+      "sha256": "d5e4f32554b05cbe55e582c1eb1d458c5726f132dc4d71ce964610394c95b1d1"
+    },
+    {
+      "name": "region_accessibility_nested_bars_updated_5km.pdf",
+      "sha256": "36e6b10e05a66f4ff610d30aec073c64d88033defb5a8b6ffe5a62070cb479a4"
+    },
+    {
+      "name": "region_accessibility_nested_bars_updated_5km.png",
+      "sha256": "ce2d98256d064ee1d69b604ebc44b0b2a90ab2ad645e99e7eca085f5de8a07ef"
+    },
+    {
+      "name": "region_accessibility_nested_bars_updated_5km.svg",
+      "sha256": "b3fc5a35350a0ba65ff0b74f2ac8209a7c7c00a2c56f173a936023fb5a21b872"
+    }
+  ],
+  "server_code_directory": "code/figures/versions/20261126_settlement_gini",
+  "server_output_directory": "outputs/SEOA_paper_updated_5km_v2/12_paper_figures/versions/20261126_settlement_gini"
+}

@@ -1,0 +1,4 @@
+Turning_Type,X_Model_Scale,Y_Curve,Derivative_Before,Derivative_After,Analysis_Group,Outcome,Exposure,X_Display_Scale
+local_maximum,0.8671372034451108,57.9182173955405,0.013557650558141177,-0.028912026400575996,Health,CPHI,Low_Intensity_Sports_accessibility,1.3800873851171072
+local_minimum,1.3577840208390777,57.76735043622382,-0.027017338142968583,0.030610425893200954,Health,CPHI,Low_Intensity_Sports_accessibility,2.887568977821803
+local_maximum,3.2757670342882217,65.11053753688815,0.06578133588527635,-0.08925052243148457,Health,CPHI,Low_Intensity_Sports_accessibility,25.463516122011605

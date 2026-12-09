@@ -1,0 +1,745 @@
+Country,continent,facility_type,national_weighted_access,total_population,country_id
+Afghanistan,Asia,High_Intensity_Sports_accessibility,0.01237449055193303,40292815.99876515,AFG
+Afghanistan,Asia,Medium_Intensity_Sports_accessibility,0.03402779756434348,40292815.99876515,AFG
+Afghanistan,Asia,Low_Intensity_Sports_accessibility,0.3576928547414644,40292815.99876515,AFG
+Afghanistan,Asia,Composite_Accessibility,-0.5292576688711179,40292815.99876515,AFG
+Albania,Europe,High_Intensity_Sports_accessibility,0.7225350108106356,2828374.358067669,ALB
+Albania,Europe,Medium_Intensity_Sports_accessibility,1.0072266316311294,2828374.358067669,ALB
+Albania,Europe,Low_Intensity_Sports_accessibility,3.5261112182343157,2828374.358067669,ALB
+Albania,Europe,Composite_Accessibility,0.08545983698760519,2828374.358067669,ALB
+Algeria,Africa,High_Intensity_Sports_accessibility,0.4398447925404153,45048722.10403977,DZA
+Algeria,Africa,Medium_Intensity_Sports_accessibility,0.4334332397335456,45048722.10403977,DZA
+Algeria,Africa,Low_Intensity_Sports_accessibility,0.94547290872397,45048722.10403977,DZA
+Algeria,Africa,Composite_Accessibility,-0.12594108056341,45048722.10403977,DZA
+Andorra,Europe,High_Intensity_Sports_accessibility,1.509222005125656,79115.99955557473,AND
+Andorra,Europe,Medium_Intensity_Sports_accessibility,98.34541161776357,79115.99955557473,AND
+Andorra,Europe,Low_Intensity_Sports_accessibility,9.010658311502832,79115.99955557473,AND
+Andorra,Europe,Composite_Accessibility,1.6386478801481141,79115.99955557473,AND
+Angola,Africa,High_Intensity_Sports_accessibility,0.08313408841113253,34995293.397968166,AGO
+Angola,Africa,Medium_Intensity_Sports_accessibility,0.07930799259753984,34995293.397968166,AGO
+Angola,Africa,Low_Intensity_Sports_accessibility,0.3549344389722491,34995293.397968166,AGO
+Angola,Africa,Composite_Accessibility,-0.4809498621402061,34995293.397968166,AGO
+Argentina,South America,High_Intensity_Sports_accessibility,2.642269029168069,45335067.19484342,ARG
+Argentina,South America,Medium_Intensity_Sports_accessibility,5.22790975516598,45335067.19484342,ARG
+Argentina,South America,Low_Intensity_Sports_accessibility,9.656894515419564,45335067.19484342,ARG
+Argentina,South America,Composite_Accessibility,1.2406659317601028,45335067.19484342,ARG
+Armenia,Asia,High_Intensity_Sports_accessibility,0.5254905401717874,2859401.000613735,ARM
+Armenia,Asia,Medium_Intensity_Sports_accessibility,2.2169868759762195,2859401.000613735,ARM
+Armenia,Asia,Low_Intensity_Sports_accessibility,3.7168358303685185,2859401.000613735,ARM
+Armenia,Asia,Composite_Accessibility,0.1432290903521261,2859401.000613735,ARM
+Australia,Oceania,High_Intensity_Sports_accessibility,5.354157150412139,25945411.16471128,AUS
+Australia,Oceania,Medium_Intensity_Sports_accessibility,18.292027822118307,25945411.16471128,AUS
+Australia,Oceania,Low_Intensity_Sports_accessibility,73.8667778658753,25945411.16471128,AUS
+Australia,Oceania,Composite_Accessibility,2.5270026357967277,25945411.16471128,AUS
+Austria,Europe,High_Intensity_Sports_accessibility,28.19936567278727,8993251.001487855,AUT
+Austria,Europe,Medium_Intensity_Sports_accessibility,155.65280570142917,8993251.001487855,AUT
+Austria,Europe,Low_Intensity_Sports_accessibility,12.993658973469962,8993251.001487855,AUT
+Austria,Europe,Composite_Accessibility,2.3680958314064853,8993251.001487855,AUT
+Azerbaijan,Asia,High_Intensity_Sports_accessibility,0.10756550096123127,10258164.081811773,AZE
+Azerbaijan,Asia,Medium_Intensity_Sports_accessibility,0.9187157595673653,10258164.081811773,AZE
+Azerbaijan,Asia,Low_Intensity_Sports_accessibility,4.257728586232227,10258164.081811773,AZE
+Azerbaijan,Asia,Composite_Accessibility,-0.05427504228172808,10258164.081811773,AZE
+Bahamas,North America,High_Intensity_Sports_accessibility,1.5492499199364385,388432.71119617735,BHS
+Bahamas,North America,Medium_Intensity_Sports_accessibility,7.654652711263997,388432.71119617735,BHS
+Bahamas,North America,Low_Intensity_Sports_accessibility,32.59768254452881,388432.71119617735,BHS
+Bahamas,North America,Composite_Accessibility,1.1658963780034923,388432.71119617735,BHS
+Bahrain,Asia,High_Intensity_Sports_accessibility,0.4025234736063887,1279016.860646198,BHR
+Bahrain,Asia,Medium_Intensity_Sports_accessibility,2.3664204962228625,1279016.860646198,BHR
+Bahrain,Asia,Low_Intensity_Sports_accessibility,1.7533745126816267,1279016.860646198,BHR
+Bahrain,Asia,Composite_Accessibility,0.191858799938788,1279016.860646198,BHR
+Bangladesh,Asia,High_Intensity_Sports_accessibility,0.013267426554775953,168104129.6177085,BGD
+Bangladesh,Asia,Medium_Intensity_Sports_accessibility,0.08474735721143001,168104129.6177085,BGD
+Bangladesh,Asia,Low_Intensity_Sports_accessibility,0.4631184436105863,168104129.6177085,BGD
+Bangladesh,Asia,Composite_Accessibility,-0.5254312142854026,168104129.6177085,BGD
+Belarus,Europe,High_Intensity_Sports_accessibility,1.6412514583012736,9201011.883456808,BLR
+Belarus,Europe,Medium_Intensity_Sports_accessibility,1.2462863076753155,9201011.883456808,BLR
+Belarus,Europe,Low_Intensity_Sports_accessibility,12.556055071409155,9201011.883456808,BLR
+Belarus,Europe,Composite_Accessibility,0.7268420039995036,9201011.883456808,BLR
+Belgium,Europe,High_Intensity_Sports_accessibility,4.783877060557721,11585005.264413735,BEL
+Belgium,Europe,Medium_Intensity_Sports_accessibility,5.832070834567168,11585005.264413735,BEL
+Belgium,Europe,Low_Intensity_Sports_accessibility,19.634129301052518,11585005.264413735,BEL
+Belgium,Europe,Composite_Accessibility,2.1790250802122815,11585005.264413735,BEL
+Belize,North America,High_Intensity_Sports_accessibility,3.8247162929067833,389803.6283189156,BLZ
+Belize,North America,Medium_Intensity_Sports_accessibility,4.8541330450115865,389803.6283189156,BLZ
+Belize,North America,Low_Intensity_Sports_accessibility,20.573278531872134,389803.6283189156,BLZ
+Belize,North America,Composite_Accessibility,1.0604442488948278,389803.6283189156,BLZ
+Benin,Africa,High_Intensity_Sports_accessibility,0.08004378013760577,13561461.269365562,BEN
+Benin,Africa,Medium_Intensity_Sports_accessibility,0.1116390114038675,13561461.269365562,BEN
+Benin,Africa,Low_Intensity_Sports_accessibility,0.40549059481564304,13561461.269365562,BEN
+Benin,Africa,Composite_Accessibility,-0.43555287493118655,13561461.269365562,BEN
+Bhutan,Asia,High_Intensity_Sports_accessibility,0.6857995494103903,777052.6263419231,BTN
+Bhutan,Asia,Medium_Intensity_Sports_accessibility,0.1566343832085036,777052.6263419231,BTN
+Bhutan,Asia,Low_Intensity_Sports_accessibility,1.5504065573219938,777052.6263419231,BTN
+Bhutan,Asia,Composite_Accessibility,-0.1528225660106652,777052.6263419231,BTN
+Bolivia,South America,High_Intensity_Sports_accessibility,2.8513444886835133,11960764.088698396,BOL
+Bolivia,South America,Medium_Intensity_Sports_accessibility,1.0747143673454356,11960764.088698396,BOL
+Bolivia,South America,Low_Intensity_Sports_accessibility,9.10517024353475,11960764.088698396,BOL
+Bolivia,South America,Composite_Accessibility,0.7533160295480821,11960764.088698396,BOL
+Bosnia_Herzegovina,Europe,High_Intensity_Sports_accessibility,2.1247072189501015,3214336.593934565,BIH
+Bosnia_Herzegovina,Europe,Medium_Intensity_Sports_accessibility,1.6115357568457258,3214336.593934565,BIH
+Bosnia_Herzegovina,Europe,Low_Intensity_Sports_accessibility,3.5164039983704147,3214336.593934565,BIH
+Bosnia_Herzegovina,Europe,Composite_Accessibility,0.6489584861046204,3214336.593934565,BIH
+Botswana,Africa,High_Intensity_Sports_accessibility,0.9197915102861582,2417059.932094247,BWA
+Botswana,Africa,Medium_Intensity_Sports_accessibility,1.7031559461765067,2417059.932094247,BWA
+Botswana,Africa,Low_Intensity_Sports_accessibility,6.204370390119677,2417059.932094247,BWA
+Botswana,Africa,Composite_Accessibility,0.2110596440710464,2417059.932094247,BWA
+Brazil,South America,High_Intensity_Sports_accessibility,1.0805120129097605,209636460.7001813,BRA
+Brazil,South America,Medium_Intensity_Sports_accessibility,0.7388471272672518,209636460.7001813,BRA
+Brazil,South America,Low_Intensity_Sports_accessibility,5.903620312303482,209636460.7001813,BRA
+Brazil,South America,Composite_Accessibility,0.3217937979524753,209636460.7001813,BRA
+Brunei Darussalam,Asia,High_Intensity_Sports_accessibility,1.6028152379877836,450715.5803250354,BRN
+Brunei Darussalam,Asia,Medium_Intensity_Sports_accessibility,1.0482519225489106,450715.5803250354,BRN
+Brunei Darussalam,Asia,Low_Intensity_Sports_accessibility,7.071516037106449,450715.5803250354,BRN
+Brunei Darussalam,Asia,Composite_Accessibility,0.7002672551083554,450715.5803250354,BRN
+Bulgaria,Europe,High_Intensity_Sports_accessibility,1.7169593774059262,6812813.280508036,BGR
+Bulgaria,Europe,Medium_Intensity_Sports_accessibility,6.879383415738751,6812813.280508036,BGR
+Bulgaria,Europe,Low_Intensity_Sports_accessibility,14.655524410206603,6812813.280508036,BGR
+Bulgaria,Europe,Composite_Accessibility,0.9568216015566016,6812813.280508036,BGR
+Burkina_Faso,Africa,High_Intensity_Sports_accessibility,0.19511144220004295,22250925.79230486,BFA
+Burkina_Faso,Africa,Medium_Intensity_Sports_accessibility,0.07184104034607146,22250925.79230486,BFA
+Burkina_Faso,Africa,Low_Intensity_Sports_accessibility,0.24273307332750513,22250925.79230486,BFA
+Burkina_Faso,Africa,Composite_Accessibility,-0.45557767998979426,22250925.79230486,BFA
+Burundi,Africa,High_Intensity_Sports_accessibility,0.20544995876932765,13137971.731211646,BDI
+Burundi,Africa,Medium_Intensity_Sports_accessibility,0.00967326419683497,13137971.731211646,BDI
+Burundi,Africa,Low_Intensity_Sports_accessibility,0.04930789872121302,13137971.731211646,BDI
+Burundi,Africa,Composite_Accessibility,-0.46983392613394287,13137971.731211646,BDI
+Cambodia,Asia,High_Intensity_Sports_accessibility,0.031506017698382675,17035751.788024455,KHM
+Cambodia,Asia,Medium_Intensity_Sports_accessibility,0.26610282264464524,17035751.788024455,KHM
+Cambodia,Asia,Low_Intensity_Sports_accessibility,0.531086584228193,17035751.788024455,KHM
+Cambodia,Asia,Composite_Accessibility,-0.49591847190911853,17035751.788024455,KHM
+Cameroon,Africa,High_Intensity_Sports_accessibility,0.1358024669113058,27251826.653665736,CMR
+Cameroon,Africa,Medium_Intensity_Sports_accessibility,0.12412980421545097,27251826.653665736,CMR
+Cameroon,Africa,Low_Intensity_Sports_accessibility,0.16536497898449634,27251826.653665736,CMR
+Cameroon,Africa,Composite_Accessibility,-0.4590058534705783,27251826.653665736,CMR
+Canada,North America,High_Intensity_Sports_accessibility,3.8856140200916167,38482194.2331863,CAN
+Canada,North America,Medium_Intensity_Sports_accessibility,37.93513261883509,38482194.2331863,CAN
+Canada,North America,Low_Intensity_Sports_accessibility,88.56369383102813,38482194.2331863,CAN
+Canada,North America,Composite_Accessibility,2.0330476392161736,38482194.2331863,CAN
+Cape_Verde,Africa,High_Intensity_Sports_accessibility,1.5101387578342254,511334.05257250514,CPV
+Cape_Verde,Africa,Medium_Intensity_Sports_accessibility,0.6732185633553264,511334.05257250514,CPV
+Cape_Verde,Africa,Low_Intensity_Sports_accessibility,1.3896454645713416,511334.05257250514,CPV
+Cape_Verde,Africa,Composite_Accessibility,0.3802072188253998,511334.05257250514,CPV
+Central_African_Republic,Africa,High_Intensity_Sports_accessibility,0.10045382146169306,5129909.773566225,CAF
+Central_African_Republic,Africa,Medium_Intensity_Sports_accessibility,0.024648903252137613,5129909.773566225,CAF
+Central_African_Republic,Africa,Low_Intensity_Sports_accessibility,0.04297547532594717,5129909.773566225,CAF
+Central_African_Republic,Africa,Composite_Accessibility,-0.5287532224626927,5129909.773566225,CAF
+Chad,Africa,High_Intensity_Sports_accessibility,0.03998587818790841,18130639.592514105,TCD
+Chad,Africa,Medium_Intensity_Sports_accessibility,0.04564118593332232,18130639.592514105,TCD
+Chad,Africa,Low_Intensity_Sports_accessibility,0.3103701268492208,18130639.592514105,TCD
+Chad,Africa,Composite_Accessibility,-0.546209777605278,18130639.592514105,TCD
+Chile,South America,High_Intensity_Sports_accessibility,2.0873710173422673,19449229.900107034,CHL
+Chile,South America,Medium_Intensity_Sports_accessibility,3.0750710989558145,19449229.900107034,CHL
+Chile,South America,Low_Intensity_Sports_accessibility,5.5409772440388805,19449229.900107034,CHL
+Chile,South America,Composite_Accessibility,0.9098855048224557,19449229.900107034,CHL
+China,Asia,High_Intensity_Sports_accessibility,0.13310735382537586,1432504395.7459679,CHN
+China,Asia,Medium_Intensity_Sports_accessibility,0.32858536766915913,1432504395.7459679,CHN
+China,Asia,Low_Intensity_Sports_accessibility,5.4795558108337294,1432504395.7459679,CHN
+China,Asia,Composite_Accessibility,-0.15798953092572618,1432504395.7459679,CHN
+Colombia,South America,High_Intensity_Sports_accessibility,0.5795080921810981,51391366.70697333,COL
+Colombia,South America,Medium_Intensity_Sports_accessibility,0.34909728662761325,51391366.70697333,COL
+Colombia,South America,Low_Intensity_Sports_accessibility,3.0112564864078455,51391366.70697333,COL
+Colombia,South America,Composite_Accessibility,0.0326799669448917,51391366.70697333,COL
+Comores,Africa,High_Intensity_Sports_accessibility,0.7846240173554011,800138.010917541,COM
+Comores,Africa,Medium_Intensity_Sports_accessibility,0.035368816347457685,800138.010917541,COM
+Comores,Africa,Low_Intensity_Sports_accessibility,0.05904895185195376,800138.010917541,COM
+Comores,Africa,Composite_Accessibility,-0.22791412049217136,800138.010917541,COM
+Congo_Brazzaville,Africa,High_Intensity_Sports_accessibility,0.10159792309898774,5942165.733109502,COG
+Congo_Brazzaville,Africa,Medium_Intensity_Sports_accessibility,0.25796260567882956,5942165.733109502,COG
+Congo_Brazzaville,Africa,Low_Intensity_Sports_accessibility,0.08308484792325371,5942165.733109502,COG
+Congo_Brazzaville,Africa,Composite_Accessibility,-0.4631646706522825,5942165.733109502,COG
+Congo_Democratic_Republic,Africa,High_Intensity_Sports_accessibility,0.07643355829404232,100525385.80399825,COD
+Congo_Democratic_Republic,Africa,Medium_Intensity_Sports_accessibility,0.0163786084246365,100525385.80399825,COD
+Congo_Democratic_Republic,Africa,Low_Intensity_Sports_accessibility,0.09619738565128094,100525385.80399825,COD
+Congo_Democratic_Republic,Africa,Composite_Accessibility,-0.5456811218112125,100525385.80399825,COD
+Cook_Islands,Oceania,High_Intensity_Sports_accessibility,9.680241002204614,10800.899961881449,COK
+Cook_Islands,Oceania,Medium_Intensity_Sports_accessibility,10.786473742603416,10800.899961881449,COK
+Cook_Islands,Oceania,Low_Intensity_Sports_accessibility,13.621438444278912,10800.899961881449,COK
+Cook_Islands,Oceania,Composite_Accessibility,2.241355167871088,10800.899961881449,COK
+Costa_Rica,North America,High_Intensity_Sports_accessibility,3.983434339464734,5056869.915730182,CRI
+Costa_Rica,North America,Medium_Intensity_Sports_accessibility,0.6551341290794407,5056869.915730182,CRI
+Costa_Rica,North America,Low_Intensity_Sports_accessibility,5.976153001088778,5056869.915730182,CRI
+Costa_Rica,North America,Composite_Accessibility,0.9708584430320992,5056869.915730182,CRI
+Croatia,Europe,High_Intensity_Sports_accessibility,4.301544122691917,3884502.5860824212,HRV
+Croatia,Europe,Medium_Intensity_Sports_accessibility,2.84175561438559,3884502.5860824212,HRV
+Croatia,Europe,Low_Intensity_Sports_accessibility,7.741495672831167,3884502.5860824212,HRV
+Croatia,Europe,Composite_Accessibility,1.4230281325206184,3884502.5860824212,HRV
+Cuba,North America,High_Intensity_Sports_accessibility,0.31467040686583875,11065795.874137703,CUB
+Cuba,North America,Medium_Intensity_Sports_accessibility,1.6450098779527367,11065795.874137703,CUB
+Cuba,North America,Low_Intensity_Sports_accessibility,3.1981936947739746,11065795.874137703,CUB
+Cuba,North America,Composite_Accessibility,0.23931020545788176,11065795.874137703,CUB
+Cyprus,Europe,High_Intensity_Sports_accessibility,3.2205623079155585,1296162.7981998927,CYP
+Cyprus,Europe,Medium_Intensity_Sports_accessibility,2.766466809143046,1296162.7981998927,CYP
+Cyprus,Europe,Low_Intensity_Sports_accessibility,7.202113696736191,1296162.7981998927,CYP
+Cyprus,Europe,Composite_Accessibility,1.3514458075400102,1296162.7981998927,CYP
+Czech_Republic,Europe,High_Intensity_Sports_accessibility,5.174155370189005,10518545.141409209,CZE
+Czech_Republic,Europe,Medium_Intensity_Sports_accessibility,7.029245050867129,10518545.141409209,CZE
+Czech_Republic,Europe,Low_Intensity_Sports_accessibility,23.422904275750394,10518545.141409209,CZE
+Czech_Republic,Europe,Composite_Accessibility,2.0501846400706647,10518545.141409209,CZE
+Denmark,Europe,High_Intensity_Sports_accessibility,7.515558395139717,5849729.064761424,DNK
+Denmark,Europe,Medium_Intensity_Sports_accessibility,13.530124998352395,5849729.064761424,DNK
+Denmark,Europe,Low_Intensity_Sports_accessibility,38.27956955422784,5849729.064761424,DNK
+Denmark,Europe,Composite_Accessibility,2.8803796053044226,5849729.064761424,DNK
+Djibouti,Africa,High_Intensity_Sports_accessibility,0.1775099705193163,1105800.1865935756,DJI
+Djibouti,Africa,Medium_Intensity_Sports_accessibility,0.20632661838929767,1105800.1865935756,DJI
+Djibouti,Africa,Low_Intensity_Sports_accessibility,0.31637639993036015,1105800.1865935756,DJI
+Djibouti,Africa,Composite_Accessibility,-0.33563857629370886,1105800.1865935756,DJI
+Dominican Republic,North America,High_Intensity_Sports_accessibility,0.1710801777846287,11119148.299160719,DOM
+Dominican Republic,North America,Medium_Intensity_Sports_accessibility,1.627066023523173,11119148.299160719,DOM
+Dominican Republic,North America,Low_Intensity_Sports_accessibility,1.3039332008267441,11119148.299160719,DOM
+Dominican Republic,North America,Composite_Accessibility,0.03424263811584796,11119148.299160719,DOM
+East_Timor,Asia,High_Intensity_Sports_accessibility,0.40561601509874096,1350591.0594374598,TLS
+East_Timor,Asia,Medium_Intensity_Sports_accessibility,2.2877082727809945,1350591.0594374598,TLS
+East_Timor,Asia,Low_Intensity_Sports_accessibility,0.5149816683630362,1350591.0594374598,TLS
+East_Timor,Asia,Composite_Accessibility,-0.3220972200431412,1350591.0594374598,TLS
+Ecuador,South America,High_Intensity_Sports_accessibility,0.8677220406165216,17708236.798790254,ECU
+Ecuador,South America,Medium_Intensity_Sports_accessibility,0.6221176537856142,17708236.798790254,ECU
+Ecuador,South America,Low_Intensity_Sports_accessibility,3.7426485097494604,17708236.798790254,ECU
+Ecuador,South America,Composite_Accessibility,0.2304252413933022,17708236.798790254,ECU
+Egypt,Africa,High_Intensity_Sports_accessibility,0.05096727463779386,111588752.48906559,EGY
+Egypt,Africa,Medium_Intensity_Sports_accessibility,0.21426387722659204,111588752.48906559,EGY
+Egypt,Africa,Low_Intensity_Sports_accessibility,0.3412503578723476,111588752.48906559,EGY
+Egypt,Africa,Composite_Accessibility,-0.48275302387393093,111588752.48906559,EGY
+El_Salvador,North America,High_Intensity_Sports_accessibility,0.939860365223408,6252639.244760819,SLV
+El_Salvador,North America,Medium_Intensity_Sports_accessibility,0.2195211321121729,6252639.244760819,SLV
+El_Salvador,North America,Low_Intensity_Sports_accessibility,1.831292723854136,6252639.244760819,SLV
+El_Salvador,North America,Composite_Accessibility,0.10616260761055579,6252639.244760819,SLV
+Equatorial_Guinea,Africa,High_Intensity_Sports_accessibility,0.19740258433654426,1772318.005355218,GNQ
+Equatorial_Guinea,Africa,Medium_Intensity_Sports_accessibility,0.3569151433513753,1772318.005355218,GNQ
+Equatorial_Guinea,Africa,Low_Intensity_Sports_accessibility,0.5603784179237403,1772318.005355218,GNQ
+Equatorial_Guinea,Africa,Composite_Accessibility,-0.2741083000882994,1772318.005355218,GNQ
+Eritrea,Africa,High_Intensity_Sports_accessibility,0.08757856495230945,3353619.1668875087,ERI
+Eritrea,Africa,Medium_Intensity_Sports_accessibility,0.055981240262985,3353619.1668875087,ERI
+Eritrea,Africa,Low_Intensity_Sports_accessibility,0.23938800897812373,3353619.1668875087,ERI
+Eritrea,Africa,Composite_Accessibility,-0.48172903278952206,3353619.1668875087,ERI
+Estonia,Europe,High_Intensity_Sports_accessibility,3.2998838531836574,1330139.9147236934,EST
+Estonia,Europe,Medium_Intensity_Sports_accessibility,12.787444370736637,1330139.9147236934,EST
+Estonia,Europe,Low_Intensity_Sports_accessibility,23.707969686521135,1330139.9147236934,EST
+Estonia,Europe,Composite_Accessibility,1.8507608789231704,1330139.9147236934,EST
+Ethiopia,Africa,High_Intensity_Sports_accessibility,0.01517113146234672,123693343.43715373,ETH
+Ethiopia,Africa,Medium_Intensity_Sports_accessibility,0.02948453331376296,123693343.43715373,ETH
+Ethiopia,Africa,Low_Intensity_Sports_accessibility,0.16587388875764336,123693343.43715373,ETH
+Ethiopia,Africa,Composite_Accessibility,-0.5631783036851754,123693343.43715373,ETH
+Faroe_Islands,Europe,High_Intensity_Sports_accessibility,7.838669958976063,45624.464479546994,FRO
+Faroe_Islands,Europe,Medium_Intensity_Sports_accessibility,2.4675554582082855,45624.464479546994,FRO
+Faroe_Islands,Europe,Low_Intensity_Sports_accessibility,11.557990499892426,45624.464479546994,FRO
+Faroe_Islands,Europe,Composite_Accessibility,1.9176860765287687,45624.464479546994,FRO
+Fiji,Oceania,High_Intensity_Sports_accessibility,0.38379102610771415,887375.6675862197,FJI
+Fiji,Oceania,Medium_Intensity_Sports_accessibility,0.4099971870844966,887375.6675862197,FJI
+Fiji,Oceania,Low_Intensity_Sports_accessibility,1.3915165263876368,887375.6675862197,FJI
+Fiji,Oceania,Composite_Accessibility,-0.21679151250000644,887375.6675862197,FJI
+Finland,Europe,High_Intensity_Sports_accessibility,6.8612776173284855,5482080.151421303,FIN
+Finland,Europe,Medium_Intensity_Sports_accessibility,51.12977338561729,5482080.151421303,FIN
+Finland,Europe,Low_Intensity_Sports_accessibility,40.531885503618845,5482080.151421303,FIN
+Finland,Europe,Composite_Accessibility,2.261133050906908,5482080.151421303,FIN
+France,Europe,High_Intensity_Sports_accessibility,6.229924522109124,66098521.48897204,FRA
+France,Europe,Medium_Intensity_Sports_accessibility,41.56042632500191,66098521.48897204,FRA
+France,Europe,Low_Intensity_Sports_accessibility,14.462452045107902,66098521.48897204,FRA
+France,Europe,Composite_Accessibility,2.1008413023911214,66098521.48897204,FRA
+Gabon,Africa,High_Intensity_Sports_accessibility,0.4797297511023616,2359449.1030509677,GAB
+Gabon,Africa,Medium_Intensity_Sports_accessibility,0.49429255048603377,2359449.1030509677,GAB
+Gabon,Africa,Low_Intensity_Sports_accessibility,0.22524273466531525,2359449.1030509677,GAB
+Gabon,Africa,Composite_Accessibility,-0.2285664173256124,2359449.1030509677,GAB
+Gambia,Africa,High_Intensity_Sports_accessibility,0.37858353185264376,2576814.9308458995,GMB
+Gambia,Africa,Medium_Intensity_Sports_accessibility,0.11610632675163636,2576814.9308458995,GMB
+Gambia,Africa,Low_Intensity_Sports_accessibility,0.9696210180500856,2576814.9308458995,GMB
+Gambia,Africa,Composite_Accessibility,-0.23095451210400733,2576814.9308458995,GMB
+Georgia,Europe,High_Intensity_Sports_accessibility,0.7833437912517122,3774200.3565312685,GEO
+Georgia,Europe,Medium_Intensity_Sports_accessibility,7.906816920961401,3774200.3565312685,GEO
+Georgia,Europe,Low_Intensity_Sports_accessibility,9.219814442517855,3774200.3565312685,GEO
+Georgia,Europe,Composite_Accessibility,0.503902531555682,3774200.3565312685,GEO
+Germany_Latest,Europe,High_Intensity_Sports_accessibility,5.521281891589346,83708839.76915224,DEU
+Germany_Latest,Europe,Medium_Intensity_Sports_accessibility,9.770386087169062,83708839.76915224,DEU
+Germany_Latest,Europe,Low_Intensity_Sports_accessibility,14.302588769983277,83708839.76915224,DEU
+Germany_Latest,Europe,Composite_Accessibility,2.295746535210911,83708839.76915224,DEU
+Ghana,Africa,High_Intensity_Sports_accessibility,0.561883021474667,32773559.508104485,GHA
+Ghana,Africa,Medium_Intensity_Sports_accessibility,0.0859100167617629,32773559.508104485,GHA
+Ghana,Africa,Low_Intensity_Sports_accessibility,0.17286007024130753,32773559.508104485,GHA
+Ghana,Africa,Composite_Accessibility,-0.288165181478055,32773559.508104485,GHA
+Greece,Europe,High_Intensity_Sports_accessibility,2.572545679242125,10352116.945304345,GRC
+Greece,Europe,Medium_Intensity_Sports_accessibility,2.6837794958605583,10352116.945304345,GRC
+Greece,Europe,Low_Intensity_Sports_accessibility,4.96341975334185,10352116.945304345,GRC
+Greece,Europe,Composite_Accessibility,0.9033475478348966,10352116.945304345,GRC
+Guatemala,North America,High_Intensity_Sports_accessibility,0.35018609295250575,17702553.08727751,GTM
+Guatemala,North America,Medium_Intensity_Sports_accessibility,0.20121044360690873,17702553.08727751,GTM
+Guatemala,North America,Low_Intensity_Sports_accessibility,0.8909514997952203,17702553.08727751,GTM
+Guatemala,North America,Composite_Accessibility,-0.2534979708352564,17702553.08727751,GTM
+Guinea,Africa,High_Intensity_Sports_accessibility,0.16154752014517604,13858596.126110718,GIN
+Guinea,Africa,Medium_Intensity_Sports_accessibility,0.06255881497403701,13858596.126110718,GIN
+Guinea,Africa,Low_Intensity_Sports_accessibility,0.1962914028137637,13858596.126110718,GIN
+Guinea,Africa,Composite_Accessibility,-0.4705693332247874,13858596.126110718,GIN
+Guinea_Bissau,Africa,High_Intensity_Sports_accessibility,0.16563819315417697,2060260.3165820886,GNB
+Guinea_Bissau,Africa,Medium_Intensity_Sports_accessibility,0.057362966651700494,2060260.3165820886,GNB
+Guinea_Bissau,Africa,Low_Intensity_Sports_accessibility,1.0079280781148536,2060260.3165820886,GNB
+Guinea_Bissau,Africa,Composite_Accessibility,-0.3762867277034253,2060260.3165820886,GNB
+Guyana,South America,High_Intensity_Sports_accessibility,1.4360946078693704,802216.4988504889,GUY
+Guyana,South America,Medium_Intensity_Sports_accessibility,2.289699527638075,802216.4988504889,GUY
+Guyana,South America,Low_Intensity_Sports_accessibility,3.7124948272894778,802216.4988504889,GUY
+Guyana,South America,Composite_Accessibility,0.4339998873573528,802216.4988504889,GUY
+Haiti,North America,High_Intensity_Sports_accessibility,0.1480537297202413,11338923.631866237,HTI
+Haiti,North America,Medium_Intensity_Sports_accessibility,0.013763288947990558,11338923.631866237,HTI
+Haiti,North America,Low_Intensity_Sports_accessibility,0.40836411523547095,11338923.631866237,HTI
+Haiti,North America,Composite_Accessibility,-0.4477657558630108,11338923.631866237,HTI
+Honduras,North America,High_Intensity_Sports_accessibility,0.7074730698234459,10345859.869552735,HND
+Honduras,North America,Medium_Intensity_Sports_accessibility,0.2211023919833845,10345859.869552735,HND
+Honduras,North America,Low_Intensity_Sports_accessibility,1.0033904967328144,10345859.869552735,HND
+Honduras,North America,Composite_Accessibility,-0.11020710545794465,10345859.869552735,HND
+Hungary,Europe,High_Intensity_Sports_accessibility,3.029461449168883,9685380.433042789,HUN
+Hungary,Europe,Medium_Intensity_Sports_accessibility,4.0048317093621675,9685380.433042789,HUN
+Hungary,Europe,Low_Intensity_Sports_accessibility,15.11521660995246,9685380.433042789,HUN
+Hungary,Europe,Composite_Accessibility,1.5215890468801057,9685380.433042789,HUN
+Iceland,Europe,High_Intensity_Sports_accessibility,5.601004675039877,365858.9940099349,ISL
+Iceland,Europe,Medium_Intensity_Sports_accessibility,11.470037520157089,365858.9940099349,ISL
+Iceland,Europe,Low_Intensity_Sports_accessibility,18.56333419606284,365858.9940099349,ISL
+Iceland,Europe,Composite_Accessibility,2.180115039995727,365858.9940099349,ISL
+India,Asia,High_Intensity_Sports_accessibility,0.017821720675800522,1403399300.7369328,IND
+India,Asia,Medium_Intensity_Sports_accessibility,0.06658242140429266,1403399300.7369328,IND
+India,Asia,Low_Intensity_Sports_accessibility,0.29920180378772515,1403399300.7369328,IND
+India,Asia,Composite_Accessibility,-0.5153640182993938,1403399300.7369328,IND
+Indonesia,Asia,High_Intensity_Sports_accessibility,0.14668354506481673,276361200.510008,IDN
+Indonesia,Asia,Medium_Intensity_Sports_accessibility,0.1393238189066527,276361200.510008,IDN
+Indonesia,Asia,Low_Intensity_Sports_accessibility,2.7557582641344553,276361200.510008,IDN
+Indonesia,Asia,Composite_Accessibility,-0.40041989551047635,276361200.510008,IDN
+Iran,Asia,High_Intensity_Sports_accessibility,0.2571683488543851,88903557.64986987,IRN
+Iran,Asia,Medium_Intensity_Sports_accessibility,0.7831855922284897,88903557.64986987,IRN
+Iran,Asia,Low_Intensity_Sports_accessibility,19.77541616671651,88903557.64986987,IRN
+Iran,Asia,Composite_Accessibility,0.13470980239588362,88903557.64986987,IRN
+Iraq,Asia,High_Intensity_Sports_accessibility,0.18074261030073036,43549442.14630307,IRQ
+Iraq,Asia,Medium_Intensity_Sports_accessibility,0.1816922710081238,43549442.14630307,IRQ
+Iraq,Asia,Low_Intensity_Sports_accessibility,1.2377295241383095,43549442.14630307,IRQ
+Iraq,Asia,Composite_Accessibility,-0.29376674884139253,43549442.14630307,IRQ
+Ireland_And_Northern_Ireland,Europe,High_Intensity_Sports_accessibility,17.479277226650144,5038981.002247703,IRL
+Ireland_And_Northern_Ireland,Europe,Medium_Intensity_Sports_accessibility,27.025082253475066,5038981.002247703,IRL
+Ireland_And_Northern_Ireland,Europe,Low_Intensity_Sports_accessibility,24.825632412958484,5038981.002247703,IRL
+Ireland_And_Northern_Ireland,Europe,Composite_Accessibility,3.167813896648594,5038981.002247703,IRL
+Isle_Of_Man,Europe,High_Intensity_Sports_accessibility,5.0360094695384685,82583.11137499947,IMN
+Isle_Of_Man,Europe,Medium_Intensity_Sports_accessibility,20.511316030692498,82583.11137499947,IMN
+Isle_Of_Man,Europe,Low_Intensity_Sports_accessibility,35.6296912167786,82583.11137499947,IMN
+Isle_Of_Man,Europe,Composite_Accessibility,2.7324205299707676,82583.11137499947,IMN
+Israel,Asia,High_Intensity_Sports_accessibility,0.7967840553412704,8834455.66655895,ISR
+Israel,Asia,Medium_Intensity_Sports_accessibility,0.6807513770057364,8834455.66655895,ISR
+Israel,Asia,Low_Intensity_Sports_accessibility,9.613099948670488,8834455.66655895,ISR
+Israel,Asia,Composite_Accessibility,0.6494582931300921,8834455.66655895,ISR
+Italy,Europe,High_Intensity_Sports_accessibility,3.395173221323462,59491535.46481358,ITA
+Italy,Europe,Medium_Intensity_Sports_accessibility,26.360324468176874,59491535.46481358,ITA
+Italy,Europe,Low_Intensity_Sports_accessibility,12.705329696534852,59491535.46481358,ITA
+Italy,Europe,Composite_Accessibility,1.5355647273255872,59491535.46481358,ITA
+Ivory_Coast,Africa,High_Intensity_Sports_accessibility,0.15980763503046955,29992173.370339334,CIV
+Ivory_Coast,Africa,Medium_Intensity_Sports_accessibility,0.1683541825057,29992173.370339334,CIV
+Ivory_Coast,Africa,Low_Intensity_Sports_accessibility,1.349384093495363,29992173.370339334,CIV
+Ivory_Coast,Africa,Composite_Accessibility,-0.39350402800392265,29992173.370339334,CIV
+Jamaica,North America,High_Intensity_Sports_accessibility,0.41205306513270495,2817088.1611352093,JAM
+Jamaica,North America,Medium_Intensity_Sports_accessibility,0.804295818378565,2817088.1611352093,JAM
+Jamaica,North America,Low_Intensity_Sports_accessibility,2.124313430406022,2817088.1611352093,JAM
+Jamaica,North America,Composite_Accessibility,0.0202697227781853,2817088.1611352093,JAM
+Japan,Asia,High_Intensity_Sports_accessibility,0.7927592715113426,124905872.72697105,JPN
+Japan,Asia,Medium_Intensity_Sports_accessibility,4.53837601639377,124905872.72697105,JPN
+Japan,Asia,Low_Intensity_Sports_accessibility,10.921252686684111,124905872.72697105,JPN
+Japan,Asia,Composite_Accessibility,0.7043394997706853,124905872.72697105,JPN
+Jordan,Asia,High_Intensity_Sports_accessibility,0.06303432620331577,11163265.805532267,JOR
+Jordan,Asia,Medium_Intensity_Sports_accessibility,0.2059996465680869,11163265.805532267,JOR
+Jordan,Asia,Low_Intensity_Sports_accessibility,0.6060272322834076,11163265.805532267,JOR
+Jordan,Asia,Composite_Accessibility,-0.44642705754100687,11163265.805532267,JOR
+Kazakhstan,Asia,High_Intensity_Sports_accessibility,0.559038667374378,19870653.82592537,KAZ
+Kazakhstan,Asia,Medium_Intensity_Sports_accessibility,2.107024958084671,19870653.82592537,KAZ
+Kazakhstan,Asia,Low_Intensity_Sports_accessibility,5.462474578840638,19870653.82592537,KAZ
+Kazakhstan,Asia,Composite_Accessibility,0.10203652385633487,19870653.82592537,KAZ
+Kenya,Africa,High_Intensity_Sports_accessibility,0.07700191363648527,53595162.804803334,KEN
+Kenya,Africa,Medium_Intensity_Sports_accessibility,0.23187302517210365,53595162.804803334,KEN
+Kenya,Africa,Low_Intensity_Sports_accessibility,3.3086717852586927,53595162.804803334,KEN
+Kenya,Africa,Composite_Accessibility,-0.40717647250305306,53595162.804803334,KEN
+Kuwait,Asia,High_Intensity_Sports_accessibility,0.287424902310264,4351143.938504033,KWT
+Kuwait,Asia,Medium_Intensity_Sports_accessibility,1.2176522309527902,4351143.938504033,KWT
+Kuwait,Asia,Low_Intensity_Sports_accessibility,1.9686124059069388,4351143.938504033,KWT
+Kuwait,Asia,Composite_Accessibility,-0.046950344875281456,4351143.938504033,KWT
+Kyrgyzstan,Asia,High_Intensity_Sports_accessibility,1.438592128992002,6841088.857445747,KGZ
+Kyrgyzstan,Asia,Medium_Intensity_Sports_accessibility,1.3555675519316899,6841088.857445747,KGZ
+Kyrgyzstan,Asia,Low_Intensity_Sports_accessibility,10.45462579797098,6841088.857445747,KGZ
+Kyrgyzstan,Asia,Composite_Accessibility,-0.03526585756473983,6841088.857445747,KGZ
+Laos,Asia,High_Intensity_Sports_accessibility,0.10748652469583028,7482453.73240912,LAO
+Laos,Asia,Medium_Intensity_Sports_accessibility,0.23875339927722333,7482453.73240912,LAO
+Laos,Asia,Low_Intensity_Sports_accessibility,0.4985883486066832,7482453.73240912,LAO
+Laos,Asia,Composite_Accessibility,-0.45743982458715404,7482453.73240912,LAO
+Latvia,Europe,High_Intensity_Sports_accessibility,2.3340354940294423,1875151.3199758667,LVA
+Latvia,Europe,Medium_Intensity_Sports_accessibility,4.3561007319979606,1875151.3199758667,LVA
+Latvia,Europe,Low_Intensity_Sports_accessibility,36.048055187983486,1875151.3199758667,LVA
+Latvia,Europe,Composite_Accessibility,1.44531867144244,1875151.3199758667,LVA
+Lebanon,Asia,High_Intensity_Sports_accessibility,0.16730101440901693,5704813.5151010025,LBN
+Lebanon,Asia,Medium_Intensity_Sports_accessibility,1.5016072540965832,5704813.5151010025,LBN
+Lebanon,Asia,Low_Intensity_Sports_accessibility,0.6077174467056264,5704813.5151010025,LBN
+Lebanon,Asia,Composite_Accessibility,-0.29380566008518294,5704813.5151010025,LBN
+Lesotho,Africa,High_Intensity_Sports_accessibility,0.9619590401855814,2273471.073401479,LSO
+Lesotho,Africa,Medium_Intensity_Sports_accessibility,0.2500881659032288,2273471.073401479,LSO
+Lesotho,Africa,Low_Intensity_Sports_accessibility,3.213240170837214,2273471.073401479,LSO
+Lesotho,Africa,Composite_Accessibility,0.04889426858810876,2273471.073401479,LSO
+Liberia,Africa,High_Intensity_Sports_accessibility,0.4090274577200046,5280285.497728935,LBR
+Liberia,Africa,Medium_Intensity_Sports_accessibility,0.03002789601269717,5280285.497728935,LBR
+Liberia,Africa,Low_Intensity_Sports_accessibility,0.2107394876402608,5280285.497728935,LBR
+Liberia,Africa,Composite_Accessibility,-0.41057022678778987,5280285.497728935,LBR
+Libya,Africa,High_Intensity_Sports_accessibility,0.5024688649917257,7160230.289907603,LBY
+Libya,Africa,Medium_Intensity_Sports_accessibility,0.7470795137350617,7160230.289907603,LBY
+Libya,Africa,Low_Intensity_Sports_accessibility,1.635610984210451,7160230.289907603,LBY
+Libya,Africa,Composite_Accessibility,-0.07711309494076883,7160230.289907603,LBY
+Liechtenstein,Europe,High_Intensity_Sports_accessibility,8.74278635626464,39136.04768756738,LIE
+Liechtenstein,Europe,Medium_Intensity_Sports_accessibility,104.1527618348273,39136.04768756738,LIE
+Liechtenstein,Europe,Low_Intensity_Sports_accessibility,4.672300679691573,39136.04768756738,LIE
+Liechtenstein,Europe,Composite_Accessibility,2.716570882717698,39136.04768756738,LIE
+Lithuania,Europe,High_Intensity_Sports_accessibility,2.1039499633603236,2790666.9469095003,LTU
+Lithuania,Europe,Medium_Intensity_Sports_accessibility,1.804780313990902,2790666.9469095003,LTU
+Lithuania,Europe,Low_Intensity_Sports_accessibility,16.486859080583734,2790666.9469095003,LTU
+Lithuania,Europe,Composite_Accessibility,1.0981778897445158,2790666.9469095003,LTU
+Luxembourg,Europe,High_Intensity_Sports_accessibility,3.777093795958272,645112.036700278,LUX
+Luxembourg,Europe,Medium_Intensity_Sports_accessibility,4.063306315224007,645112.036700278,LUX
+Luxembourg,Europe,Low_Intensity_Sports_accessibility,12.4512771475669,645112.036700278,LUX
+Luxembourg,Europe,Composite_Accessibility,1.995574184514316,645112.036700278,LUX
+Macedonia,Europe,High_Intensity_Sports_accessibility,1.2335130298622583,1844374.6993485165,MKD
+Macedonia,Europe,Medium_Intensity_Sports_accessibility,1.8643726868765516,1844374.6993485165,MKD
+Macedonia,Europe,Low_Intensity_Sports_accessibility,4.163714507756993,1844374.6993485165,MKD
+Macedonia,Europe,Composite_Accessibility,0.42801185260315355,1844374.6993485165,MKD
+Madagascar,Africa,High_Intensity_Sports_accessibility,0.11043428034640877,29967528.152657624,MDG
+Madagascar,Africa,Medium_Intensity_Sports_accessibility,0.052184937328391176,29967528.152657624,MDG
+Madagascar,Africa,Low_Intensity_Sports_accessibility,0.3653292501113189,29967528.152657624,MDG
+Madagascar,Africa,Composite_Accessibility,-0.4952196961097179,29967528.152657624,MDG
+Malawi,Africa,High_Intensity_Sports_accessibility,0.078746754993262,20295341.194535572,MWI
+Malawi,Africa,Medium_Intensity_Sports_accessibility,0.06492625671989109,20295341.194535572,MWI
+Malawi,Africa,Low_Intensity_Sports_accessibility,0.3705341189302668,20295341.194535572,MWI
+Malawi,Africa,Composite_Accessibility,-0.5069929751915695,20295341.194535572,MWI
+Malaysia,Asia,High_Intensity_Sports_accessibility,0.5739834039716036,34356358.09528432,MYS
+Malaysia,Asia,Medium_Intensity_Sports_accessibility,0.9360216325652894,34356358.09528432,MYS
+Malaysia,Asia,Low_Intensity_Sports_accessibility,5.793473079487832,34356358.09528432,MYS
+Malaysia,Asia,Composite_Accessibility,0.2169109189103972,34356358.09528432,MYS
+Maldives,Asia,High_Intensity_Sports_accessibility,3.0243096066446937,371183.06458822096,MDV
+Maldives,Asia,Medium_Intensity_Sports_accessibility,0.9684231982175332,371183.06458822096,MDV
+Maldives,Asia,Low_Intensity_Sports_accessibility,1.8548255226000783,371183.06458822096,MDV
+Maldives,Asia,Composite_Accessibility,0.36644872599793926,371183.06458822096,MDV
+Mali,Africa,High_Intensity_Sports_accessibility,0.14197621764552823,22726970.201175176,MLI
+Mali,Africa,Medium_Intensity_Sports_accessibility,0.06193462749479633,22726970.201175176,MLI
+Mali,Africa,Low_Intensity_Sports_accessibility,0.2409087693712996,22726970.201175176,MLI
+Mali,Africa,Composite_Accessibility,-0.463078023549401,22726970.201175176,MLI
+Malta,Europe,High_Intensity_Sports_accessibility,1.326675277225045,515587.4250302315,MLT
+Malta,Europe,Medium_Intensity_Sports_accessibility,1.274113628999714,515587.4250302315,MLT
+Malta,Europe,Low_Intensity_Sports_accessibility,6.9520219263605645,515587.4250302315,MLT
+Malta,Europe,Composite_Accessibility,0.9343044365324669,515587.4250302315,MLT
+Marshall_Islands,Oceania,High_Intensity_Sports_accessibility,3.032401892815046,17479.443992665103,MHL
+Marshall_Islands,Oceania,Medium_Intensity_Sports_accessibility,16.15018094797274,17479.443992665103,MHL
+Marshall_Islands,Oceania,Low_Intensity_Sports_accessibility,22.286724830688236,17479.443992665103,MHL
+Marshall_Islands,Oceania,Composite_Accessibility,1.3225511232310123,17479.443992665103,MHL
+Mauritania,Africa,High_Intensity_Sports_accessibility,0.13484225269653569,4789143.946979982,MRT
+Mauritania,Africa,Medium_Intensity_Sports_accessibility,0.12383573894743886,4789143.946979982,MRT
+Mauritania,Africa,Low_Intensity_Sports_accessibility,2.218436134354956,4789143.946979982,MRT
+Mauritania,Africa,Composite_Accessibility,-0.3863019836409804,4789143.946979982,MRT
+Mauritius,Africa,High_Intensity_Sports_accessibility,1.3923122176636007,1275747.5443959155,MUS
+Mauritius,Africa,Medium_Intensity_Sports_accessibility,1.2223031408477012,1275747.5443959155,MUS
+Mauritius,Africa,Low_Intensity_Sports_accessibility,1.6122188423065575,1275747.5443959155,MUS
+Mauritius,Africa,Composite_Accessibility,0.45485399500825413,1275747.5443959155,MUS
+Mexico,North America,High_Intensity_Sports_accessibility,0.721251778133807,127954044.21030918,MEX
+Mexico,North America,Medium_Intensity_Sports_accessibility,0.877562890881128,127954044.21030918,MEX
+Mexico,North America,Low_Intensity_Sports_accessibility,3.69216822059807,127954044.21030918,MEX
+Mexico,North America,Composite_Accessibility,0.25898267652978163,127954044.21030918,MEX
+Micronesia,Oceania,High_Intensity_Sports_accessibility,0.35743161127214723,70628.69483524718,FSM
+Micronesia,Oceania,Medium_Intensity_Sports_accessibility,1.2536799341222429,70628.69483524718,FSM
+Micronesia,Oceania,Low_Intensity_Sports_accessibility,0.4366947971926265,70628.69483524718,FSM
+Micronesia,Oceania,Composite_Accessibility,-0.028227729046930897,70628.69483524718,FSM
+Moldova,Europe,High_Intensity_Sports_accessibility,1.815423474803062,2999164.6785800615,MDA
+Moldova,Europe,Medium_Intensity_Sports_accessibility,1.6360395140145814,2999164.6785800615,MDA
+Moldova,Europe,Low_Intensity_Sports_accessibility,25.06798201308078,2999164.6785800615,MDA
+Moldova,Europe,Composite_Accessibility,1.0003070681807373,2999164.6785800615,MDA
+Monaco,Europe,High_Intensity_Sports_accessibility,1.5142992448516348,38474.904296875,MCO
+Monaco,Europe,Medium_Intensity_Sports_accessibility,0.5852276077166053,38474.904296875,MCO
+Monaco,Europe,Low_Intensity_Sports_accessibility,5.243719945009839,38474.904296875,MCO
+Monaco,Europe,Composite_Accessibility,0.8024859654003156,38474.904296875,MCO
+Mongolia,Asia,High_Intensity_Sports_accessibility,0.19238427676865963,3362434.998935298,MNG
+Mongolia,Asia,Medium_Intensity_Sports_accessibility,0.4606657120543492,3362434.998935298,MNG
+Mongolia,Asia,Low_Intensity_Sports_accessibility,4.248860164505673,3362434.998935298,MNG
+Mongolia,Asia,Composite_Accessibility,-0.11950812649836394,3362434.998935298,MNG
+Montenegro,Europe,High_Intensity_Sports_accessibility,1.4608753313217349,589327.3135398293,MNE
+Montenegro,Europe,Medium_Intensity_Sports_accessibility,16.521095924012066,589327.3135398293,MNE
+Montenegro,Europe,Low_Intensity_Sports_accessibility,3.5218137838871137,589327.3135398293,MNE
+Montenegro,Europe,Composite_Accessibility,0.554538768097615,589327.3135398293,MNE
+Morocco,Africa,High_Intensity_Sports_accessibility,0.20267962932476735,37052411.907849625,MAR
+Morocco,Africa,Medium_Intensity_Sports_accessibility,0.38003217312039267,37052411.907849625,MAR
+Morocco,Africa,Low_Intensity_Sports_accessibility,2.0044435251623667,37052411.907849625,MAR
+Morocco,Africa,Composite_Accessibility,-0.28507239617240926,37052411.907849625,MAR
+Mozambique,Africa,High_Intensity_Sports_accessibility,0.09522126891524764,32093408.229214244,MOZ
+Mozambique,Africa,Medium_Intensity_Sports_accessibility,0.0578372520147263,32093408.229214244,MOZ
+Mozambique,Africa,Low_Intensity_Sports_accessibility,0.13724268175031604,32093408.229214244,MOZ
+Mozambique,Africa,Composite_Accessibility,-0.5073635591456835,32093408.229214244,MOZ
+Myanmar,Asia,High_Intensity_Sports_accessibility,0.10019879138750461,53365203.21651558,MMR
+Myanmar,Asia,Medium_Intensity_Sports_accessibility,0.24147125506311323,53365203.21651558,MMR
+Myanmar,Asia,Low_Intensity_Sports_accessibility,0.6558855165015157,53365203.21651558,MMR
+Myanmar,Asia,Composite_Accessibility,-0.4326042036542395,53365203.21651558,MMR
+Namibia,Africa,High_Intensity_Sports_accessibility,0.6502595507784956,2848709.782858021,NAM
+Namibia,Africa,Medium_Intensity_Sports_accessibility,2.2023899885769045,2848709.782858021,NAM
+Namibia,Africa,Low_Intensity_Sports_accessibility,2.8602308970995907,2848709.782858021,NAM
+Namibia,Africa,Composite_Accessibility,0.11144992253516046,2848709.782858021,NAM
+Nauru,Oceania,High_Intensity_Sports_accessibility,4.621706711384915,7838.729309141636,NRU
+Nauru,Oceania,Medium_Intensity_Sports_accessibility,0.4576108216853999,7838.729309141636,NRU
+Nauru,Oceania,Low_Intensity_Sports_accessibility,25.040768171084498,7838.729309141636,NRU
+Nauru,Oceania,Composite_Accessibility,1.7012234595345352,7838.729309141636,NRU
+Nepal,Asia,High_Intensity_Sports_accessibility,0.05639479130738683,29632902.908247203,NPL
+Nepal,Asia,Medium_Intensity_Sports_accessibility,0.1687284042014408,29632902.908247203,NPL
+Nepal,Asia,Low_Intensity_Sports_accessibility,0.7109805088706703,29632902.908247203,NPL
+Nepal,Asia,Composite_Accessibility,-0.4416247745992008,29632902.908247203,NPL
+Netherlands,Europe,High_Intensity_Sports_accessibility,5.73270553282102,17711622.341961514,NLD
+Netherlands,Europe,Medium_Intensity_Sports_accessibility,4.929865995650634,17711622.341961514,NLD
+Netherlands,Europe,Low_Intensity_Sports_accessibility,25.227059316897197,17711622.341961514,NLD
+Netherlands,Europe,Composite_Accessibility,2.2969238024086422,17711622.341961514,NLD
+New_Caledonia,Oceania,High_Intensity_Sports_accessibility,4.689107293850328,253592.8756705696,NCL
+New_Caledonia,Oceania,Medium_Intensity_Sports_accessibility,10.288618778195419,253592.8756705696,NCL
+New_Caledonia,Oceania,Low_Intensity_Sports_accessibility,54.663187967556745,253592.8756705696,NCL
+New_Caledonia,Oceania,Composite_Accessibility,1.8936161881661158,253592.8756705696,NCL
+New_Zealand,Oceania,High_Intensity_Sports_accessibility,11.27336889645596,5089898.1050615255,NZL
+New_Zealand,Oceania,Medium_Intensity_Sports_accessibility,15.573381741871906,5089898.1050615255,NZL
+New_Zealand,Oceania,Low_Intensity_Sports_accessibility,84.0901418909827,5089898.1050615255,NZL
+New_Zealand,Oceania,Composite_Accessibility,2.3465645495290937,5089898.1050615255,NZL
+Nicaragua,North America,High_Intensity_Sports_accessibility,0.22507017110188896,6674376.936067779,NIC
+Nicaragua,North America,Medium_Intensity_Sports_accessibility,0.6568828298672916,6674376.936067779,NIC
+Nicaragua,North America,Low_Intensity_Sports_accessibility,6.921224479375262,6674376.936067779,NIC
+Nicaragua,North America,Composite_Accessibility,-0.15700898727454493,6674376.936067779,NIC
+Niger,Africa,High_Intensity_Sports_accessibility,0.028827721138742792,24791346.909514654,NER
+Niger,Africa,Medium_Intensity_Sports_accessibility,0.05808027770098065,24791346.909514654,NER
+Niger,Africa,Low_Intensity_Sports_accessibility,0.37388892644796173,24791346.909514654,NER
+Niger,Africa,Composite_Accessibility,-0.5387677473563494,24791346.909514654,NER
+Nigeria,Africa,High_Intensity_Sports_accessibility,0.018615747773303708,220677345.94703257,NGA
+Nigeria,Africa,Medium_Intensity_Sports_accessibility,0.03003856537278216,220677345.94703257,NGA
+Nigeria,Africa,Low_Intensity_Sports_accessibility,0.23068037694895557,220677345.94703257,NGA
+Nigeria,Africa,Composite_Accessibility,-0.5549908164652678,220677345.94703257,NGA
+Niue,Oceania,High_Intensity_Sports_accessibility,0.2399687437979543,1823.0000029808932,NIU
+Niue,Oceania,Medium_Intensity_Sports_accessibility,0.005738385239529394,1823.0000029808932,NIU
+Niue,Oceania,Low_Intensity_Sports_accessibility,80.19247442503985,1823.0000029808932,NIU
+Niue,Oceania,Composite_Accessibility,0.5975771831425006,1823.0000029808932,NIU
+North_Korea,Asia,High_Intensity_Sports_accessibility,0.5326134052415592,26183095.906387113,PRK
+North_Korea,Asia,Medium_Intensity_Sports_accessibility,0.12901438150690736,26183095.906387113,PRK
+North_Korea,Asia,Low_Intensity_Sports_accessibility,0.8900272679394622,26183095.906387113,PRK
+North_Korea,Asia,Composite_Accessibility,-0.427494641929309,26183095.906387113,PRK
+Norway,Europe,High_Intensity_Sports_accessibility,8.562183733953233,5222734.290001662,NOR
+Norway,Europe,Medium_Intensity_Sports_accessibility,21.986583266740844,5222734.290001662,NOR
+Norway,Europe,Low_Intensity_Sports_accessibility,11.855222890979741,5222734.290001662,NOR
+Norway,Europe,Composite_Accessibility,1.99035832369283,5222734.290001662,NOR
+Oman,Asia,High_Intensity_Sports_accessibility,0.5606528076010086,4497535.479008175,OMN
+Oman,Asia,Medium_Intensity_Sports_accessibility,2.9388861755363616,4497535.479008175,OMN
+Oman,Asia,Low_Intensity_Sports_accessibility,3.6215290139402097,4497535.479008175,OMN
+Oman,Asia,Composite_Accessibility,0.09307259614144361,4497535.479008175,OMN
+Pakistan,Asia,High_Intensity_Sports_accessibility,0.01249146391867143,235941133.4126862,PAK
+Pakistan,Asia,Medium_Intensity_Sports_accessibility,0.0771246496005572,235941133.4126862,PAK
+Pakistan,Asia,Low_Intensity_Sports_accessibility,0.3128167803635626,235941133.4126862,PAK
+Pakistan,Asia,Composite_Accessibility,-0.5174318551065691,235941133.4126862,PAK
+Palau,Oceania,High_Intensity_Sports_accessibility,0.05695988485032691,15779.352679348376,PLW
+Palau,Oceania,Medium_Intensity_Sports_accessibility,2.3539421572026615,15779.352679348376,PLW
+Palau,Oceania,Low_Intensity_Sports_accessibility,3.69211374745137,15779.352679348376,PLW
+Palau,Oceania,Composite_Accessibility,-0.2892956071242021,15779.352679348376,PLW
+Panama,North America,High_Intensity_Sports_accessibility,0.663854092560882,4332080.902119968,PAN
+Panama,North America,Medium_Intensity_Sports_accessibility,1.221253691169268,4332080.902119968,PAN
+Panama,North America,Low_Intensity_Sports_accessibility,2.407029368757334,4332080.902119968,PAN
+Panama,North America,Composite_Accessibility,0.18640706252447564,4332080.902119968,PAN
+Papua_New_Guinea,Oceania,High_Intensity_Sports_accessibility,0.22556855616040683,9900235.070793157,PNG
+Papua_New_Guinea,Oceania,Medium_Intensity_Sports_accessibility,0.08760258376684882,9900235.070793157,PNG
+Papua_New_Guinea,Oceania,Low_Intensity_Sports_accessibility,2.000083285855947,9900235.070793157,PNG
+Papua_New_Guinea,Oceania,Composite_Accessibility,-0.26652327785194363,9900235.070793157,PNG
+Paraguay,South America,High_Intensity_Sports_accessibility,1.121155059479631,6713548.90470098,PRY
+Paraguay,South America,Medium_Intensity_Sports_accessibility,1.7595743428750026,6713548.90470098,PRY
+Paraguay,South America,Low_Intensity_Sports_accessibility,6.615546856751186,6713548.90470098,PRY
+Paraguay,South America,Composite_Accessibility,0.5248534672829658,6713548.90470098,PRY
+Peru,South America,High_Intensity_Sports_accessibility,1.1053852753313829,33244190.1630273,PER
+Peru,South America,Medium_Intensity_Sports_accessibility,0.541762452342361,33244190.1630273,PER
+Peru,South America,Low_Intensity_Sports_accessibility,2.5363465175384032,33244190.1630273,PER
+Peru,South America,Composite_Accessibility,0.28712465881461424,33244190.1630273,PER
+Philippines,Asia,High_Intensity_Sports_accessibility,0.11300926795616872,110869357.81810492,PHL
+Philippines,Asia,Medium_Intensity_Sports_accessibility,0.3187402109576441,110869357.81810492,PHL
+Philippines,Asia,Low_Intensity_Sports_accessibility,0.49560539486022254,110869357.81810492,PHL
+Philippines,Asia,Composite_Accessibility,-0.369709416600627,110869357.81810492,PHL
+Poland,Europe,High_Intensity_Sports_accessibility,2.8327666550966613,37951375.36269756,POL
+Poland,Europe,Medium_Intensity_Sports_accessibility,2.998815866050559,37951375.36269756,POL
+Poland,Europe,Low_Intensity_Sports_accessibility,13.523517890183982,37951375.36269756,POL
+Poland,Europe,Composite_Accessibility,1.3525905366949174,37951375.36269756,POL
+Portugal,Europe,High_Intensity_Sports_accessibility,3.009690952806611,10243120.79955954,PRT
+Portugal,Europe,Medium_Intensity_Sports_accessibility,3.2823014851662617,10243120.79955954,PRT
+Portugal,Europe,Low_Intensity_Sports_accessibility,10.513739294834664,10243120.79955954,PRT
+Portugal,Europe,Composite_Accessibility,1.379718985254734,10243120.79955954,PRT
+Qatar,Asia,High_Intensity_Sports_accessibility,0.5224271591322093,2838042.200853457,QAT
+Qatar,Asia,Medium_Intensity_Sports_accessibility,9.602622257965345,2838042.200853457,QAT
+Qatar,Asia,Low_Intensity_Sports_accessibility,5.464431249747307,2838042.200853457,QAT
+Qatar,Asia,Composite_Accessibility,0.726375597470936,2838042.200853457,QAT
+Romania,Europe,High_Intensity_Sports_accessibility,1.3836340773755025,19159417.13629895,ROU
+Romania,Europe,Medium_Intensity_Sports_accessibility,2.1812123564500356,19159417.13629895,ROU
+Romania,Europe,Low_Intensity_Sports_accessibility,5.332072930743094,19159417.13629895,ROU
+Romania,Europe,Composite_Accessibility,0.33059260489099107,19159417.13629895,ROU
+Russia,Europe,High_Intensity_Sports_accessibility,1.1509536135594793,145193862.49356025,RUS
+Russia,Europe,Medium_Intensity_Sports_accessibility,1.8055173903785056,145193862.49356025,RUS
+Russia,Europe,Low_Intensity_Sports_accessibility,8.518784596795713,145193862.49356025,RUS
+Russia,Europe,Composite_Accessibility,0.488703433884377,145193862.49356025,RUS
+Rwanda,Africa,High_Intensity_Sports_accessibility,0.037173661166960976,13491451.39105843,RWA
+Rwanda,Africa,Medium_Intensity_Sports_accessibility,0.08528141279215676,13491451.39105843,RWA
+Rwanda,Africa,Low_Intensity_Sports_accessibility,0.20633246193350363,13491451.39105843,RWA
+Rwanda,Africa,Composite_Accessibility,-0.5147878206126244,13491451.39105843,RWA
+Samoa,Oceania,High_Intensity_Sports_accessibility,1.6057549429296043,205520.35048755875,WSM
+Samoa,Oceania,Medium_Intensity_Sports_accessibility,3.5190339650036355,205520.35048755875,WSM
+Samoa,Oceania,Low_Intensity_Sports_accessibility,7.9200620343114805,205520.35048755875,WSM
+Samoa,Oceania,Composite_Accessibility,0.8735353604692147,205520.35048755875,WSM
+Sao_Tome_And_Principe,Africa,High_Intensity_Sports_accessibility,0.7218898163504502,215874.10737720388,STP
+Sao_Tome_And_Principe,Africa,Medium_Intensity_Sports_accessibility,0.27039941645916327,215874.10737720388,STP
+Sao_Tome_And_Principe,Africa,Low_Intensity_Sports_accessibility,0.5875713245040844,215874.10737720388,STP
+Sao_Tome_And_Principe,Africa,Composite_Accessibility,-0.0030920093156611675,215874.10737720388,STP
+Saudi Arabia,Asia,High_Intensity_Sports_accessibility,0.38576043268278143,31438647.52407319,SAU
+Saudi Arabia,Asia,Medium_Intensity_Sports_accessibility,1.9774099395116869,31438647.52407319,SAU
+Saudi Arabia,Asia,Low_Intensity_Sports_accessibility,9.207588452354242,31438647.52407319,SAU
+Saudi Arabia,Asia,Composite_Accessibility,-0.06349671587585184,31438647.52407319,SAU
+Senegal,Africa,High_Intensity_Sports_accessibility,0.41324433988520065,17323105.040204637,SEN
+Senegal,Africa,Medium_Intensity_Sports_accessibility,0.2720485378602211,17323105.040204637,SEN
+Senegal,Africa,Low_Intensity_Sports_accessibility,0.7166799639148556,17323105.040204637,SEN
+Senegal,Africa,Composite_Accessibility,-0.2605572369735652,17323105.040204637,SEN
+Serbia,Europe,High_Intensity_Sports_accessibility,2.0272945844293906,6794038.97343109,SRB
+Serbia,Europe,Medium_Intensity_Sports_accessibility,3.4072126470365673,6794038.97343109,SRB
+Serbia,Europe,Low_Intensity_Sports_accessibility,5.342601821205397,6794038.97343109,SRB
+Serbia,Europe,Composite_Accessibility,0.7865147999399993,6794038.97343109,SRB
+Seychelles,Africa,High_Intensity_Sports_accessibility,0.981036064061719,117178.69553123956,SYC
+Seychelles,Africa,Medium_Intensity_Sports_accessibility,1.9199401647513612,117178.69553123956,SYC
+Seychelles,Africa,Low_Intensity_Sports_accessibility,5.982912803076261,117178.69553123956,SYC
+Seychelles,Africa,Composite_Accessibility,0.5941852599805838,117178.69553123956,SYC
+Sierra_Leone,Africa,High_Intensity_Sports_accessibility,0.07047773242848769,8158123.068027521,SLE
+Sierra_Leone,Africa,Medium_Intensity_Sports_accessibility,0.012685047466473974,8158123.068027521,SLE
+Sierra_Leone,Africa,Low_Intensity_Sports_accessibility,0.3089861356475927,8158123.068027521,SLE
+Sierra_Leone,Africa,Composite_Accessibility,-0.515747750686605,8158123.068027521,SLE
+Singapore,Asia,High_Intensity_Sports_accessibility,0.46010985592254805,5503695.013569778,SGP
+Singapore,Asia,Medium_Intensity_Sports_accessibility,1.0511950282124134,5503695.013569778,SGP
+Singapore,Asia,Low_Intensity_Sports_accessibility,5.153322343713237,5503695.013569778,SGP
+Singapore,Asia,Composite_Accessibility,0.5103394590300743,5503695.013569778,SGP
+Slovakia,Europe,High_Intensity_Sports_accessibility,7.466021600604188,5429852.09578275,SVK
+Slovakia,Europe,Medium_Intensity_Sports_accessibility,10.370570230920356,5429852.09578275,SVK
+Slovakia,Europe,Low_Intensity_Sports_accessibility,13.166620063086496,5429852.09578275,SVK
+Slovakia,Europe,Composite_Accessibility,1.6895140013053427,5429852.09578275,SVK
+Slovenia,Europe,High_Intensity_Sports_accessibility,7.566608950493323,2111089.1597977416,SVN
+Slovenia,Europe,Medium_Intensity_Sports_accessibility,21.291921606503053,2111089.1597977416,SVN
+Slovenia,Europe,Low_Intensity_Sports_accessibility,5.678030359218292,2111089.1597977416,SVN
+Slovenia,Europe,Composite_Accessibility,1.1787706647024307,2111089.1597977416,SVN
+Solomon_Islands,Oceania,High_Intensity_Sports_accessibility,0.1272556592208632,720417.9814683611,SLB
+Solomon_Islands,Oceania,Medium_Intensity_Sports_accessibility,0.08770306133012375,720417.9814683611,SLB
+Solomon_Islands,Oceania,Low_Intensity_Sports_accessibility,0.3261470987791657,720417.9814683611,SLB
+Solomon_Islands,Oceania,Composite_Accessibility,-0.4684690419990831,720417.9814683611,SLB
+Somalia,Africa,High_Intensity_Sports_accessibility,0.035686118304624516,17409164.815889895,SOM
+Somalia,Africa,Medium_Intensity_Sports_accessibility,0.011965245649773954,17409164.815889895,SOM
+Somalia,Africa,Low_Intensity_Sports_accessibility,0.03512730837396812,17409164.815889895,SOM
+Somalia,Africa,Composite_Accessibility,-0.5628802454854094,17409164.815889895,SOM
+South_Africa,Africa,High_Intensity_Sports_accessibility,0.47251675813122124,61912795.1570664,ZAF
+South_Africa,Africa,Medium_Intensity_Sports_accessibility,1.7340652038849977,61912795.1570664,ZAF
+South_Africa,Africa,Low_Intensity_Sports_accessibility,3.858151456524772,61912795.1570664,ZAF
+South_Africa,Africa,Composite_Accessibility,0.07721147828150028,61912795.1570664,ZAF
+South_Korea,Asia,High_Intensity_Sports_accessibility,0.750280660844202,51111266.441129774,KOR
+South_Korea,Asia,Medium_Intensity_Sports_accessibility,1.3835869974464885,51111266.441129774,KOR
+South_Korea,Asia,Low_Intensity_Sports_accessibility,17.81335902919021,51111266.441129774,KOR
+South_Korea,Asia,Composite_Accessibility,0.45486874377548636,51111266.441129774,KOR
+South_Sudan,Africa,High_Intensity_Sports_accessibility,0.08254485233210086,10870027.324093627,SSD
+South_Sudan,Africa,Medium_Intensity_Sports_accessibility,0.029458494497917116,10870027.324093627,SSD
+South_Sudan,Africa,Low_Intensity_Sports_accessibility,0.09174614209769674,10870027.324093627,SSD
+South_Sudan,Africa,Composite_Accessibility,-0.5272600733108752,10870027.324093627,SSD
+Spain,Europe,High_Intensity_Sports_accessibility,3.2327619014277476,47419002.211092114,ESP
+Spain,Europe,Medium_Intensity_Sports_accessibility,5.605220162722335,47419002.211092114,ESP
+Spain,Europe,Low_Intensity_Sports_accessibility,11.474764591501797,47419002.211092114,ESP
+Spain,Europe,Composite_Accessibility,1.3843157740558625,47419002.211092114,ESP
+Sri_Lanka,Asia,High_Intensity_Sports_accessibility,0.04462184147444388,22607221.053588975,LKA
+Sri_Lanka,Asia,Medium_Intensity_Sports_accessibility,0.5340416144423723,22607221.053588975,LKA
+Sri_Lanka,Asia,Low_Intensity_Sports_accessibility,0.7710336325265682,22607221.053588975,LKA
+Sri_Lanka,Asia,Composite_Accessibility,-0.30175695485683707,22607221.053588975,LKA
+Sudan,Africa,High_Intensity_Sports_accessibility,0.05540161096363738,48601025.326171406,SDN
+Sudan,Africa,Medium_Intensity_Sports_accessibility,0.04302688126673831,48601025.326171406,SDN
+Sudan,Africa,Low_Intensity_Sports_accessibility,0.29806691148809283,48601025.326171406,SDN
+Sudan,Africa,Composite_Accessibility,-0.5318658827679034,48601025.326171406,SDN
+Suriname,South America,High_Intensity_Sports_accessibility,1.417402823733772,618154.7049937594,SUR
+Suriname,South America,Medium_Intensity_Sports_accessibility,0.9539285421746962,618154.7049937594,SUR
+Suriname,South America,Low_Intensity_Sports_accessibility,1.9851791226674809,618154.7049937594,SUR
+Suriname,South America,Composite_Accessibility,0.39542988908792553,618154.7049937594,SUR
+Sweden,Europe,High_Intensity_Sports_accessibility,5.949753388967431,10288989.967486532,SWE
+Sweden,Europe,Medium_Intensity_Sports_accessibility,33.32708646364878,10288989.967486532,SWE
+Sweden,Europe,Low_Intensity_Sports_accessibility,16.90017433626184,10288989.967486532,SWE
+Sweden,Europe,Composite_Accessibility,2.2145279657969685,10288989.967486532,SWE
+Switzerland,Europe,High_Intensity_Sports_accessibility,6.530139395232863,8741310.99973023,CHE
+Switzerland,Europe,Medium_Intensity_Sports_accessibility,172.64711562890096,8741310.99973023,CHE
+Switzerland,Europe,Low_Intensity_Sports_accessibility,7.5783398834289315,8741310.99973023,CHE
+Switzerland,Europe,Composite_Accessibility,1.9772252069561518,8741310.99973023,CHE
+Syria,Asia,High_Intensity_Sports_accessibility,0.07544731828433612,21664010.68276119,SYR
+Syria,Asia,Medium_Intensity_Sports_accessibility,0.21570828996725605,21664010.68276119,SYR
+Syria,Asia,Low_Intensity_Sports_accessibility,0.6383672402024172,21664010.68276119,SYR
+Syria,Asia,Composite_Accessibility,-0.374904697684953,21664010.68276119,SYR
+Tajikistan,Asia,High_Intensity_Sports_accessibility,0.09942258655640535,10061749.253533974,TJK
+Tajikistan,Asia,Medium_Intensity_Sports_accessibility,0.29110298672218443,10061749.253533974,TJK
+Tajikistan,Asia,Low_Intensity_Sports_accessibility,1.05856158977566,10061749.253533974,TJK
+Tajikistan,Asia,Composite_Accessibility,-0.3579694071595154,10061749.253533974,TJK
+Tanzania,Africa,High_Intensity_Sports_accessibility,0.28356763794520445,63679563.99918317,TZA
+Tanzania,Africa,Medium_Intensity_Sports_accessibility,0.036227853980295904,63679563.99918317,TZA
+Tanzania,Africa,Low_Intensity_Sports_accessibility,1.095992330632164,63679563.99918317,TZA
+Tanzania,Africa,Composite_Accessibility,-0.4396703952466646,63679563.99918317,TZA
+Thailand,Asia,High_Intensity_Sports_accessibility,0.13086813910417824,71670420.48574758,THA
+Thailand,Asia,Medium_Intensity_Sports_accessibility,0.47190769080098677,71670420.48574758,THA
+Thailand,Asia,Low_Intensity_Sports_accessibility,3.785012851904684,71670420.48574758,THA
+Thailand,Asia,Composite_Accessibility,-0.2670076484870783,71670420.48574758,THA
+Togo,Africa,High_Intensity_Sports_accessibility,0.3586673648838233,8953003.592099272,TGO
+Togo,Africa,Medium_Intensity_Sports_accessibility,0.08203983906352821,8953003.592099272,TGO
+Togo,Africa,Low_Intensity_Sports_accessibility,0.28597501101501227,8953003.592099272,TGO
+Togo,Africa,Composite_Accessibility,-0.34510417751541356,8953003.592099272,TGO
+Tonga,Oceania,High_Intensity_Sports_accessibility,2.4537411253605046,99042.9807503233,TON
+Tonga,Oceania,Medium_Intensity_Sports_accessibility,0.46376306434117676,99042.9807503233,TON
+Tonga,Oceania,Low_Intensity_Sports_accessibility,6.775257336085278,99042.9807503233,TON
+Tonga,Oceania,Composite_Accessibility,0.711779559164853,99042.9807503233,TON
+Tunisia,Africa,High_Intensity_Sports_accessibility,0.44115320359541155,12034401.41544191,TUN
+Tunisia,Africa,Medium_Intensity_Sports_accessibility,0.9779925295154415,12034401.41544191,TUN
+Tunisia,Africa,Low_Intensity_Sports_accessibility,10.983211485155348,12034401.41544191,TUN
+Tunisia,Africa,Composite_Accessibility,0.04203523574853123,12034401.41544191,TUN
+Turkey,Europe,High_Intensity_Sports_accessibility,0.66955778806874,86663734.51902069,TUR
+Turkey,Europe,Medium_Intensity_Sports_accessibility,1.1578570804192072,86663734.51902069,TUR
+Turkey,Europe,Low_Intensity_Sports_accessibility,3.119606243535,86663734.51902069,TUR
+Turkey,Europe,Composite_Accessibility,0.02214031036385337,86663734.51902069,TUR
+Turkmenistan,Asia,High_Intensity_Sports_accessibility,0.2331573716566353,7160255.6835496565,TKM
+Turkmenistan,Asia,Medium_Intensity_Sports_accessibility,1.3657869694138356,7160255.6835496565,TKM
+Turkmenistan,Asia,Low_Intensity_Sports_accessibility,2.2035158986495076,7160255.6835496565,TKM
+Turkmenistan,Asia,Composite_Accessibility,-0.12436376923692602,7160255.6835496565,TKM
+Uganda,Africa,High_Intensity_Sports_accessibility,0.053907206964689404,46553186.655548714,UGA
+Uganda,Africa,Medium_Intensity_Sports_accessibility,0.11486616641486405,46553186.655548714,UGA
+Uganda,Africa,Low_Intensity_Sports_accessibility,0.17665085368544864,46553186.655548714,UGA
+Uganda,Africa,Composite_Accessibility,-0.5101762616364808,46553186.655548714,UGA
+Ukraine,Europe,High_Intensity_Sports_accessibility,1.184205527156196,44024717.86386731,UKR
+Ukraine,Europe,Medium_Intensity_Sports_accessibility,1.1458603169435373,44024717.86386731,UKR
+Ukraine,Europe,Low_Intensity_Sports_accessibility,16.10349677153092,44024717.86386731,UKR
+Ukraine,Europe,Composite_Accessibility,0.5717266597854792,44024717.86386731,UKR
+United Arab Emirates,Asia,High_Intensity_Sports_accessibility,0.4378953442304919,9898611.426680036,ARE
+United Arab Emirates,Asia,Medium_Intensity_Sports_accessibility,6.197584332600079,9898611.426680036,ARE
+United Arab Emirates,Asia,Low_Intensity_Sports_accessibility,6.459984141127642,9898611.426680036,ARE
+United Arab Emirates,Asia,Composite_Accessibility,0.42806492475603103,9898611.426680036,ARE
+United_Kingdom,Europe,High_Intensity_Sports_accessibility,3.5419932278784603,67749334.57123236,GBR
+United_Kingdom,Europe,Medium_Intensity_Sports_accessibility,6.343226590906814,67749334.57123236,GBR
+United_Kingdom,Europe,Low_Intensity_Sports_accessibility,35.284077232306366,67749334.57123236,GBR
+United_Kingdom,Europe,Composite_Accessibility,2.0454239479126315,67749334.57123236,GBR
+Uruguay,South America,High_Intensity_Sports_accessibility,2.2337545217024015,3379682.228858123,URY
+Uruguay,South America,Medium_Intensity_Sports_accessibility,2.1540083598996187,3379682.228858123,URY
+Uruguay,South America,Low_Intensity_Sports_accessibility,9.947258925558186,3379682.228858123,URY
+Uruguay,South America,Composite_Accessibility,1.0734410575168274,3379682.228858123,URY
+Us,North America,High_Intensity_Sports_accessibility,2.6867814450788243,339494491.249804,USA
+Us,North America,Medium_Intensity_Sports_accessibility,11.363682112011698,339494491.249804,USA
+Us,North America,Low_Intensity_Sports_accessibility,81.65031518529115,339494491.249804,USA
+Us,North America,Composite_Accessibility,1.634830246741205,339494491.249804,USA
+Uzbekistan,Asia,High_Intensity_Sports_accessibility,0.4626490977238158,34554378.95714479,UZB
+Uzbekistan,Asia,Medium_Intensity_Sports_accessibility,0.3619993997306042,34554378.95714479,UZB
+Uzbekistan,Asia,Low_Intensity_Sports_accessibility,1.1949514696777708,34554378.95714479,UZB
+Uzbekistan,Asia,Composite_Accessibility,-0.2705886382052265,34554378.95714479,UZB
+Vanuatu,Oceania,High_Intensity_Sports_accessibility,0.9000360607233313,292854.72272132593,VUT
+Vanuatu,Oceania,Medium_Intensity_Sports_accessibility,1.3335845231719556,292854.72272132593,VUT
+Vanuatu,Oceania,Low_Intensity_Sports_accessibility,11.271126466216518,292854.72272132593,VUT
+Vanuatu,Oceania,Composite_Accessibility,0.15593234810212528,292854.72272132593,VUT
+Venezuela,South America,High_Intensity_Sports_accessibility,0.2763871267391888,28113515.638515435,VEN
+Venezuela,South America,Medium_Intensity_Sports_accessibility,1.2237854152132264,28113515.638515435,VEN
+Venezuela,South America,Low_Intensity_Sports_accessibility,2.9500029139535324,28113515.638515435,VEN
+Venezuela,South America,Composite_Accessibility,0.0348468546058283,28113515.638515435,VEN
+Vietnam,Asia,High_Intensity_Sports_accessibility,0.0891584609832031,99133897.92937605,VNM
+Vietnam,Asia,Medium_Intensity_Sports_accessibility,0.15769764406158884,99133897.92937605,VNM
+Vietnam,Asia,Low_Intensity_Sports_accessibility,0.6576325924254645,99133897.92937605,VNM
+Vietnam,Asia,Composite_Accessibility,-0.4003311631037498,99133897.92937605,VNM
+Yemen,Asia,High_Intensity_Sports_accessibility,0.026525049793155914,37586505.83673018,YEM
+Yemen,Asia,Medium_Intensity_Sports_accessibility,0.03597482145282368,37586505.83673018,YEM
+Yemen,Asia,Low_Intensity_Sports_accessibility,0.08954971319138572,37586505.83673018,YEM
+Yemen,Asia,Composite_Accessibility,-0.5554062349311827,37586505.83673018,YEM
+Zambia,Africa,High_Intensity_Sports_accessibility,0.977733271534751,19826865.598937236,ZMB
+Zambia,Africa,Medium_Intensity_Sports_accessibility,0.17026803018799633,19826865.598937236,ZMB
+Zambia,Africa,Low_Intensity_Sports_accessibility,0.2553147510752248,19826865.598937236,ZMB
+Zambia,Africa,Composite_Accessibility,-0.21018228318914414,19826865.598937236,ZMB
+Zimbabwe,Africa,High_Intensity_Sports_accessibility,0.24356147431805084,15920076.221331725,ZWE
+Zimbabwe,Africa,Medium_Intensity_Sports_accessibility,1.0247033671968047,15920076.221331725,ZWE
+Zimbabwe,Africa,Low_Intensity_Sports_accessibility,0.7719914205861221,15920076.221331725,ZWE
+Zimbabwe,Africa,Composite_Accessibility,-0.2975353157030694,15920076.221331725,ZWE

@@ -1,0 +1,12 @@
+{
+  "requested": 100,
+  "seed": 42,
+  "original_function": "bootstrap_turning_point_rows",
+  "formula": "log(obesity) ~ s(CSEOA)+s(Development_PC1)",
+  "sample_n": 164,
+  "x_min": -0.5631783036851754,
+  "x_max": 3.167813896648594,
+  "quantiles_include_all_successful_curve_shapes": true,
+  "non_inverted_U_extrema_not_interpreted_as_turning_points": true,
+  "replicate_count": 100
+}

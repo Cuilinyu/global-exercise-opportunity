@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "country_id": "AFG",
+      "n_missing": 12,
+      "inside_and_buffer_exact_agreement": true
+    },
+    {
+      "country_id": "ALB",
+      "n_missing": 50,
+      "inside_and_buffer_exact_agreement": true
+    },
+    {
+      "country_id": "DZA",
+      "n_missing": 189,
+      "inside_and_buffer_exact_agreement": true
+    },
+    {
+      "country_id": "AGO",
+      "n_missing": 192,
+      "inside_and_buffer_exact_agreement": true
+    },
+    {
+      "batch_vs_single_raster_samples": 50,
+      "exact_value_and_nodata_agreement": true
+    },
+    {
+      "shared_admin_boundary_union_test": true
+    }
+  ],
+  "scope": "Predicates at all saved missing points in four completed countries and exact sample values/masks, plus shared-boundary control; no formal data modified"
+}

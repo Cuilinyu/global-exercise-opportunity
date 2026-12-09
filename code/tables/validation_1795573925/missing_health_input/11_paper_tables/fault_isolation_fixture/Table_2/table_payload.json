@@ -1,0 +1,130 @@
+{
+  "key": "Table_2",
+  "title": "Comparison of spatial exercise opportunity between the Global North and Global South",
+  "matrix": [
+    [
+      "SEOA",
+      "Mean SEOA",
+      null,
+      "Global North",
+      null,
+      null,
+      "Global South",
+      null,
+      null
+    ],
+    [
+      "indicator",
+      "North",
+      "South",
+      "Urban",
+      "Suburban",
+      "Rural",
+      "Urban",
+      "Suburban",
+      "Rural"
+    ],
+    [
+      "CSEOA",
+      1.3909381570662518,
+      -0.2998410748947562,
+      1.3895619220531952,
+      1.5271508536794185,
+      1.2495007362071595,
+      -0.0506090027483318,
+      -0.3836083566754011,
+      -0.4788410841891579
+    ],
+    [
+      "HSEOA",
+      0.9820855787023802,
+      0.1246009542276478,
+      0.9507675183126604,
+      1.0623537534757446,
+      0.9782578182725988,
+      0.2022747560094982,
+      0.0881968740505012,
+      0.0735418895448386
+    ],
+    [
+      "MSEOA",
+      1.208826186292677,
+      0.1268328402682703,
+      1.1923190042922542,
+      1.3220856430845718,
+      1.1318568462447751,
+      0.2348485778932384,
+      0.0929098411304949,
+      0.0480908088422757
+    ],
+    [
+      "LSEOA",
+      2.3393797629420443,
+      0.5064855337414662,
+      2.440521328887528,
+      2.411189022488724,
+      1.998180944710923,
+      0.9900595360241632,
+      0.3641021912187328,
+      0.1500667693164524
+    ]
+  ],
+  "merges": [
+    [
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      3,
+      0,
+      5
+    ],
+    [
+      0,
+      6,
+      0,
+      8
+    ]
+  ],
+  "header_rows": 2,
+  "number_formats": {
+    "B3": "0.000",
+    "C3": "0.000",
+    "D3": "0.000",
+    "E3": "0.000",
+    "F3": "0.000",
+    "G3": "0.000",
+    "H3": "0.000",
+    "I3": "0.000",
+    "B4": "0.000",
+    "C4": "0.000",
+    "D4": "0.000",
+    "E4": "0.000",
+    "F4": "0.000",
+    "G4": "0.000",
+    "H4": "0.000",
+    "I4": "0.000",
+    "B5": "0.000",
+    "C5": "0.000",
+    "D5": "0.000",
+    "E5": "0.000",
+    "F5": "0.000",
+    "G5": "0.000",
+    "H5": "0.000",
+    "I5": "0.000",
+    "B6": "0.000",
+    "C6": "0.000",
+    "D6": "0.000",
+    "E6": "0.000",
+    "F6": "0.000",
+    "G6": "0.000",
+    "H6": "0.000",
+    "I6": "0.000"
+  },
+  "note": "CSEOA, HSEOA, MSEOA and LSEOA denote composite, high-, medium- and low-intensity SEO accessibility. Means are weighted by the corresponding valid country–settlement populations, with Turkey included once using the updated native population selection. Intensity-specific accessibility is log1p-transformed and clipped at the sampled global 0.1st and 99.9th percentiles; CSEOA retains its raw score. These means differ from the normalized Fig. 2 inset coordinates. For this comparison, the Global North and Global South are operationally defined using a 2022 gross domestic product (GDP)-per-capita threshold of US$13,845 (North ≥ threshold; South < threshold), yielding 62 North and 124 South countries and territories. Missing WDI observations are supplemented with UNSD data for Eritrea, South Sudan, Yemen, Cuba and Cook Islands. Niue is classified using fiscal-year GDP converted to US dollars, whereas North Korea is assigned to the South by judgement. Urban, suburban and rural columns report the corresponding population-weighted means.",
+  "version_note": "Provisional data version: fault_isolation_fixture. Settlement coverage: 99.860452%; 65,175 unclassified native population cells, 11,032,472.288402 people (0.139548%). Overall accessibility includes the selected native population; settlement-specific statistics and SDI/CSDI use their recorded valid populations. Unknown is not rural and is not zero accessibility. Diagnosis is independent and does not block this table.",
+  "version": "fault_isolation_fixture"
+}

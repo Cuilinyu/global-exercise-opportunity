@@ -1,0 +1,2554 @@
+{
+  "base": [],
+  "validate": [
+    "base"
+  ],
+  "northsouth": [
+    "base"
+  ],
+  "accessibility": [
+    "validate",
+    "northsouth"
+  ],
+  "gini": [
+    "accessibility"
+  ],
+  "quartiles": [
+    "accessibility"
+  ],
+  "configuration": [
+    "accessibility"
+  ],
+  "china": [
+    "base"
+  ],
+  "prepare_cphi": [
+    "accessibility"
+  ],
+  "prepare_development": [
+    "accessibility"
+  ],
+  "prepare_life": [
+    "accessibility"
+  ],
+  "prepare_obesity": [
+    "accessibility"
+  ],
+  "prepare_inactivity": [
+    "accessibility"
+  ],
+  "model_cphi_0": [
+    "prepare_cphi"
+  ],
+  "model_cphi_1": [
+    "prepare_cphi"
+  ],
+  "model_cphi_2": [
+    "prepare_cphi"
+  ],
+  "model_cphi_3": [
+    "prepare_cphi"
+  ],
+  "model_development_0": [
+    "prepare_development"
+  ],
+  "model_development_1": [
+    "prepare_development"
+  ],
+  "model_development_2": [
+    "prepare_development"
+  ],
+  "model_development_3": [
+    "prepare_development"
+  ],
+  "model_life_0": [
+    "prepare_life"
+  ],
+  "model_life_1": [
+    "prepare_life"
+  ],
+  "model_life_2": [
+    "prepare_life"
+  ],
+  "model_life_3": [
+    "prepare_life"
+  ],
+  "model_obesity_0": [
+    "prepare_obesity"
+  ],
+  "model_obesity_1": [
+    "prepare_obesity"
+  ],
+  "model_obesity_2": [
+    "prepare_obesity"
+  ],
+  "model_obesity_3": [
+    "prepare_obesity"
+  ],
+  "model_inactivity_0": [
+    "prepare_inactivity"
+  ],
+  "model_inactivity_1": [
+    "prepare_inactivity"
+  ],
+  "model_inactivity_2": [
+    "prepare_inactivity"
+  ],
+  "model_inactivity_3": [
+    "prepare_inactivity"
+  ],
+  "urban_AFG": [
+    "base",
+    "validate"
+  ],
+  "urban_ALB": [
+    "base",
+    "validate"
+  ],
+  "urban_DZA": [
+    "base",
+    "validate"
+  ],
+  "urban_AND": [
+    "base",
+    "validate"
+  ],
+  "urban_AGO": [
+    "base",
+    "validate"
+  ],
+  "urban_ARG": [
+    "base",
+    "validate"
+  ],
+  "urban_ARM": [
+    "base",
+    "validate"
+  ],
+  "urban_AUS": [
+    "base",
+    "validate"
+  ],
+  "urban_AUT": [
+    "base",
+    "validate"
+  ],
+  "urban_AZE": [
+    "base",
+    "validate"
+  ],
+  "urban_BHS": [
+    "base",
+    "validate"
+  ],
+  "urban_BHR": [
+    "base",
+    "validate"
+  ],
+  "urban_BGD": [
+    "base",
+    "validate"
+  ],
+  "urban_BLR": [
+    "base",
+    "validate"
+  ],
+  "urban_BEL": [
+    "base",
+    "validate"
+  ],
+  "urban_BLZ": [
+    "base",
+    "validate"
+  ],
+  "urban_BEN": [
+    "base",
+    "validate"
+  ],
+  "urban_BTN": [
+    "base",
+    "validate"
+  ],
+  "urban_BOL": [
+    "base",
+    "validate"
+  ],
+  "urban_BIH": [
+    "base",
+    "validate"
+  ],
+  "urban_BWA": [
+    "base",
+    "validate"
+  ],
+  "urban_BRA": [
+    "base",
+    "validate"
+  ],
+  "urban_BRN": [
+    "base",
+    "validate"
+  ],
+  "urban_BGR": [
+    "base",
+    "validate"
+  ],
+  "urban_BFA": [
+    "base",
+    "validate"
+  ],
+  "urban_BDI": [
+    "base",
+    "validate"
+  ],
+  "urban_KHM": [
+    "base",
+    "validate"
+  ],
+  "urban_CMR": [
+    "base",
+    "validate"
+  ],
+  "urban_CAN": [
+    "base",
+    "validate"
+  ],
+  "urban_CPV": [
+    "base",
+    "validate"
+  ],
+  "urban_CAF": [
+    "base",
+    "validate"
+  ],
+  "urban_TCD": [
+    "base",
+    "validate"
+  ],
+  "urban_CHL": [
+    "base",
+    "validate"
+  ],
+  "urban_CHN": [
+    "base",
+    "validate"
+  ],
+  "urban_COL": [
+    "base",
+    "validate"
+  ],
+  "urban_COM": [
+    "base",
+    "validate"
+  ],
+  "urban_COG": [
+    "base",
+    "validate"
+  ],
+  "urban_COD": [
+    "base",
+    "validate"
+  ],
+  "urban_COK": [
+    "base",
+    "validate"
+  ],
+  "urban_CRI": [
+    "base",
+    "validate"
+  ],
+  "urban_HRV": [
+    "base",
+    "validate"
+  ],
+  "urban_CUB": [
+    "base",
+    "validate"
+  ],
+  "urban_CYP": [
+    "base",
+    "validate"
+  ],
+  "urban_CZE": [
+    "base",
+    "validate"
+  ],
+  "urban_DNK": [
+    "base",
+    "validate"
+  ],
+  "urban_DJI": [
+    "base",
+    "validate"
+  ],
+  "urban_DOM": [
+    "base",
+    "validate"
+  ],
+  "urban_TLS": [
+    "base",
+    "validate"
+  ],
+  "urban_ECU": [
+    "base",
+    "validate"
+  ],
+  "urban_EGY": [
+    "base",
+    "validate"
+  ],
+  "urban_SLV": [
+    "base",
+    "validate"
+  ],
+  "urban_GNQ": [
+    "base",
+    "validate"
+  ],
+  "urban_ERI": [
+    "base",
+    "validate"
+  ],
+  "urban_EST": [
+    "base",
+    "validate"
+  ],
+  "urban_ETH": [
+    "base",
+    "validate"
+  ],
+  "urban_FRO": [
+    "base",
+    "validate"
+  ],
+  "urban_FJI": [
+    "base",
+    "validate"
+  ],
+  "urban_FIN": [
+    "base",
+    "validate"
+  ],
+  "urban_FRA": [
+    "base",
+    "validate"
+  ],
+  "urban_GAB": [
+    "base",
+    "validate"
+  ],
+  "urban_GMB": [
+    "base",
+    "validate"
+  ],
+  "urban_GEO": [
+    "base",
+    "validate"
+  ],
+  "urban_DEU": [
+    "base",
+    "validate"
+  ],
+  "urban_GHA": [
+    "base",
+    "validate"
+  ],
+  "urban_GRC": [
+    "base",
+    "validate"
+  ],
+  "urban_GTM": [
+    "base",
+    "validate"
+  ],
+  "urban_GIN": [
+    "base",
+    "validate"
+  ],
+  "urban_GNB": [
+    "base",
+    "validate"
+  ],
+  "urban_GUY": [
+    "base",
+    "validate"
+  ],
+  "urban_HTI": [
+    "base",
+    "validate"
+  ],
+  "urban_HND": [
+    "base",
+    "validate"
+  ],
+  "urban_HUN": [
+    "base",
+    "validate"
+  ],
+  "urban_ISL": [
+    "base",
+    "validate"
+  ],
+  "urban_IND": [
+    "base",
+    "validate"
+  ],
+  "urban_IDN": [
+    "base",
+    "validate"
+  ],
+  "urban_IRN": [
+    "base",
+    "validate"
+  ],
+  "urban_IRQ": [
+    "base",
+    "validate"
+  ],
+  "urban_IRL": [
+    "base",
+    "validate"
+  ],
+  "urban_IMN": [
+    "base",
+    "validate"
+  ],
+  "urban_ISR": [
+    "base",
+    "validate"
+  ],
+  "urban_ITA": [
+    "base",
+    "validate"
+  ],
+  "urban_CIV": [
+    "base",
+    "validate"
+  ],
+  "urban_JAM": [
+    "base",
+    "validate"
+  ],
+  "urban_JPN": [
+    "base",
+    "validate"
+  ],
+  "urban_JOR": [
+    "base",
+    "validate"
+  ],
+  "urban_KAZ": [
+    "base",
+    "validate"
+  ],
+  "urban_KEN": [
+    "base",
+    "validate"
+  ],
+  "urban_KWT": [
+    "base",
+    "validate"
+  ],
+  "urban_KGZ": [
+    "base",
+    "validate"
+  ],
+  "urban_LAO": [
+    "base",
+    "validate"
+  ],
+  "urban_LVA": [
+    "base",
+    "validate"
+  ],
+  "urban_LBN": [
+    "base",
+    "validate"
+  ],
+  "urban_LSO": [
+    "base",
+    "validate"
+  ],
+  "urban_LBR": [
+    "base",
+    "validate"
+  ],
+  "urban_LBY": [
+    "base",
+    "validate"
+  ],
+  "urban_LIE": [
+    "base",
+    "validate"
+  ],
+  "urban_LTU": [
+    "base",
+    "validate"
+  ],
+  "urban_LUX": [
+    "base",
+    "validate"
+  ],
+  "urban_MKD": [
+    "base",
+    "validate"
+  ],
+  "urban_MDG": [
+    "base",
+    "validate"
+  ],
+  "urban_MWI": [
+    "base",
+    "validate"
+  ],
+  "urban_MYS": [
+    "base",
+    "validate"
+  ],
+  "urban_MDV": [
+    "base",
+    "validate"
+  ],
+  "urban_MLI": [
+    "base",
+    "validate"
+  ],
+  "urban_MLT": [
+    "base",
+    "validate"
+  ],
+  "urban_MHL": [
+    "base",
+    "validate"
+  ],
+  "urban_MRT": [
+    "base",
+    "validate"
+  ],
+  "urban_MUS": [
+    "base",
+    "validate"
+  ],
+  "urban_MEX": [
+    "base",
+    "validate"
+  ],
+  "urban_FSM": [
+    "base",
+    "validate"
+  ],
+  "urban_MDA": [
+    "base",
+    "validate"
+  ],
+  "urban_MCO": [
+    "base",
+    "validate"
+  ],
+  "urban_MNG": [
+    "base",
+    "validate"
+  ],
+  "urban_MNE": [
+    "base",
+    "validate"
+  ],
+  "urban_MAR": [
+    "base",
+    "validate"
+  ],
+  "urban_MOZ": [
+    "base",
+    "validate"
+  ],
+  "urban_MMR": [
+    "base",
+    "validate"
+  ],
+  "urban_NAM": [
+    "base",
+    "validate"
+  ],
+  "urban_NRU": [
+    "base",
+    "validate"
+  ],
+  "urban_NPL": [
+    "base",
+    "validate"
+  ],
+  "urban_NLD": [
+    "base",
+    "validate"
+  ],
+  "urban_NCL": [
+    "base",
+    "validate"
+  ],
+  "urban_NZL": [
+    "base",
+    "validate"
+  ],
+  "urban_NIC": [
+    "base",
+    "validate"
+  ],
+  "urban_NER": [
+    "base",
+    "validate"
+  ],
+  "urban_NGA": [
+    "base",
+    "validate"
+  ],
+  "urban_NIU": [
+    "base",
+    "validate"
+  ],
+  "urban_PRK": [
+    "base",
+    "validate"
+  ],
+  "urban_NOR": [
+    "base",
+    "validate"
+  ],
+  "urban_OMN": [
+    "base",
+    "validate"
+  ],
+  "urban_PAK": [
+    "base",
+    "validate"
+  ],
+  "urban_PLW": [
+    "base",
+    "validate"
+  ],
+  "urban_PAN": [
+    "base",
+    "validate"
+  ],
+  "urban_PNG": [
+    "base",
+    "validate"
+  ],
+  "urban_PRY": [
+    "base",
+    "validate"
+  ],
+  "urban_PER": [
+    "base",
+    "validate"
+  ],
+  "urban_PHL": [
+    "base",
+    "validate"
+  ],
+  "urban_POL": [
+    "base",
+    "validate"
+  ],
+  "urban_PRT": [
+    "base",
+    "validate"
+  ],
+  "urban_QAT": [
+    "base",
+    "validate"
+  ],
+  "urban_ROU": [
+    "base",
+    "validate"
+  ],
+  "urban_RUS": [
+    "base",
+    "validate"
+  ],
+  "urban_RWA": [
+    "base",
+    "validate"
+  ],
+  "urban_WSM": [
+    "base",
+    "validate"
+  ],
+  "urban_STP": [
+    "base",
+    "validate"
+  ],
+  "urban_SAU": [
+    "base",
+    "validate"
+  ],
+  "urban_SEN": [
+    "base",
+    "validate"
+  ],
+  "urban_SRB": [
+    "base",
+    "validate"
+  ],
+  "urban_SYC": [
+    "base",
+    "validate"
+  ],
+  "urban_SLE": [
+    "base",
+    "validate"
+  ],
+  "urban_SGP": [
+    "base",
+    "validate"
+  ],
+  "urban_SVK": [
+    "base",
+    "validate"
+  ],
+  "urban_SVN": [
+    "base",
+    "validate"
+  ],
+  "urban_SLB": [
+    "base",
+    "validate"
+  ],
+  "urban_SOM": [
+    "base",
+    "validate"
+  ],
+  "urban_ZAF": [
+    "base",
+    "validate"
+  ],
+  "urban_KOR": [
+    "base",
+    "validate"
+  ],
+  "urban_SSD": [
+    "base",
+    "validate"
+  ],
+  "urban_ESP": [
+    "base",
+    "validate"
+  ],
+  "urban_LKA": [
+    "base",
+    "validate"
+  ],
+  "urban_SDN": [
+    "base",
+    "validate"
+  ],
+  "urban_SUR": [
+    "base",
+    "validate"
+  ],
+  "urban_SWE": [
+    "base",
+    "validate"
+  ],
+  "urban_CHE": [
+    "base",
+    "validate"
+  ],
+  "urban_SYR": [
+    "base",
+    "validate"
+  ],
+  "urban_TJK": [
+    "base",
+    "validate"
+  ],
+  "urban_TZA": [
+    "base",
+    "validate"
+  ],
+  "urban_THA": [
+    "base",
+    "validate"
+  ],
+  "urban_TGO": [
+    "base",
+    "validate"
+  ],
+  "urban_TON": [
+    "base",
+    "validate"
+  ],
+  "urban_TUN": [
+    "base",
+    "validate"
+  ],
+  "urban_TUR": [
+    "base",
+    "validate"
+  ],
+  "urban_TKM": [
+    "base",
+    "validate"
+  ],
+  "urban_UGA": [
+    "base",
+    "validate"
+  ],
+  "urban_UKR": [
+    "base",
+    "validate"
+  ],
+  "urban_ARE": [
+    "base",
+    "validate"
+  ],
+  "urban_GBR": [
+    "base",
+    "validate"
+  ],
+  "urban_URY": [
+    "base",
+    "validate"
+  ],
+  "urban_USA": [
+    "base",
+    "validate"
+  ],
+  "urban_UZB": [
+    "base",
+    "validate"
+  ],
+  "urban_VUT": [
+    "base",
+    "validate"
+  ],
+  "urban_VEN": [
+    "base",
+    "validate"
+  ],
+  "urban_VNM": [
+    "base",
+    "validate"
+  ],
+  "urban_YEM": [
+    "base",
+    "validate"
+  ],
+  "urban_ZMB": [
+    "base",
+    "validate"
+  ],
+  "urban_ZWE": [
+    "base",
+    "validate"
+  ],
+  "sdi_country_AFG": [
+    "urban_AFG"
+  ],
+  "sdi_country_ALB": [
+    "urban_ALB"
+  ],
+  "sdi_country_DZA": [
+    "urban_DZA"
+  ],
+  "sdi_country_AND": [
+    "urban_AND"
+  ],
+  "sdi_country_AGO": [
+    "urban_AGO"
+  ],
+  "sdi_country_ARG": [
+    "urban_ARG"
+  ],
+  "sdi_country_ARM": [
+    "urban_ARM"
+  ],
+  "sdi_country_AUS": [
+    "urban_AUS"
+  ],
+  "sdi_country_AUT": [
+    "urban_AUT"
+  ],
+  "sdi_country_AZE": [
+    "urban_AZE"
+  ],
+  "sdi_country_BHS": [
+    "urban_BHS"
+  ],
+  "sdi_country_BHR": [
+    "urban_BHR"
+  ],
+  "sdi_country_BGD": [
+    "urban_BGD"
+  ],
+  "sdi_country_BLR": [
+    "urban_BLR"
+  ],
+  "sdi_country_BEL": [
+    "urban_BEL"
+  ],
+  "sdi_country_BLZ": [
+    "urban_BLZ"
+  ],
+  "sdi_country_BEN": [
+    "urban_BEN"
+  ],
+  "sdi_country_BTN": [
+    "urban_BTN"
+  ],
+  "sdi_country_BOL": [
+    "urban_BOL"
+  ],
+  "sdi_country_BIH": [
+    "urban_BIH"
+  ],
+  "sdi_country_BWA": [
+    "urban_BWA"
+  ],
+  "sdi_country_BRA": [
+    "urban_BRA"
+  ],
+  "sdi_country_BRN": [
+    "urban_BRN"
+  ],
+  "sdi_country_BGR": [
+    "urban_BGR"
+  ],
+  "sdi_country_BFA": [
+    "urban_BFA"
+  ],
+  "sdi_country_BDI": [
+    "urban_BDI"
+  ],
+  "sdi_country_KHM": [
+    "urban_KHM"
+  ],
+  "sdi_country_CMR": [
+    "urban_CMR"
+  ],
+  "sdi_country_CAN": [
+    "urban_CAN"
+  ],
+  "sdi_country_CPV": [
+    "urban_CPV"
+  ],
+  "sdi_country_CAF": [
+    "urban_CAF"
+  ],
+  "sdi_country_TCD": [
+    "urban_TCD"
+  ],
+  "sdi_country_CHL": [
+    "urban_CHL"
+  ],
+  "sdi_country_CHN": [
+    "urban_CHN"
+  ],
+  "sdi_country_COL": [
+    "urban_COL"
+  ],
+  "sdi_country_COM": [
+    "urban_COM"
+  ],
+  "sdi_country_COG": [
+    "urban_COG"
+  ],
+  "sdi_country_COD": [
+    "urban_COD"
+  ],
+  "sdi_country_COK": [
+    "urban_COK"
+  ],
+  "sdi_country_CRI": [
+    "urban_CRI"
+  ],
+  "sdi_country_HRV": [
+    "urban_HRV"
+  ],
+  "sdi_country_CUB": [
+    "urban_CUB"
+  ],
+  "sdi_country_CYP": [
+    "urban_CYP"
+  ],
+  "sdi_country_CZE": [
+    "urban_CZE"
+  ],
+  "sdi_country_DNK": [
+    "urban_DNK"
+  ],
+  "sdi_country_DJI": [
+    "urban_DJI"
+  ],
+  "sdi_country_DOM": [
+    "urban_DOM"
+  ],
+  "sdi_country_TLS": [
+    "urban_TLS"
+  ],
+  "sdi_country_ECU": [
+    "urban_ECU"
+  ],
+  "sdi_country_EGY": [
+    "urban_EGY"
+  ],
+  "sdi_country_SLV": [
+    "urban_SLV"
+  ],
+  "sdi_country_GNQ": [
+    "urban_GNQ"
+  ],
+  "sdi_country_ERI": [
+    "urban_ERI"
+  ],
+  "sdi_country_EST": [
+    "urban_EST"
+  ],
+  "sdi_country_ETH": [
+    "urban_ETH"
+  ],
+  "sdi_country_FRO": [
+    "urban_FRO"
+  ],
+  "sdi_country_FJI": [
+    "urban_FJI"
+  ],
+  "sdi_country_FIN": [
+    "urban_FIN"
+  ],
+  "sdi_country_FRA": [
+    "urban_FRA"
+  ],
+  "sdi_country_GAB": [
+    "urban_GAB"
+  ],
+  "sdi_country_GMB": [
+    "urban_GMB"
+  ],
+  "sdi_country_GEO": [
+    "urban_GEO"
+  ],
+  "sdi_country_DEU": [
+    "urban_DEU"
+  ],
+  "sdi_country_GHA": [
+    "urban_GHA"
+  ],
+  "sdi_country_GRC": [
+    "urban_GRC"
+  ],
+  "sdi_country_GTM": [
+    "urban_GTM"
+  ],
+  "sdi_country_GIN": [
+    "urban_GIN"
+  ],
+  "sdi_country_GNB": [
+    "urban_GNB"
+  ],
+  "sdi_country_GUY": [
+    "urban_GUY"
+  ],
+  "sdi_country_HTI": [
+    "urban_HTI"
+  ],
+  "sdi_country_HND": [
+    "urban_HND"
+  ],
+  "sdi_country_HUN": [
+    "urban_HUN"
+  ],
+  "sdi_country_ISL": [
+    "urban_ISL"
+  ],
+  "sdi_country_IND": [
+    "urban_IND"
+  ],
+  "sdi_country_IDN": [
+    "urban_IDN"
+  ],
+  "sdi_country_IRN": [
+    "urban_IRN"
+  ],
+  "sdi_country_IRQ": [
+    "urban_IRQ"
+  ],
+  "sdi_country_IRL": [
+    "urban_IRL"
+  ],
+  "sdi_country_IMN": [
+    "urban_IMN"
+  ],
+  "sdi_country_ISR": [
+    "urban_ISR"
+  ],
+  "sdi_country_ITA": [
+    "urban_ITA"
+  ],
+  "sdi_country_CIV": [
+    "urban_CIV"
+  ],
+  "sdi_country_JAM": [
+    "urban_JAM"
+  ],
+  "sdi_country_JPN": [
+    "urban_JPN"
+  ],
+  "sdi_country_JOR": [
+    "urban_JOR"
+  ],
+  "sdi_country_KAZ": [
+    "urban_KAZ"
+  ],
+  "sdi_country_KEN": [
+    "urban_KEN"
+  ],
+  "sdi_country_KWT": [
+    "urban_KWT"
+  ],
+  "sdi_country_KGZ": [
+    "urban_KGZ"
+  ],
+  "sdi_country_LAO": [
+    "urban_LAO"
+  ],
+  "sdi_country_LVA": [
+    "urban_LVA"
+  ],
+  "sdi_country_LBN": [
+    "urban_LBN"
+  ],
+  "sdi_country_LSO": [
+    "urban_LSO"
+  ],
+  "sdi_country_LBR": [
+    "urban_LBR"
+  ],
+  "sdi_country_LBY": [
+    "urban_LBY"
+  ],
+  "sdi_country_LIE": [
+    "urban_LIE"
+  ],
+  "sdi_country_LTU": [
+    "urban_LTU"
+  ],
+  "sdi_country_LUX": [
+    "urban_LUX"
+  ],
+  "sdi_country_MKD": [
+    "urban_MKD"
+  ],
+  "sdi_country_MDG": [
+    "urban_MDG"
+  ],
+  "sdi_country_MWI": [
+    "urban_MWI"
+  ],
+  "sdi_country_MYS": [
+    "urban_MYS"
+  ],
+  "sdi_country_MDV": [
+    "urban_MDV"
+  ],
+  "sdi_country_MLI": [
+    "urban_MLI"
+  ],
+  "sdi_country_MLT": [
+    "urban_MLT"
+  ],
+  "sdi_country_MHL": [
+    "urban_MHL"
+  ],
+  "sdi_country_MRT": [
+    "urban_MRT"
+  ],
+  "sdi_country_MUS": [
+    "urban_MUS"
+  ],
+  "sdi_country_MEX": [
+    "urban_MEX"
+  ],
+  "sdi_country_FSM": [
+    "urban_FSM"
+  ],
+  "sdi_country_MDA": [
+    "urban_MDA"
+  ],
+  "sdi_country_MCO": [
+    "urban_MCO"
+  ],
+  "sdi_country_MNG": [
+    "urban_MNG"
+  ],
+  "sdi_country_MNE": [
+    "urban_MNE"
+  ],
+  "sdi_country_MAR": [
+    "urban_MAR"
+  ],
+  "sdi_country_MOZ": [
+    "urban_MOZ"
+  ],
+  "sdi_country_MMR": [
+    "urban_MMR"
+  ],
+  "sdi_country_NAM": [
+    "urban_NAM"
+  ],
+  "sdi_country_NRU": [
+    "urban_NRU"
+  ],
+  "sdi_country_NPL": [
+    "urban_NPL"
+  ],
+  "sdi_country_NLD": [
+    "urban_NLD"
+  ],
+  "sdi_country_NCL": [
+    "urban_NCL"
+  ],
+  "sdi_country_NZL": [
+    "urban_NZL"
+  ],
+  "sdi_country_NIC": [
+    "urban_NIC"
+  ],
+  "sdi_country_NER": [
+    "urban_NER"
+  ],
+  "sdi_country_NGA": [
+    "urban_NGA"
+  ],
+  "sdi_country_NIU": [
+    "urban_NIU"
+  ],
+  "sdi_country_PRK": [
+    "urban_PRK"
+  ],
+  "sdi_country_NOR": [
+    "urban_NOR"
+  ],
+  "sdi_country_OMN": [
+    "urban_OMN"
+  ],
+  "sdi_country_PAK": [
+    "urban_PAK"
+  ],
+  "sdi_country_PLW": [
+    "urban_PLW"
+  ],
+  "sdi_country_PAN": [
+    "urban_PAN"
+  ],
+  "sdi_country_PNG": [
+    "urban_PNG"
+  ],
+  "sdi_country_PRY": [
+    "urban_PRY"
+  ],
+  "sdi_country_PER": [
+    "urban_PER"
+  ],
+  "sdi_country_PHL": [
+    "urban_PHL"
+  ],
+  "sdi_country_POL": [
+    "urban_POL"
+  ],
+  "sdi_country_PRT": [
+    "urban_PRT"
+  ],
+  "sdi_country_QAT": [
+    "urban_QAT"
+  ],
+  "sdi_country_ROU": [
+    "urban_ROU"
+  ],
+  "sdi_country_RUS": [
+    "urban_RUS"
+  ],
+  "sdi_country_RWA": [
+    "urban_RWA"
+  ],
+  "sdi_country_WSM": [
+    "urban_WSM"
+  ],
+  "sdi_country_STP": [
+    "urban_STP"
+  ],
+  "sdi_country_SAU": [
+    "urban_SAU"
+  ],
+  "sdi_country_SEN": [
+    "urban_SEN"
+  ],
+  "sdi_country_SRB": [
+    "urban_SRB"
+  ],
+  "sdi_country_SYC": [
+    "urban_SYC"
+  ],
+  "sdi_country_SLE": [
+    "urban_SLE"
+  ],
+  "sdi_country_SGP": [
+    "urban_SGP"
+  ],
+  "sdi_country_SVK": [
+    "urban_SVK"
+  ],
+  "sdi_country_SVN": [
+    "urban_SVN"
+  ],
+  "sdi_country_SLB": [
+    "urban_SLB"
+  ],
+  "sdi_country_SOM": [
+    "urban_SOM"
+  ],
+  "sdi_country_ZAF": [
+    "urban_ZAF"
+  ],
+  "sdi_country_KOR": [
+    "urban_KOR"
+  ],
+  "sdi_country_SSD": [
+    "urban_SSD"
+  ],
+  "sdi_country_ESP": [
+    "urban_ESP"
+  ],
+  "sdi_country_LKA": [
+    "urban_LKA"
+  ],
+  "sdi_country_SDN": [
+    "urban_SDN"
+  ],
+  "sdi_country_SUR": [
+    "urban_SUR"
+  ],
+  "sdi_country_SWE": [
+    "urban_SWE"
+  ],
+  "sdi_country_CHE": [
+    "urban_CHE"
+  ],
+  "sdi_country_SYR": [
+    "urban_SYR"
+  ],
+  "sdi_country_TJK": [
+    "urban_TJK"
+  ],
+  "sdi_country_TZA": [
+    "urban_TZA"
+  ],
+  "sdi_country_THA": [
+    "urban_THA"
+  ],
+  "sdi_country_TGO": [
+    "urban_TGO"
+  ],
+  "sdi_country_TON": [
+    "urban_TON"
+  ],
+  "sdi_country_TUN": [
+    "urban_TUN"
+  ],
+  "sdi_country_TUR": [
+    "urban_TUR"
+  ],
+  "sdi_country_TKM": [
+    "urban_TKM"
+  ],
+  "sdi_country_UGA": [
+    "urban_UGA"
+  ],
+  "sdi_country_UKR": [
+    "urban_UKR"
+  ],
+  "sdi_country_ARE": [
+    "urban_ARE"
+  ],
+  "sdi_country_GBR": [
+    "urban_GBR"
+  ],
+  "sdi_country_URY": [
+    "urban_URY"
+  ],
+  "sdi_country_USA": [
+    "urban_USA"
+  ],
+  "sdi_country_UZB": [
+    "urban_UZB"
+  ],
+  "sdi_country_VUT": [
+    "urban_VUT"
+  ],
+  "sdi_country_VEN": [
+    "urban_VEN"
+  ],
+  "sdi_country_VNM": [
+    "urban_VNM"
+  ],
+  "sdi_country_YEM": [
+    "urban_YEM"
+  ],
+  "sdi_country_ZMB": [
+    "urban_ZMB"
+  ],
+  "sdi_country_ZWE": [
+    "urban_ZWE"
+  ],
+  "validate_sdi": [
+    "sdi_country_AND"
+  ],
+  "raw_raster_AFG": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ALB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_DZA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_AND": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_AGO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ARG": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ARM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_AUS": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_AUT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_AZE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BHS": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BHR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BGD": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BLR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BEL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BLZ": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BEN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BTN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BOL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BIH": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BWA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BRA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BRN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BGR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BFA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_BDI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_KHM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CMR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CAN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CPV": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CAF": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TCD": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CHL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CHN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_COL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_COM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_COG": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_COD": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_COK": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CRI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_HRV": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CUB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CYP": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CZE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_DNK": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_DJI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_DOM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TLS": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ECU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_EGY": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SLV": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GNQ": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ERI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_EST": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ETH": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_FRO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_FJI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_FIN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_FRA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GAB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GMB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GEO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_DEU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GHA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GRC": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GTM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GIN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GNB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GUY": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_HTI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_HND": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_HUN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ISL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_IND": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_IDN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_IRN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_IRQ": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_IRL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_IMN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ISR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ITA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CIV": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_JAM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_JPN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_JOR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_KAZ": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_KEN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_KWT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_KGZ": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LAO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LVA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LBN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LSO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LBR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LBY": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LIE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LTU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LUX": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MKD": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MDG": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MWI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MYS": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MDV": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MLI": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MLT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MHL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MRT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MUS": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MEX": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_FSM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MDA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MCO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MNG": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MNE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MAR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MOZ": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_MMR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NAM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NRU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NPL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NLD": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NCL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NZL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NIC": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NER": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NGA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NIU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PRK": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_NOR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_OMN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PAK": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PLW": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PAN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PNG": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PRY": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PER": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PHL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_POL": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_PRT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_QAT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ROU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_RUS": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_RWA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_WSM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_STP": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SAU": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SEN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SRB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SYC": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SLE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SGP": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SVK": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SVN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SLB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SOM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ZAF": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_KOR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SSD": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ESP": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_LKA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SDN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SUR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SWE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_CHE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_SYR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TJK": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TZA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_THA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TGO": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TON": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TUN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TUR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_TKM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_UGA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_UKR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ARE": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_GBR": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_URY": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_USA": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_UZB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_VUT": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_VEN": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_VNM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_YEM": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ZMB": [
+    "base",
+    "validate"
+  ],
+  "raw_raster_ZWE": [
+    "base",
+    "validate"
+  ],
+  "settlement_global": [
+    "northsouth",
+    "urban_AFG",
+    "urban_ALB",
+    "urban_DZA",
+    "urban_AND",
+    "urban_AGO",
+    "urban_ARG",
+    "urban_ARM",
+    "urban_AUS",
+    "urban_AUT",
+    "urban_AZE",
+    "urban_BHS",
+    "urban_BHR",
+    "urban_BGD",
+    "urban_BLR",
+    "urban_BEL",
+    "urban_BLZ",
+    "urban_BEN",
+    "urban_BTN",
+    "urban_BOL",
+    "urban_BIH",
+    "urban_BWA",
+    "urban_BRA",
+    "urban_BRN",
+    "urban_BGR",
+    "urban_BFA",
+    "urban_BDI",
+    "urban_KHM",
+    "urban_CMR",
+    "urban_CAN",
+    "urban_CPV",
+    "urban_CAF",
+    "urban_TCD",
+    "urban_CHL",
+    "urban_CHN",
+    "urban_COL",
+    "urban_COM",
+    "urban_COG",
+    "urban_COD",
+    "urban_COK",
+    "urban_CRI",
+    "urban_HRV",
+    "urban_CUB",
+    "urban_CYP",
+    "urban_CZE",
+    "urban_DNK",
+    "urban_DJI",
+    "urban_DOM",
+    "urban_TLS",
+    "urban_ECU",
+    "urban_EGY",
+    "urban_SLV",
+    "urban_GNQ",
+    "urban_ERI",
+    "urban_EST",
+    "urban_ETH",
+    "urban_FRO",
+    "urban_FJI",
+    "urban_FIN",
+    "urban_FRA",
+    "urban_GAB",
+    "urban_GMB",
+    "urban_GEO",
+    "urban_DEU",
+    "urban_GHA",
+    "urban_GRC",
+    "urban_GTM",
+    "urban_GIN",
+    "urban_GNB",
+    "urban_GUY",
+    "urban_HTI",
+    "urban_HND",
+    "urban_HUN",
+    "urban_ISL",
+    "urban_IND",
+    "urban_IDN",
+    "urban_IRN",
+    "urban_IRQ",
+    "urban_IRL",
+    "urban_IMN",
+    "urban_ISR",
+    "urban_ITA",
+    "urban_CIV",
+    "urban_JAM",
+    "urban_JPN",
+    "urban_JOR",
+    "urban_KAZ",
+    "urban_KEN",
+    "urban_KWT",
+    "urban_KGZ",
+    "urban_LAO",
+    "urban_LVA",
+    "urban_LBN",
+    "urban_LSO",
+    "urban_LBR",
+    "urban_LBY",
+    "urban_LIE",
+    "urban_LTU",
+    "urban_LUX",
+    "urban_MKD",
+    "urban_MDG",
+    "urban_MWI",
+    "urban_MYS",
+    "urban_MDV",
+    "urban_MLI",
+    "urban_MLT",
+    "urban_MHL",
+    "urban_MRT",
+    "urban_MUS",
+    "urban_MEX",
+    "urban_FSM",
+    "urban_MDA",
+    "urban_MCO",
+    "urban_MNG",
+    "urban_MNE",
+    "urban_MAR",
+    "urban_MOZ",
+    "urban_MMR",
+    "urban_NAM",
+    "urban_NRU",
+    "urban_NPL",
+    "urban_NLD",
+    "urban_NCL",
+    "urban_NZL",
+    "urban_NIC",
+    "urban_NER",
+    "urban_NGA",
+    "urban_NIU",
+    "urban_PRK",
+    "urban_NOR",
+    "urban_OMN",
+    "urban_PAK",
+    "urban_PLW",
+    "urban_PAN",
+    "urban_PNG",
+    "urban_PRY",
+    "urban_PER",
+    "urban_PHL",
+    "urban_POL",
+    "urban_PRT",
+    "urban_QAT",
+    "urban_ROU",
+    "urban_RUS",
+    "urban_RWA",
+    "urban_WSM",
+    "urban_STP",
+    "urban_SAU",
+    "urban_SEN",
+    "urban_SRB",
+    "urban_SYC",
+    "urban_SLE",
+    "urban_SGP",
+    "urban_SVK",
+    "urban_SVN",
+    "urban_SLB",
+    "urban_SOM",
+    "urban_ZAF",
+    "urban_KOR",
+    "urban_SSD",
+    "urban_ESP",
+    "urban_LKA",
+    "urban_SDN",
+    "urban_SUR",
+    "urban_SWE",
+    "urban_CHE",
+    "urban_SYR",
+    "urban_TJK",
+    "urban_TZA",
+    "urban_THA",
+    "urban_TGO",
+    "urban_TON",
+    "urban_TUN",
+    "urban_TUR",
+    "urban_TKM",
+    "urban_UGA",
+    "urban_UKR",
+    "urban_ARE",
+    "urban_GBR",
+    "urban_URY",
+    "urban_USA",
+    "urban_UZB",
+    "urban_VUT",
+    "urban_VEN",
+    "urban_VNM",
+    "urban_YEM",
+    "urban_ZMB",
+    "urban_ZWE"
+  ],
+  "settlement_statistics": [
+    "settlement_global",
+    "accessibility"
+  ],
+  "sdi_global": [
+    "validate_sdi",
+    "sdi_country_AFG",
+    "sdi_country_ALB",
+    "sdi_country_DZA",
+    "sdi_country_AND",
+    "sdi_country_AGO",
+    "sdi_country_ARG",
+    "sdi_country_ARM",
+    "sdi_country_AUS",
+    "sdi_country_AUT",
+    "sdi_country_AZE",
+    "sdi_country_BHS",
+    "sdi_country_BHR",
+    "sdi_country_BGD",
+    "sdi_country_BLR",
+    "sdi_country_BEL",
+    "sdi_country_BLZ",
+    "sdi_country_BEN",
+    "sdi_country_BTN",
+    "sdi_country_BOL",
+    "sdi_country_BIH",
+    "sdi_country_BWA",
+    "sdi_country_BRA",
+    "sdi_country_BRN",
+    "sdi_country_BGR",
+    "sdi_country_BFA",
+    "sdi_country_BDI",
+    "sdi_country_KHM",
+    "sdi_country_CMR",
+    "sdi_country_CAN",
+    "sdi_country_CPV",
+    "sdi_country_CAF",
+    "sdi_country_TCD",
+    "sdi_country_CHL",
+    "sdi_country_CHN",
+    "sdi_country_COL",
+    "sdi_country_COM",
+    "sdi_country_COG",
+    "sdi_country_COD",
+    "sdi_country_COK",
+    "sdi_country_CRI",
+    "sdi_country_HRV",
+    "sdi_country_CUB",
+    "sdi_country_CYP",
+    "sdi_country_CZE",
+    "sdi_country_DNK",
+    "sdi_country_DJI",
+    "sdi_country_DOM",
+    "sdi_country_TLS",
+    "sdi_country_ECU",
+    "sdi_country_EGY",
+    "sdi_country_SLV",
+    "sdi_country_GNQ",
+    "sdi_country_ERI",
+    "sdi_country_EST",
+    "sdi_country_ETH",
+    "sdi_country_FRO",
+    "sdi_country_FJI",
+    "sdi_country_FIN",
+    "sdi_country_FRA",
+    "sdi_country_GAB",
+    "sdi_country_GMB",
+    "sdi_country_GEO",
+    "sdi_country_DEU",
+    "sdi_country_GHA",
+    "sdi_country_GRC",
+    "sdi_country_GTM",
+    "sdi_country_GIN",
+    "sdi_country_GNB",
+    "sdi_country_GUY",
+    "sdi_country_HTI",
+    "sdi_country_HND",
+    "sdi_country_HUN",
+    "sdi_country_ISL",
+    "sdi_country_IND",
+    "sdi_country_IDN",
+    "sdi_country_IRN",
+    "sdi_country_IRQ",
+    "sdi_country_IRL",
+    "sdi_country_IMN",
+    "sdi_country_ISR",
+    "sdi_country_ITA",
+    "sdi_country_CIV",
+    "sdi_country_JAM",
+    "sdi_country_JPN",
+    "sdi_country_JOR",
+    "sdi_country_KAZ",
+    "sdi_country_KEN",
+    "sdi_country_KWT",
+    "sdi_country_KGZ",
+    "sdi_country_LAO",
+    "sdi_country_LVA",
+    "sdi_country_LBN",
+    "sdi_country_LSO",
+    "sdi_country_LBR",
+    "sdi_country_LBY",
+    "sdi_country_LIE",
+    "sdi_country_LTU",
+    "sdi_country_LUX",
+    "sdi_country_MKD",
+    "sdi_country_MDG",
+    "sdi_country_MWI",
+    "sdi_country_MYS",
+    "sdi_country_MDV",
+    "sdi_country_MLI",
+    "sdi_country_MLT",
+    "sdi_country_MHL",
+    "sdi_country_MRT",
+    "sdi_country_MUS",
+    "sdi_country_MEX",
+    "sdi_country_FSM",
+    "sdi_country_MDA",
+    "sdi_country_MCO",
+    "sdi_country_MNG",
+    "sdi_country_MNE",
+    "sdi_country_MAR",
+    "sdi_country_MOZ",
+    "sdi_country_MMR",
+    "sdi_country_NAM",
+    "sdi_country_NRU",
+    "sdi_country_NPL",
+    "sdi_country_NLD",
+    "sdi_country_NCL",
+    "sdi_country_NZL",
+    "sdi_country_NIC",
+    "sdi_country_NER",
+    "sdi_country_NGA",
+    "sdi_country_NIU",
+    "sdi_country_PRK",
+    "sdi_country_NOR",
+    "sdi_country_OMN",
+    "sdi_country_PAK",
+    "sdi_country_PLW",
+    "sdi_country_PAN",
+    "sdi_country_PNG",
+    "sdi_country_PRY",
+    "sdi_country_PER",
+    "sdi_country_PHL",
+    "sdi_country_POL",
+    "sdi_country_PRT",
+    "sdi_country_QAT",
+    "sdi_country_ROU",
+    "sdi_country_RUS",
+    "sdi_country_RWA",
+    "sdi_country_WSM",
+    "sdi_country_STP",
+    "sdi_country_SAU",
+    "sdi_country_SEN",
+    "sdi_country_SRB",
+    "sdi_country_SYC",
+    "sdi_country_SLE",
+    "sdi_country_SGP",
+    "sdi_country_SVK",
+    "sdi_country_SVN",
+    "sdi_country_SLB",
+    "sdi_country_SOM",
+    "sdi_country_ZAF",
+    "sdi_country_KOR",
+    "sdi_country_SSD",
+    "sdi_country_ESP",
+    "sdi_country_LKA",
+    "sdi_country_SDN",
+    "sdi_country_SUR",
+    "sdi_country_SWE",
+    "sdi_country_CHE",
+    "sdi_country_SYR",
+    "sdi_country_TJK",
+    "sdi_country_TZA",
+    "sdi_country_THA",
+    "sdi_country_TGO",
+    "sdi_country_TON",
+    "sdi_country_TUN",
+    "sdi_country_TUR",
+    "sdi_country_TKM",
+    "sdi_country_UGA",
+    "sdi_country_UKR",
+    "sdi_country_ARE",
+    "sdi_country_GBR",
+    "sdi_country_URY",
+    "sdi_country_USA",
+    "sdi_country_UZB",
+    "sdi_country_VUT",
+    "sdi_country_VEN",
+    "sdi_country_VNM",
+    "sdi_country_YEM",
+    "sdi_country_ZMB",
+    "sdi_country_ZWE"
+  ],
+  "sdi_pca": [
+    "sdi_global"
+  ],
+  "csdi": [
+    "sdi_pca"
+  ],
+  "sdi_statistics": [
+    "csdi",
+    "settlement_global",
+    "northsouth"
+  ],
+  "sdi_map_H": [
+    "csdi"
+  ],
+  "sdi_map_M": [
+    "csdi"
+  ],
+  "sdi_map_L": [
+    "csdi"
+  ],
+  "sdi_map_C": [
+    "csdi"
+  ]
+}

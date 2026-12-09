@@ -1,0 +1,19 @@
+{
+  "country_id": "GHA",
+  "n_cells": 201866,
+  "classified_cells": 201715,
+  "missing_cells": 151,
+  "population": 32773559.508104485,
+  "classified_population": 32727887.280983604,
+  "missing_population": 45672.22712088073,
+  "classification_coverage": 0.9986064306774617,
+  "n_units": 216,
+  "overlapping_units_conflicting_zones": 164,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

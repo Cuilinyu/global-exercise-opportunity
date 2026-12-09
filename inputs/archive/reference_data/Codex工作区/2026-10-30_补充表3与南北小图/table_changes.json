@@ -1,0 +1,18 @@
+{
+  "B2": "1.391/-0.302",
+  "C2": "1.378/1.513/1.287",
+  "D2": "-0.048/-0.373/-0.482",
+  "B3": "1.008/0.127",
+  "C3": "0.969/1.080/1.027",
+  "D3": "0.206/0.095/0.076",
+  "B4": "1.239/0.130",
+  "C4": "1.211/1.345/1.193",
+  "D4": "0.242/0.101/0.049",
+  "B5": "2.382/0.518",
+  "C5": "2.479/2.451/2.057",
+  "D5": "1.019/0.397/0.153",
+  "A8": "Population-weighted means cover 186 countries and territories: 62 North and 124 South. Grouping uses 2022 GDP per capita >= US$13,845 for North and < US$13,845 for South, with supplementary classifications noted below.",
+  "A9": "High-, medium- and low-intensity accessibility uses log1p-transformed values clipped at the sampled global 0.1st and 99.9th percentiles. Composite accessibility retains its raw score. Means use corresponding valid populations.",
+  "A10": "Missing WDI values were supplemented using UNSD data for Eritrea, South Sudan, Yemen, Cuba and Cook Islands. Niue uses fiscal-year GDP converted to USD; North Korea is assigned South by judgement. Turkey is included using the supplied valid-population subset.",
+  "A11": "Sources: country_settlement_accessibility_statistics.csv; ns_country_groups_used.csv; GDP 数据(OSM).csv; supplementary_classification_sources.csv. Table means are population-weighted; Fig. 2 insets use equal-country plotting-scale distributions."
+}

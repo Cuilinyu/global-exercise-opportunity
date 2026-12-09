@@ -1,0 +1,16 @@
+country_id,country,continent,facility_dir,boundary_dir,population_tif,decision,match_note
+Bosnia_Herzegovina,Bosnia_Herzegovina,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Bosnia_Herzegovina,inputs/raw/data/city_boundary/Europe/Bosnia_Herzegovina,,REVIEW,missing or ambiguous
+Czech_Republic,Czech_Republic,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Czech_Republic,inputs/raw/data/city_boundary/Europe/Czech_Republic,,REVIEW,missing or ambiguous
+East_Timor,East_Timor,Asia,inputs/raw/classification(no grass)/Asia(no grass)/East_Timor,inputs/raw/data/city_boundary/Asia/East_Timor,,REVIEW,missing or ambiguous
+Germany_Latest,Germany_Latest,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Germany_Latest,inputs/raw/data/city_boundary/Europe/Germany_Latest,,REVIEW,missing or ambiguous
+Ireland_And_Northern_Ireland,Ireland_And_Northern_Ireland,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Ireland_And_Northern_Ireland,inputs/raw/data/city_boundary/Europe/Ireland_And_Northern_Ireland,,REVIEW,missing or ambiguous
+Laos,Laos,Asia,inputs/raw/classification(no grass)/Asia(no grass)/Laos,inputs/raw/data/city_boundary/Asia/Laos,,REVIEW,missing or ambiguous
+Macedonia,Macedonia,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Macedonia,inputs/raw/data/city_boundary/Europe/Macedonia,,REVIEW,missing or ambiguous
+Moldova,Moldova,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Moldova,inputs/raw/data/city_boundary/Europe/Moldova,,REVIEW,missing or ambiguous
+Netherlands,Netherlands,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Netherlands,inputs/raw/data/city_boundary/Europe/Netherlands,,REVIEW,missing or ambiguous
+North_Korea,North_Korea,Asia,inputs/raw/classification(no grass)/Asia(no grass)/North_Korea,inputs/raw/data/city_boundary/Asia/North_Korea,,REVIEW,missing or ambiguous
+Russia,Russia,Europe,inputs/raw/classification(no grass)/Europe(no grass)/Russia,inputs/raw/data/city_boundary/Europe/Russia,,REVIEW,missing or ambiguous
+South_Korea,South_Korea,Asia,inputs/raw/classification(no grass)/Asia(no grass)/South_Korea,inputs/raw/data/city_boundary/Asia/South_Korea,,REVIEW,missing or ambiguous
+Syria,Syria,Asia,inputs/raw/classification(no grass)/Asia(no grass)/Syria,inputs/raw/data/city_boundary/Asia/Syria,,REVIEW,missing or ambiguous
+United_Kingdom,United_Kingdom,Europe,inputs/raw/classification(no grass)/Europe(no grass)/United_Kingdom,inputs/raw/data/city_boundary/Europe/United_Kingdom,,REVIEW,missing or ambiguous
+Us,Us,North America,inputs/raw/classification(no grass)/North America(no grass)/Us,inputs/raw/data/city_boundary/North America/Us,,REVIEW,missing or ambiguous

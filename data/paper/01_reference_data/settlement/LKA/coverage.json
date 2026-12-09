@@ -1,0 +1,19 @@
+{
+  "country_id": "LKA",
+  "n_cells": 61216,
+  "classified_cells": 60986,
+  "missing_cells": 230,
+  "population": 22607221.053588975,
+  "classified_population": 22510268.326994307,
+  "missing_population": 96952.72659466701,
+  "classification_coverage": 0.9957114266116632,
+  "n_units": 25,
+  "overlapping_units_conflicting_zones": 26,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

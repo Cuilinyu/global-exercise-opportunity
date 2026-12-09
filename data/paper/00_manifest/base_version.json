@@ -1,0 +1,12 @@
+{
+  "authoritative_source": "outputs/CSEOA_radius_sensitivity_v1/integration_v2",
+  "statistical_scope": "Saved 2SFCA population; only 59 duplicate buffer observations excluded for global integration. All other buffer cells retained.",
+  "selection_sha256": "8ed0b2a748f0ee7200f1530b501bdb6c672d311d8d1238c494f7913704de0b36",
+  "CSEOA_parameter_sha256": "ca7cb475ee07bc9a14ffd956149c067045bd4976b8fe43731242ec613e1658a1",
+  "source_fingerprint": "2efaa14731e43916df5ab608b1936d986b0c3e97e8f341a1775f2ff09f67830d",
+  "radius_m": 5000,
+  "raw_radius_row": 2,
+  "parameters_full_precision": true,
+  "no_2sfca": true,
+  "source_metadata_unchanged": true
+}

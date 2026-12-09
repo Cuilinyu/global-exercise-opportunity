@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "driver": "GTiff",
+    "width": 43200,
+    "height": 17280,
+    "crs": "EPSG:4326",
+    "transform": [
+      0.0083333333,
+      0.0,
+      -180.0,
+      0.0,
+      -0.0083333333,
+      84.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dtype": "float64",
+    "nodata": -9999.0,
+    "compress": "deflate",
+    "predictor": 3,
+    "tiled": true,
+    "blockxsize": 256,
+    "blockysize": 256,
+    "BIGTIFF": "IF_SAFER",
+    "SPARSE_OK": "TRUE"
+  },
+  "template": "inputs/raw/data/population_data/global_pop_2022_CN_1km_R2025A_UA_v1.tif",
+  "statistical_source_cells": 50760772,
+  "display_source_cells": 50760772,
+  "target_collision_groups": 0,
+  "collision_rule": "Nearest native centre, ties NoData; applies identically to all intensity/radius/scheme maps. Does not modify selection mask, population or any statistics.",
+  "max_nearest_centre_displacement_pixels": 8.134767913360665e-12,
+  "mapping_input_indices_sha256": "4e3ba1fbfedd862b3f608d0eb38b110f752b1e99323baf8317723ab0fa7013ea",
+  "global_population_values_used_as_weights": false,
+  "statistical_authority": "original saved positive NPY population after the resolved59 integration mask"
+}

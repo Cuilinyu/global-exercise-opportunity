@@ -1,0 +1,19 @@
+{
+  "country_id": "CHE",
+  "n_cells": 53328,
+  "classified_cells": 53315,
+  "missing_cells": 13,
+  "population": 8741310.99973023,
+  "classified_population": 8740547.12030931,
+  "missing_population": 763.8794209188782,
+  "classification_coverage": 0.9999126127166803,
+  "n_units": 148,
+  "overlapping_units_conflicting_zones": 133,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

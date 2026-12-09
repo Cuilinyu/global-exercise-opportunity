@@ -1,0 +1,9 @@
+{
+  "status": "SUCCESS",
+  "version": "fault_isolation_fixture",
+  "source_files": [
+    "02_accessibility/settlement_accessibility_all_levels_R05km.csv"
+  ],
+  "cells": 32,
+  "payload_sha256": "69cc0ec92b5f4d61b5f73a18f44ff9404b742d072b08b730984de5d0fa3dd071"
+}

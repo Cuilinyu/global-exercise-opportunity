@@ -1,0 +1,12 @@
+{
+  "status": "SUCCESS",
+  "version": "fault_isolation_fixture",
+  "source_files": [
+    "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+    "03_SDI/SDI_all_levels_R05km.csv",
+    "04_Gini/gini_group_summary_R05km.csv",
+    "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv"
+  ],
+  "cells": 63,
+  "payload_sha256": "d1d1a2306c9dab0e5b0f37a0f623184172969538404e1518757764726a775010"
+}

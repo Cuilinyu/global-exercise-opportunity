@@ -1,0 +1,19 @@
+{
+  "country_id": "KAZ",
+  "n_cells": 336453,
+  "classified_cells": 336404,
+  "missing_cells": 49,
+  "population": 19870653.82592537,
+  "classified_population": 19868947.69979452,
+  "missing_population": 1706.1261308474518,
+  "classification_coverage": 0.9999141383999844,
+  "n_units": 219,
+  "overlapping_units_conflicting_zones": 133,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

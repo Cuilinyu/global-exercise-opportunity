@@ -1,0 +1,37 @@
+{
+  "elapsed_seconds": 3412.7257676124573,
+  "peak_project_rss_gib": 3.890399932861328,
+  "system_available_gib": 209.14369583129883,
+  "resource_limits": {
+    "project": "code/paper",
+    "output": "outputs/SEOA_paper_updated_5km_v2",
+    "base": "inputs/raw",
+    "radius_input": "outputs/SEOA_radius_sensitivity_v1",
+    "sensitivity": "outputs/CSEOA_radius_sensitivity_v1/integration_v2",
+    "archive": "inputs/archive",
+    "workers": 2,
+    "threads": 1,
+    "soft_gib": 24,
+    "budget_gib": 32,
+    "reserve_gib": 128,
+    "worker_rss_gib": 12,
+    "worker_address_space_gib": 15,
+    "bootstrap_n": 300,
+    "bootstrap_seed": 20260927,
+    "cv_seed": 42,
+    "systemd_unit": "seoa-paper-5km-v2.service",
+    "sustained_swap_bytes_per_second": 0,
+    "sustained_swap_seconds": 30,
+    "formal_tables": false,
+    "formal_figures": false,
+    "rerun_2sfca": false
+  },
+  "os_cgroup": {
+    "path": "/sys/fs/cgroup/user.slice/user-1006.slice/user@1006.service/app.slice/seoa-paper-5km-v2.service",
+    "memory_max": "34359738368",
+    "memory_high": "25769803776",
+    "memory_current": "12135591936",
+    "memory_peak": "12258500608",
+    "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+  }
+}

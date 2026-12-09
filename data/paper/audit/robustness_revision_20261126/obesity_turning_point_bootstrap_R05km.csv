@@ -1,0 +1,2 @@
+Access_Type,Subset,N,Bootstrap_N_Requested,Bootstrap_N_Valid,Bootstrap_Failures,Turning_Point_X_Bootstrap_Median,Turning_Point_X_Bootstrap_P025,Turning_Point_X_Bootstrap_P975,Turning_Point_X_Bootstrap_SD,Shape_Mode,Shape_Inverted_U_Share_pct,Shape_U_Shaped_Share_pct,Shape_Flat_or_Weak_Share_pct
+Composite,All_Countries,164,100,100,0,1.0492949099680453,0.8046293285857644,3.167813896648594,0.4779433350151227,inverted-U,96.0,0.0,0.0

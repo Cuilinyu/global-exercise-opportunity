@@ -1,0 +1,171 @@
+{
+  "PATH_ACCESS_DATA": "outputs/SEOA_paper_updated_5km_v2/02_accessibility/model_exposure_long_R05km.csv",
+  "PATH_CSEOA": "FORBIDDEN_LEGACY_EXPOSURE",
+  "PATH_GDP_DATA": "inputs/archive/reference_data/数据/数据来源/GDP 数据(OSM).csv",
+  "PATH_URBANIZATION_DATA": "inputs/archive/reference_data/数据/数据来源/2022年城市化率.csv",
+  "PATH_VEHICLE_DATA": "inputs/archive/reference_data/数据/数据来源/2022年人均机动车拥有量.csv",
+  "OUTPUT_DIR": "outputs/SEOA_paper_updated_5km_v2/01_reference_data/model_inputs/development",
+  "TARGET_YEAR": "2022",
+  "GDP_THRESHOLDS": [
+    4466,
+    13845
+  ],
+  "ENABLE_GDP_STRATIFICATION": true,
+  "MIN_SAMPLE_SIZE_OVERALL": 30,
+  "MIN_SAMPLE_SIZE_SUBGROUP": 15,
+  "CV_FOLDS": 5,
+  "CV_RANDOM_STATE": 42,
+  "ACCESS_WEIGHTS": {
+    "High_Intensity_Sports_accessibility": 0.3376231616619818,
+    "Medium_Intensity_Sports_accessibility": 0.33787519668816535,
+    "Low_Intensity_Sports_accessibility": 0.324501641649853
+  },
+  "SVG_FIGSIZE": [
+    7.087,
+    5.2
+  ],
+  "TOP_H": 1.0,
+  "MAIN_H": 4.25,
+  "MAIN_W": 5.6,
+  "RHIST_W": 1.0,
+  "SVG_DPI": 300,
+  "HIST_BINS": 35,
+  "FONT_FAMILY": "Arial",
+  "CONTRIB_COLORS": {
+    "GDP per capita": "#4F7FA8",
+    "Urbanization": "#E07A5F",
+    "Vehicle ownership": "#6C5B7B"
+  },
+  "ACCESSIBILITY_TARGETS": [
+    {
+      "column": "Composite_Accessibility",
+      "short": "Composite",
+      "label": "Composite Sports Accessibility Index",
+      "title": "Composite Sports Accessibility"
+    },
+    {
+      "column": "High_Intensity_Sports_accessibility_Z",
+      "short": "High_Intensity",
+      "label": "High-Intensity Sports Accessibility Index",
+      "title": "High-Intensity Sports Accessibility"
+    },
+    {
+      "column": "Medium_Intensity_Sports_accessibility_Z",
+      "short": "Medium_Intensity",
+      "label": "Medium-Intensity Sports Accessibility Index",
+      "title": "Medium-Intensity Sports Accessibility"
+    },
+    {
+      "column": "Low_Intensity_Sports_accessibility_Z",
+      "short": "Low_Intensity",
+      "label": "Low-Intensity Sports Accessibility Index",
+      "title": "Low-Intensity Sports Accessibility"
+    }
+  ],
+  "PREDICTOR_COLUMNS": [
+    "Log_GDP",
+    "Urbanization_Rate",
+    "Log_Vehicle"
+  ],
+  "PREDICTOR_LABELS": {
+    "Log_GDP": "GDP per capita",
+    "Urbanization_Rate": "Urbanization",
+    "Log_Vehicle": "Vehicle ownership"
+  },
+  "FACILITY_NAME_MAPPING": {
+    "High_Intensity_Sports": "High_Intensity_Sports_accessibility",
+    "Medium_Intensity_Sports": "Medium_Intensity_Sports_accessibility",
+    "Low_Intensity_Sports": "Low_Intensity_Sports_accessibility",
+    "Formal Sports Facilities": "High_Intensity_Sports_accessibility",
+    "Sports Grounds & Fields": "Medium_Intensity_Sports_accessibility",
+    "Public Open Exercise Space": "Low_Intensity_Sports_accessibility"
+  },
+  "COUNTRY_NAME_MAPPING": {
+    "bahamas, the": "Bahamas",
+    "bolivia (plurinational state of)": "Bolivia",
+    "bosnia_herzegovina": "Bosnia and Herzegovina",
+    "brunei darussalam": "Brunei",
+    "burkina_faso": "Burkina Faso",
+    "cape_verde": "Cabo Verde",
+    "central_african_republic": "Central African Republic",
+    "china, hong kong sar": "Hong Kong",
+    "china, macao sar": "Macao",
+    "congo, dem. rep.": "Democratic Republic of the Congo",
+    "congo, rep.": "Republic of the Congo",
+    "costa_rica": "Costa Rica",
+    "côte d'ivoire": "Cote d'Ivoire",
+    "czech republic": "Czechia",
+    "czechia": "Czechia",
+    "egypt, arab rep.": "Egypt",
+    "gambia, the": "Gambia",
+    "hong kong sar, china": "Hong Kong",
+    "iran (islamic republic of)": "Iran",
+    "iran, islamic rep.": "Iran",
+    "korea, dem. people's rep.": "Democratic People's Republic of Korea",
+    "korea, rep.": "Republic of Korea",
+    "kyrgyz republic": "Kyrgyzstan",
+    "lao pdr": "Lao People's Democratic Republic",
+    "macao sar, china": "Macao",
+    "micronesia, fed. sts.": "Micronesia (Federated States of)",
+    "republic of moldova": "Moldova",
+    "russian federation": "Russia",
+    "slovak republic": "Slovakia",
+    "state of palestine": "Palestine",
+    "syrian arab republic": "Syria",
+    "timor-leste": "Timor Leste",
+    "türkiye": "Turkey",
+    "turkiye": "Turkey",
+    "united republic of tanzania": "Tanzania",
+    "united states of america": "United States",
+    "united kingdom of great britain and northern ireland": "United Kingdom",
+    "venezuela (bolivarian republic of)": "Venezuela",
+    "venezuela, rb": "Venezuela",
+    "viet nam": "Vietnam",
+    "yemen, rep.": "Yemen"
+  },
+  "REGION_KEYWORDS": [
+    "africa",
+    "asia",
+    "europe",
+    "america",
+    "income",
+    "oecd",
+    "world",
+    "union",
+    "region",
+    "caribbean",
+    "pacific",
+    "middle east",
+    "north africa",
+    "sub-saharan",
+    "small states",
+    "least developed",
+    "landlocked",
+    "euro area",
+    "ida",
+    "ibrd",
+    "not classified"
+  ],
+  "CONTINENT_COLOR_MAP": {
+    "Europe": "#D55E00",
+    "Africa": "#0072B2",
+    "Asia": "#009E73",
+    "North America": "#E69F00",
+    "South America": "#CC79A7",
+    "Oceania": "#56B4E9",
+    "Central America": "#F0E442",
+    "Unknown": "#999999"
+  },
+  "GDP_MARKERS": {
+    "High_GDP": "s",
+    "Medium_GDP": "o",
+    "Low_GDP": "^"
+  },
+  "GDP_LABELS": {
+    "High_GDP": "High GDP",
+    "Medium_GDP": "Medium GDP",
+    "Low_GDP": "Low GDP"
+  },
+  "FIG_DIR": "outputs/SEOA_paper_updated_5km_v2/01_reference_data/model_inputs/development",
+  "TABLE_DIR": "outputs/SEOA_paper_updated_5km_v2/01_reference_data/model_inputs/development"
+}

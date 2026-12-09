@@ -1,0 +1,19 @@
+{
+  "country_id": "DNK",
+  "n_cells": 84373,
+  "classified_cells": 83501,
+  "missing_cells": 872,
+  "population": 5849729.064761424,
+  "classified_population": 5816678.65827021,
+  "missing_population": 33050.40649121396,
+  "classification_coverage": 0.9943500961967096,
+  "n_units": 99,
+  "overlapping_units_conflicting_zones": 69,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

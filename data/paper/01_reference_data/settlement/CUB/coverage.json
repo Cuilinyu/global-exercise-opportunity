@@ -1,0 +1,19 @@
+{
+  "country_id": "CUB",
+  "n_cells": 81115,
+  "classified_cells": 80813,
+  "missing_cells": 302,
+  "population": 11065795.874137703,
+  "classified_population": 11055056.236375246,
+  "missing_population": 10739.637762457916,
+  "classification_coverage": 0.999029474437753,
+  "n_units": 169,
+  "overlapping_units_conflicting_zones": 60,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

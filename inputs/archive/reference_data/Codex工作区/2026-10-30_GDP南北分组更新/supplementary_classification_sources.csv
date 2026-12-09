@@ -1,0 +1,8 @@
+Country,NS,Supplementary_GDP_USD,Basis,Sources
+Eritrea,S,699,UNSD 2022,https://data.un.org/Data.aspx?d=SNAAMA&f=grID:101;currID:USD;pcFlag:1;crID:232
+South_Sudan,S,395,UNSD 2022,"https://data.un.org/Data.aspx?d=SNAAMA&f=grID:101;currID:USD;pcFlag:1;crID:728,729,736"
+Yemen,S,168,UNSD 2022,"https://data.un.org/Data.aspx?d=SNAAMA&f=grID:101;currID:USD;pcFlag:1;crID:720,886,887"
+Cuba,S,13302,UNSD 2022,https://data.un.org/Data.aspx?d=SNAAMA&f=grID:101;currID:USD;pcFlag:1;crID:192
+Cook_Islands,N,19654,UNSD 2022,https://data.un.org/Data.aspx?d=SNAAMA&f=grID:101;currID:USD;pcFlag:1;crID:184
+Niue,N,14199.6603,Supplementary estimate: fiscal year ending June 2022 GDP per capita NZD22323 x calendar-2022 annual FX USD0.6361/NZD; period mismatch; not WDI observation,https://niuestatistics.nu/economic/national-accounts-estimates-of-niue-2/ ; https://www.federalreserve.gov/releases/g5a/20230109/
+North_Korea,S,,User-authorized judgement-based classification; no verified GDP value assigned; distinguish from strict threshold observations,

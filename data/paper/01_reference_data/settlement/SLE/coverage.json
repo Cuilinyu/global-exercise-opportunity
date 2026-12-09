@@ -1,0 +1,19 @@
+{
+  "country_id": "SLE",
+  "n_cells": 57960,
+  "classified_cells": 57826,
+  "missing_cells": 134,
+  "population": 8158123.068027521,
+  "classified_population": 8137911.840035319,
+  "missing_population": 20211.227992202086,
+  "classification_coverage": 0.9975225639741314,
+  "n_units": 15,
+  "overlapping_units_conflicting_zones": 0,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

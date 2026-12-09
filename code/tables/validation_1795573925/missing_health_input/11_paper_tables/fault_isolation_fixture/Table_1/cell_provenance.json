@@ -1,0 +1,1458 @@
+[
+  {
+    "table": "Table_1",
+    "cell": "B3",
+    "row_1based": 3,
+    "col_1based": 2,
+    "new_value": -0.4364046025548811,
+    "old_paper_display": "−0.439",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        361
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C3",
+    "row_1based": 3,
+    "col_1based": 3,
+    "new_value": 75.55839297954033,
+    "old_paper_display": "75.49",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D3",
+    "row_1based": 3,
+    "col_1based": 4,
+    "new_value": 4.71369144301409,
+    "old_paper_display": "4.57",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E3",
+    "row_1based": 3,
+    "col_1based": 5,
+    "new_value": -0.2264962966524711,
+    "old_paper_display": "−0.226",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        401
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F3",
+    "row_1based": 3,
+    "col_1based": 6,
+    "new_value": -0.4100715310681178,
+    "old_paper_display": "−0.407",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        391
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G3",
+    "row_1based": 3,
+    "col_1based": 7,
+    "new_value": -0.5101600825264619,
+    "old_paper_display": "−0.512",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        381
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H3",
+    "row_1based": 3,
+    "col_1based": 8,
+    "new_value": 0.8199597244142043,
+    "old_paper_display": "0.8203",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I3",
+    "row_1based": 3,
+    "col_1based": 9,
+    "new_value": 89.1565080746299,
+    "old_paper_display": "88.76",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        145
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J3",
+    "row_1based": 3,
+    "col_1based": 10,
+    "new_value": 3.12255461692204,
+    "old_paper_display": "3.20",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Africa",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        145
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "B4",
+    "row_1based": 4,
+    "col_1based": 2,
+    "new_value": -0.3002226067525205,
+    "old_paper_display": "−0.304",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        61
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C4",
+    "row_1based": 4,
+    "col_1based": 3,
+    "new_value": 59.183416640950995,
+    "old_paper_display": "59.25",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D4",
+    "row_1based": 4,
+    "col_1based": 4,
+    "new_value": 11.575423438957019,
+    "old_paper_display": "11.27",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E4",
+    "row_1based": 4,
+    "col_1based": 5,
+    "new_value": -0.0738199282329562,
+    "old_paper_display": "−0.069",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        101
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F4",
+    "row_1based": 4,
+    "col_1based": 6,
+    "new_value": -0.3919634047944133,
+    "old_paper_display": "−0.382",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        91
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G4",
+    "row_1based": 4,
+    "col_1based": 7,
+    "new_value": -0.4922834372299786,
+    "old_paper_display": "−0.497",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        81
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H4",
+    "row_1based": 4,
+    "col_1based": 8,
+    "new_value": 0.7680182525360425,
+    "old_paper_display": "0.7682",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I4",
+    "row_1based": 4,
+    "col_1based": 9,
+    "new_value": 76.95381524530136,
+    "old_paper_display": "76.51",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        25
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J4",
+    "row_1based": 4,
+    "col_1based": 10,
+    "new_value": 6.1988571955309695,
+    "old_paper_display": "6.29",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Asia",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        25
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "B5",
+    "row_1based": 5,
+    "col_1based": 2,
+    "new_value": 1.2948969849273102,
+    "old_paper_display": "1.451",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        261
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C5",
+    "row_1based": 5,
+    "col_1based": 3,
+    "new_value": 5.273151256091721,
+    "old_paper_display": "3.80",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D5",
+    "row_1based": 5,
+    "col_1based": 4,
+    "new_value": 80.98107936042635,
+    "old_paper_display": "88.30",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E5",
+    "row_1based": 5,
+    "col_1based": 5,
+    "new_value": 1.27933284598066,
+    "old_paper_display": "1.466",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        301
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F5",
+    "row_1based": 5,
+    "col_1based": 6,
+    "new_value": 1.4760702270905437,
+    "old_paper_display": "1.573",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        291
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G5",
+    "row_1based": 5,
+    "col_1based": 7,
+    "new_value": 1.1605708173444325,
+    "old_paper_display": "1.306",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        281
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H5",
+    "row_1based": 5,
+    "col_1based": 8,
+    "new_value": 0.5677566350326775,
+    "old_paper_display": "0.5696",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I5",
+    "row_1based": 5,
+    "col_1based": 9,
+    "new_value": 30.00569074790444,
+    "old_paper_display": "27.34",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        105
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J5",
+    "row_1based": 5,
+    "col_1based": 10,
+    "new_value": 10.68472866361805,
+    "old_paper_display": "11.28",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Europe",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        105
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "B6",
+    "row_1based": 6,
+    "col_1based": 2,
+    "new_value": 1.120583184177876,
+    "old_paper_display": "1.120",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        951
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C6",
+    "row_1based": 6,
+    "col_1based": 3,
+    "new_value": 10.90604903031625,
+    "old_paper_display": "10.51",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        21
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D6",
+    "row_1based": 6,
+    "col_1based": 4,
+    "new_value": 73.832787706729,
+    "old_paper_display": "74.08",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        21
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E6",
+    "row_1based": 6,
+    "col_1based": 5,
+    "new_value": 1.3381728575553125,
+    "old_paper_display": "1.334",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        991
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F6",
+    "row_1based": 6,
+    "col_1based": 6,
+    "new_value": 1.32961190408867,
+    "old_paper_display": "1.331",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        981
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G6",
+    "row_1based": 6,
+    "col_1based": 7,
+    "new_value": 0.2723585213483185,
+    "old_paper_display": "0.332",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        971
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H6",
+    "row_1based": 6,
+    "col_1based": 8,
+    "new_value": 0.7000419222792374,
+    "old_paper_display": "0.7002",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        17
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I6",
+    "row_1based": 6,
+    "col_1based": 9,
+    "new_value": 45.73411018052018,
+    "old_paper_display": "46.36",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        381
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J6",
+    "row_1based": 6,
+    "col_1based": 10,
+    "new_value": 9.93708111688788,
+    "old_paper_display": "9.70",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "North America",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        381
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "B7",
+    "row_1based": 7,
+    "col_1based": 2,
+    "new_value": 0.4072373245567451,
+    "old_paper_display": "0.427",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        591
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C7",
+    "row_1based": 7,
+    "col_1based": 3,
+    "new_value": 11.563125887229559,
+    "old_paper_display": "10.63",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        14
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D7",
+    "row_1based": 7,
+    "col_1based": 4,
+    "new_value": 53.69633624280815,
+    "old_paper_display": "54.48",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        14
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E7",
+    "row_1based": 7,
+    "col_1based": 5,
+    "new_value": 0.5370949282135403,
+    "old_paper_display": "0.550",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        631
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F7",
+    "row_1based": 7,
+    "col_1based": 6,
+    "new_value": 0.3951096512192565,
+    "old_paper_display": "0.422",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        621
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G7",
+    "row_1based": 7,
+    "col_1based": 7,
+    "new_value": 0.0621362039293357,
+    "old_paper_display": "0.113",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        611
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H7",
+    "row_1based": 7,
+    "col_1based": 8,
+    "new_value": 0.6450163240945184,
+    "old_paper_display": "0.6468",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        25
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I7",
+    "row_1based": 7,
+    "col_1based": 9,
+    "new_value": 49.99995578272835,
+    "old_paper_display": "49.97",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        237
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J7",
+    "row_1based": 7,
+    "col_1based": 10,
+    "new_value": 8.9760720122887,
+    "old_paper_display": "8.68",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "South America",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        237
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "B8",
+    "row_1based": 8,
+    "col_1based": 2,
+    "new_value": 1.7273144160160288,
+    "old_paper_display": "1.791",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        751
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C8",
+    "row_1based": 8,
+    "col_1based": 3,
+    "new_value": 14.111841923530838,
+    "old_paper_display": "12.53",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        17
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D8",
+    "row_1based": 8,
+    "col_1based": 4,
+    "new_value": 72.9994394452513,
+    "old_paper_display": "74.95",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        17
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E8",
+    "row_1based": 8,
+    "col_1based": 5,
+    "new_value": 2.332816235753772,
+    "old_paper_display": "2.355",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        791
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F8",
+    "row_1based": 8,
+    "col_1based": 6,
+    "new_value": 2.169191952112163,
+    "old_paper_display": "2.174",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        781
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G8",
+    "row_1based": 8,
+    "col_1based": 7,
+    "new_value": 1.6423287145311027,
+    "old_paper_display": "1.685",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        771
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H8",
+    "row_1based": 8,
+    "col_1based": 8,
+    "new_value": 0.6691192677973331,
+    "old_paper_display": "0.6688",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        21
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I8",
+    "row_1based": 8,
+    "col_1based": 9,
+    "new_value": 79.80542433688608,
+    "old_paper_display": "77.30",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        301
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J8",
+    "row_1based": 8,
+    "col_1based": 10,
+    "new_value": 3.2449074551105896,
+    "old_paper_display": "3.69",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "continent",
+        "region": "Oceania",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        301
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "B9",
+    "row_1based": 9,
+    "col_1based": 2,
+    "new_value": 2.589174044988133e-15,
+    "old_paper_display": "−0.001",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "All",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        111
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "C9",
+    "row_1based": 9,
+    "col_1based": 3,
+    "new_value": 49.9833691697579,
+    "old_paper_display": "50.23",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "bin0_share+bin1_share+bin2_share",
+    "assembly_rule": "100 * sum(global bins below P50)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "D9",
+    "row_1based": 9,
+    "col_1based": 4,
+    "new_value": 24.96933693373791,
+    "old_paper_display": "24.94",
+    "source": {
+      "source_file": "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "All"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "bin4_share+bin5_share",
+    "assembly_rule": "100 * sum(global bins >= P75)",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "E9",
+    "row_1based": 9,
+    "col_1based": 5,
+    "new_value": 0.300320573019989,
+    "old_paper_display": "0.305",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "Urban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        151
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "F9",
+    "row_1based": 9,
+    "col_1based": 6,
+    "new_value": -0.0067237034564873,
+    "old_paper_display": "0.004",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "Suburban",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        141
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "G9",
+    "row_1based": 9,
+    "col_1based": 7,
+    "new_value": -0.3107803010051084,
+    "old_paper_display": "−0.309",
+    "source": {
+      "source_file": "02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "Rural",
+        "metric": "CSEOA",
+        "transformation": "composite_index"
+      },
+      "source_rows_1based": [
+        131
+      ]
+    },
+    "source_field": "mean",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "H9",
+    "row_1based": 9,
+    "col_1based": 8,
+    "new_value": 0.7108217424320287,
+    "old_paper_display": "0.7115",
+    "source": {
+      "source_file": "04_Gini/gini_group_summary_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "metric": "composite_gini"
+      },
+      "source_rows_1based": [
+        37
+      ]
+    },
+    "source_field": "value",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "I9",
+    "row_1based": 9,
+    "col_1based": 9,
+    "new_value": 70.40610686463992,
+    "old_paper_display": "70.24",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        45
+      ]
+    },
+    "source_field": "bin0_share",
+    "assembly_rule": "100 * bin0_share",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Table_1",
+    "cell": "J9",
+    "row_1based": 9,
+    "col_1based": 10,
+    "new_value": 6.53302134145534,
+    "old_paper_display": "6.60",
+    "source": {
+      "source_file": "03_SDI/SDI_all_levels_R05km.csv",
+      "selection": {
+        "level": "global",
+        "region": "Global",
+        "settlement": "All",
+        "metric": "CSDI"
+      },
+      "source_rows_1based": [
+        45
+      ]
+    },
+    "source_field": "bin3_share",
+    "assembly_rule": "100 * bin3_share",
+    "source_version": "fault_isolation_fixture"
+  }
+]

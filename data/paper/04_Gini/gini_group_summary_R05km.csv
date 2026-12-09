@@ -1,0 +1,37 @@
+level,region,metric,value,n_countries,denominator,scope,radius_m
+continent,Africa,H_gini,0.7394944449863382,53,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Africa,M_gini,0.8594265876166342,53,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Africa,L_gini,0.8625852957578166,53,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Africa,composite_gini,0.8199597244142043,53,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Asia,H_gini,0.7001133289834723,44,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Asia,M_gini,0.8365253136446719,44,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Asia,L_gini,0.767338558703829,44,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Asia,composite_gini,0.7680182525360425,44,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Europe,H_gini,0.45075792941977555,47,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Europe,M_gini,0.7296306770714929,47,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Europe,L_gini,0.5209409985510042,47,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Europe,composite_gini,0.5677566350326775,47,equal country count,"saved city interiors, multiplicity retained",5000
+continent,North America,H_gini,0.5756770374592238,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,North America,M_gini,0.7592560327022979,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,North America,L_gini,0.767781137079493,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,North America,composite_gini,0.7000419222792374,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Oceania,H_gini,0.6607160858371105,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Oceania,M_gini,0.7013916017889842,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Oceania,L_gini,0.644259879436246,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,Oceania,composite_gini,0.6691192677973331,15,equal country count,"saved city interiors, multiplicity retained",5000
+continent,South America,H_gini,0.5760180682075614,12,equal country count,"saved city interiors, multiplicity retained",5000
+continent,South America,M_gini,0.7165042560125735,12,equal country count,"saved city interiors, multiplicity retained",5000
+continent,South America,L_gini,0.6423704522537445,12,equal country count,"saved city interiors, multiplicity retained",5000
+continent,South America,composite_gini,0.6450163240945184,12,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,N,H_gini,0.473670607353665,62,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,N,M_gini,0.7139075804658176,62,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,N,L_gini,0.5405181812674192,62,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,N,composite_gini,0.5765328693710262,62,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,S,H_gini,0.7038254093087635,124,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,S,M_gini,0.8297972610245706,124,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,S,L_gini,0.8011377227921853,124,equal country count,"saved city interiors, multiplicity retained",5000
+north_south,S,composite_gini,0.7779661789625297,124,equal country count,"saved city interiors, multiplicity retained",5000
+global,Global,H_gini,0.6271071419903973,186,equal country count,"saved city interiors, multiplicity retained",5000
+global,Global,M_gini,0.7911673675049863,186,equal country count,"saved city interiors, multiplicity retained",5000
+global,Global,L_gini,0.71426454228393,186,equal country count,"saved city interiors, multiplicity retained",5000
+global,Global,composite_gini,0.7108217424320287,186,equal country count,"saved city interiors, multiplicity retained",5000

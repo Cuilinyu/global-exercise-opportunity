@@ -1,0 +1,6 @@
+Dataset,Role,Year,Data type / units,Source
+OpenStreetMap,Sports-facility supply and tag classification,2022,OSM key/value tags; facility polygons in processing code,Geofabrik
+WorldPop,Population demand,2022,Population raster,WorldPop
+GAUL,Country boundary and spatial aggregation,2024,Vector country boundaries; gaul0_name field,FAO GAUL
+NPP–VIIRS / LongNTL,Settlement-class stratification,2022,Night-time-light raster; LongNTL_2022.tif,Harvard Dataverse
+Adult Compendium of Physical Activities,Activity intensity / MET reference,2024,MET values and activity-intensity categories,Adult Compendium

@@ -1,0 +1,482 @@
+[
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B2",
+    "row_1based": 2,
+    "col_1based": 2,
+    "new_value": "H-H-H",
+    "old_paper_display": "H-H-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "AUS"
+      },
+      "source_rows_1based": [
+        2
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D2",
+    "row_1based": 2,
+    "col_1based": 4,
+    "new_value": "H-H-H",
+    "old_paper_display": "H-H-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "FRA"
+      },
+      "source_rows_1based": [
+        10
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F2",
+    "row_1based": 2,
+    "col_1based": 6,
+    "new_value": "M-L-H",
+    "old_paper_display": "M-L-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "NIU"
+      },
+      "source_rows_1based": [
+        18
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B3",
+    "row_1based": 3,
+    "col_1based": 2,
+    "new_value": "H-M-H",
+    "old_paper_display": "H-M-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "BEL"
+      },
+      "source_rows_1based": [
+        3
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D3",
+    "row_1based": 3,
+    "col_1based": 4,
+    "new_value": "M-M-L",
+    "old_paper_display": "M-M-L",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "GHA"
+      },
+      "source_rows_1based": [
+        11
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F3",
+    "row_1based": 3,
+    "col_1based": 6,
+    "new_value": "H-H-M",
+    "old_paper_display": "H-H-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "NOR"
+      },
+      "source_rows_1based": [
+        19
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B4",
+    "row_1based": 4,
+    "col_1based": 2,
+    "new_value": "M-M-M",
+    "old_paper_display": "M-M-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "BRA"
+      },
+      "source_rows_1based": [
+        4
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D4",
+    "row_1based": 4,
+    "col_1based": 4,
+    "new_value": "L-L-M",
+    "old_paper_display": "L-L-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "IND"
+      },
+      "source_rows_1based": [
+        12
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F4",
+    "row_1based": 4,
+    "col_1based": 6,
+    "new_value": "L-M-L",
+    "old_paper_display": "L-M-L",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "RWA"
+      },
+      "source_rows_1based": [
+        20
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B5",
+    "row_1based": 5,
+    "col_1based": 2,
+    "new_value": "M-H-H",
+    "old_paper_display": "M-H-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "CAN"
+      },
+      "source_rows_1based": [
+        5
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D5",
+    "row_1based": 5,
+    "col_1based": 4,
+    "new_value": "M-H-H",
+    "old_paper_display": "M-H-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "ITA"
+      },
+      "source_rows_1based": [
+        13
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F5",
+    "row_1based": 5,
+    "col_1based": 6,
+    "new_value": "M-M-H",
+    "old_paper_display": "M-M-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "KOR"
+      },
+      "source_rows_1based": [
+        21
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B6",
+    "row_1based": 6,
+    "col_1based": 2,
+    "new_value": "M-M-M",
+    "old_paper_display": "M-M-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "CHN"
+      },
+      "source_rows_1based": [
+        6
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D6",
+    "row_1based": 6,
+    "col_1based": 4,
+    "new_value": "M-M-M",
+    "old_paper_display": "M-M-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "JPN"
+      },
+      "source_rows_1based": [
+        14
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F6",
+    "row_1based": 6,
+    "col_1based": 6,
+    "new_value": "M-L-M",
+    "old_paper_display": "M-L-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "TZA"
+      },
+      "source_rows_1based": [
+        22
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B7",
+    "row_1based": 7,
+    "col_1based": 2,
+    "new_value": "H-M-M",
+    "old_paper_display": "H-M-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "HRV"
+      },
+      "source_rows_1based": [
+        7
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D7",
+    "row_1based": 7,
+    "col_1based": 4,
+    "new_value": "L-M-M",
+    "old_paper_display": "L-M-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "KEN"
+      },
+      "source_rows_1based": [
+        15
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F7",
+    "row_1based": 7,
+    "col_1based": 6,
+    "new_value": "M-M-H",
+    "old_paper_display": "M-M-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "GBR"
+      },
+      "source_rows_1based": [
+        23
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B8",
+    "row_1based": 8,
+    "col_1based": 2,
+    "new_value": "L-L-L",
+    "old_paper_display": "L-L-L",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "ETH"
+      },
+      "source_rows_1based": [
+        8
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D8",
+    "row_1based": 8,
+    "col_1based": 4,
+    "new_value": "M-H-M",
+    "old_paper_display": "M-H-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "MNE"
+      },
+      "source_rows_1based": [
+        16
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F8",
+    "row_1based": 8,
+    "col_1based": 6,
+    "new_value": "M-M-H",
+    "old_paper_display": "M-M-H",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "USA"
+      },
+      "source_rows_1based": [
+        24
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "B9",
+    "row_1based": 9,
+    "col_1based": 2,
+    "new_value": "M-M-M",
+    "old_paper_display": "M-M-M",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "FJI"
+      },
+      "source_rows_1based": [
+        9
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "D9",
+    "row_1based": 9,
+    "col_1based": 4,
+    "new_value": "M-L-L",
+    "old_paper_display": "M-L-L",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "MOZ"
+      },
+      "source_rows_1based": [
+        17
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  },
+  {
+    "table": "Extended_Data_Table_2",
+    "cell": "F9",
+    "row_1based": 9,
+    "col_1based": 6,
+    "new_value": "L-L-L",
+    "old_paper_display": "L-L-L",
+    "source": {
+      "source_file": "06_country_configuration/representative_country_candidates_R05km.csv",
+      "selection": {
+        "country_id": "YEM"
+      },
+      "source_rows_1based": [
+        25
+      ]
+    },
+    "source_field": "HML_combination",
+    "assembly_rule": "identity",
+    "source_version": "fault_isolation_fixture"
+  }
+]

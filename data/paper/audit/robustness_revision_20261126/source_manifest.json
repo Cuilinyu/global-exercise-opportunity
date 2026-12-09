@@ -1,0 +1,10 @@
+{
+  "outputs/SEOA_paper_updated_5km_v2/01_reference_data/model_inputs/life/prepared_country_data.csv": "a673a1f03929eb2151cb88465990bdd9bc982ecccca4530c879705677d068b93",
+  "code/paper/original_models/SEO_to_life_expectancy_unified_SVG_v2.py": "e9f8f8aa4ebf18bd749009d78f3ea9a25a764071dd40433b49fe7a251765af8f",
+  "outputs/SEOA_paper_updated_5km_v2/01_reference_data/model_inputs/obesity/prepared_country_data.csv": "a3a3e9db9470d3c8bb8cd61405019e50e71a6cb7d70f6fa0bb7498e3fabb3d39",
+  "code/paper/original_models/SEO_to_obesity_unified_SVG_v2.py": "912fd555d86cf977f589b8e4136a31c85e556a5f5be38873f44d182fdb82190e",
+  "code/paper/model_adapter.py": "78c325ebdfe3a992a88076ae20d610fe6f1aaa6b042348010e7875726406b6bc",
+  "inputs/raw/Codex_work/20261126_robustness_revision/run_targeted_robustness.py": "7cdd4e563b7cd63c10961e1665174379e744e69ec70e8891863793e66760e014",
+  "outputs/SEOA_radius_sensitivity_v1/summary/global_national_seoa_gini.csv": "8d4199bba41bf70e83724b7549a6b0d12c5868aa67344ae637e2cbc8f34da729",
+  "code/accessibility/run.py": "b2e6e6ecb9d474c3681e20236143afd39b6ce609293feafad07cb993f12c9de5"
+}

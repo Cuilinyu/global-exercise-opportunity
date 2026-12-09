@@ -1,0 +1,15 @@
+{
+  "source": "NHB-4.0_English_Manuscript.docx",
+  "sha256": "c2a4bab9ae93eb56d96aac61119bde0fd3b742ded908b953a5576250f0e6a158",
+  "tables": [
+    "Table_1",
+    "Table_2",
+    "Extended_Data_Table_1",
+    "Extended_Data_Table_2",
+    "Supplementary_Table_1",
+    "Supplementary_Table_2a",
+    "Supplementary_Table_2b",
+    "Supplementary_Table_3",
+    "Supplementary_Table_4"
+  ]
+}

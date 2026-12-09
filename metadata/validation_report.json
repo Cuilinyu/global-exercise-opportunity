@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "status": "PASS_PACKAGING_AND_SMALL_TESTS",
+  "static_checks": {
+    "python_files": 70,
+    "chinese_comments": 0,
+    "chinese_docstrings": 0,
+    "machine_path_literals": 0
+  },
+  "approved_countries": 186,
+  "tests": {
+    "portable_configuration_linux": "PASS",
+    "portable_configuration_windows": "PASS",
+    "two_stage_2sfca_against_dense_reference": "PASS",
+    "synthetic_population_weighted_gini": "PASS",
+    "population_weighted_ties_spearman_quantile_pca_composite": "PASS",
+    "current_supplementary_table_2_exact_cell_match": "PASS"
+  },
+  "mathematical_method_changes": false,
+  "code_comparison": "Executable AST identical after normalizing path literals, import bootstrap and translated docstrings for the compared sources. Resource-process identification in the targeted robustness monitor and derived figure output paths are intentional portability adaptations.",
+  "full_global_rerun": false,
+  "full_external_data_reproduction_verified": false,
+  "external_spatial_inputs_included": false,
+  "limits": {
+    "processes": 2,
+    "threads_per_process": 1,
+    "project_budget_gib": 32,
+    "warning_gib": 24,
+    "worker_rss_gib": 12,
+    "reserve_available_gib": 128,
+    "gpu": false
+  },
+  "notes": [
+    "Raw labels, field values and source filenames retain their original language.",
+    "Historical receipts and hashes are evidence of the original run, not of a new relocated run.",
+    "Code licence selection and third-party redistribution terms remain the rights holder responsibility.",
+    "Raw input spatial datasets and NPY arrays remain external; derived TIF outputs are now included.",
+    "Raw input spatial datasets and NPY arrays remain external; derived TIF outputs are now included."
+  ],
+  "derived_geotiffs_included": true,
+  "rasters": {
+    "count": 8,
+    "bytes": 1869482485,
+    "header_checks": "PASS",
+    "lossless_band_pixel_comparison": "PASS for H/M/L SEOA and CSEOA; SDI/CSDI are byte-identical copies",
+    "transfer_sha256": "PASS",
+    "archive_crc": "Recorded in the adjacent .zip.validation.json receipt",
+    "resampled_or_recomputed": false
+  }
+}

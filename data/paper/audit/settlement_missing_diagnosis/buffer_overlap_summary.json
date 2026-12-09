@@ -1,0 +1,928 @@
+{
+  "historical_buffer_only_cells": 74130,
+  "retained_buffer_only_cells": 74071,
+  "removed_duplicate_buffer_cells": 59,
+  "retained_buffer_population": 12916236.181183977,
+  "missing_intersect_buffer_cells": 65175,
+  "missing_intersect_buffer_population": 11032472.288402231,
+  "fraction_missing_population_in_buffer": 1.0,
+  "missing_outside_buffer_cells": 0,
+  "method": "Actual strict contains tests at all 65175 missing native coordinates against union of original approved admin geometries and union.buffer(.001); denominator reuses frozen prior input audit; excluded 59 duplicate records cannot intersect the current selected set.",
+  "country_intersections": [
+    {
+      "country_id": "AFG",
+      "n_pixels": 12,
+      "population": 457.62390595674515
+    },
+    {
+      "country_id": "AGO",
+      "n_pixels": 192,
+      "population": 71202.54671429282
+    },
+    {
+      "country_id": "ALB",
+      "n_pixels": 50,
+      "population": 6194.168513156474
+    },
+    {
+      "country_id": "ARE",
+      "n_pixels": 228,
+      "population": 69110.05814287838
+    },
+    {
+      "country_id": "ARG",
+      "n_pixels": 363,
+      "population": 20269.604950346224
+    },
+    {
+      "country_id": "ARM",
+      "n_pixels": 4,
+      "population": 88.64770299196243
+    },
+    {
+      "country_id": "AUS",
+      "n_pixels": 2370,
+      "population": 152234.31845230982
+    },
+    {
+      "country_id": "AUT",
+      "n_pixels": 12,
+      "population": 694.3823473192751
+    },
+    {
+      "country_id": "AZE",
+      "n_pixels": 20,
+      "population": 1412.5113339498746
+    },
+    {
+      "country_id": "BDI",
+      "n_pixels": 5,
+      "population": 262.81305265426636
+    },
+    {
+      "country_id": "BEL",
+      "n_pixels": 19,
+      "population": 2018.1870526521154
+    },
+    {
+      "country_id": "BEN",
+      "n_pixels": 83,
+      "population": 9199.253310203565
+    },
+    {
+      "country_id": "BFA",
+      "n_pixels": 50,
+      "population": 1336.1806021420625
+    },
+    {
+      "country_id": "BGD",
+      "n_pixels": 370,
+      "population": 143483.7813811859
+    },
+    {
+      "country_id": "BGR",
+      "n_pixels": 42,
+      "population": 3344.9696510073263
+    },
+    {
+      "country_id": "BHR",
+      "n_pixels": 19,
+      "population": 25052.443106438965
+    },
+    {
+      "country_id": "BHS",
+      "n_pixels": 336,
+      "population": 7335.020165323435
+    },
+    {
+      "country_id": "BIH",
+      "n_pixels": 15,
+      "population": 235.26961543179044
+    },
+    {
+      "country_id": "BLR",
+      "n_pixels": 12,
+      "population": 43.13857474929286
+    },
+    {
+      "country_id": "BLZ",
+      "n_pixels": 62,
+      "population": 6712.41126211736
+    },
+    {
+      "country_id": "BOL",
+      "n_pixels": 42,
+      "population": 4510.384633907562
+    },
+    {
+      "country_id": "BRA",
+      "n_pixels": 905,
+      "population": 220133.20142623698
+    },
+    {
+      "country_id": "BRN",
+      "n_pixels": 21,
+      "population": 2578.641388654709
+    },
+    {
+      "country_id": "BTN",
+      "n_pixels": 11,
+      "population": 1412.135092616144
+    },
+    {
+      "country_id": "BWA",
+      "n_pixels": 70,
+      "population": 2507.285457864469
+    },
+    {
+      "country_id": "CAF",
+      "n_pixels": 42,
+      "population": 784.4824351823463
+    },
+    {
+      "country_id": "CAN",
+      "n_pixels": 2131,
+      "population": 48002.97674320548
+    },
+    {
+      "country_id": "CHE",
+      "n_pixels": 13,
+      "population": 763.8794209188782
+    },
+    {
+      "country_id": "CHL",
+      "n_pixels": 1266,
+      "population": 48447.57126424227
+    },
+    {
+      "country_id": "CHN",
+      "n_pixels": 2014,
+      "population": 1569423.0211736627
+    },
+    {
+      "country_id": "CIV",
+      "n_pixels": 102,
+      "population": 12475.687462111315
+    },
+    {
+      "country_id": "CMR",
+      "n_pixels": 66,
+      "population": 7357.244528989967
+    },
+    {
+      "country_id": "COD",
+      "n_pixels": 162,
+      "population": 17116.301700508677
+    },
+    {
+      "country_id": "COG",
+      "n_pixels": 63,
+      "population": 3442.2376086419617
+    },
+    {
+      "country_id": "COK",
+      "n_pixels": 3,
+      "population": 30.748820766806602
+    },
+    {
+      "country_id": "COL",
+      "n_pixels": 180,
+      "population": 31576.746084932976
+    },
+    {
+      "country_id": "COM",
+      "n_pixels": 37,
+      "population": 20823.52801924944
+    },
+    {
+      "country_id": "CPV",
+      "n_pixels": 58,
+      "population": 9953.72808066279
+    },
+    {
+      "country_id": "CRI",
+      "n_pixels": 135,
+      "population": 8895.947887018707
+    },
+    {
+      "country_id": "CUB",
+      "n_pixels": 302,
+      "population": 10739.637762457916
+    },
+    {
+      "country_id": "CYP",
+      "n_pixels": 101,
+      "population": 12397.728765663964
+    },
+    {
+      "country_id": "CZE",
+      "n_pixels": 24,
+      "population": 233.87255988927916
+    },
+    {
+      "country_id": "DEU",
+      "n_pixels": 463,
+      "population": 30876.668315770487
+    },
+    {
+      "country_id": "DJI",
+      "n_pixels": 20,
+      "population": 26094.23124413748
+    },
+    {
+      "country_id": "DNK",
+      "n_pixels": 872,
+      "population": 33050.40649121396
+    },
+    {
+      "country_id": "DOM",
+      "n_pixels": 144,
+      "population": 33108.45505422416
+    },
+    {
+      "country_id": "DZA",
+      "n_pixels": 189,
+      "population": 85599.5229059496
+    },
+    {
+      "country_id": "ECU",
+      "n_pixels": 175,
+      "population": 23075.87273956072
+    },
+    {
+      "country_id": "EGY",
+      "n_pixels": 247,
+      "population": 125432.06624109876
+    },
+    {
+      "country_id": "ERI",
+      "n_pixels": 76,
+      "population": 37831.88941156121
+    },
+    {
+      "country_id": "ESP",
+      "n_pixels": 765,
+      "population": 279150.61563947296
+    },
+    {
+      "country_id": "EST",
+      "n_pixels": 371,
+      "population": 5786.521557286682
+    },
+    {
+      "country_id": "ETH",
+      "n_pixels": 84,
+      "population": 4888.95365570531
+    },
+    {
+      "country_id": "FIN",
+      "n_pixels": 1103,
+      "population": 19529.23352082124
+    },
+    {
+      "country_id": "FJI",
+      "n_pixels": 386,
+      "population": 24632.519631041625
+    },
+    {
+      "country_id": "FRA",
+      "n_pixels": 1065,
+      "population": 116128.0571880224
+    },
+    {
+      "country_id": "FRO",
+      "n_pixels": 37,
+      "population": 648.8934887076414
+    },
+    {
+      "country_id": "FSM",
+      "n_pixels": 35,
+      "population": 5065.017721196034
+    },
+    {
+      "country_id": "GAB",
+      "n_pixels": 68,
+      "population": 16915.34112681433
+    },
+    {
+      "country_id": "GBR",
+      "n_pixels": 2264,
+      "population": 222198.22667003341
+    },
+    {
+      "country_id": "GEO",
+      "n_pixels": 60,
+      "population": 12288.850307867158
+    },
+    {
+      "country_id": "GHA",
+      "n_pixels": 151,
+      "population": 45672.22712088072
+    },
+    {
+      "country_id": "GIN",
+      "n_pixels": 106,
+      "population": 12541.72829756318
+    },
+    {
+      "country_id": "GMB",
+      "n_pixels": 40,
+      "population": 8160.213269457259
+    },
+    {
+      "country_id": "GNB",
+      "n_pixels": 88,
+      "population": 7156.057039402824
+    },
+    {
+      "country_id": "GNQ",
+      "n_pixels": 34,
+      "population": 21508.12092104554
+    },
+    {
+      "country_id": "GRC",
+      "n_pixels": 1436,
+      "population": 99172.23930421848
+    },
+    {
+      "country_id": "GTM",
+      "n_pixels": 57,
+      "population": 4369.172531248252
+    },
+    {
+      "country_id": "GUY",
+      "n_pixels": 42,
+      "population": 7528.925620991245
+    },
+    {
+      "country_id": "HND",
+      "n_pixels": 178,
+      "population": 18167.333874589338
+    },
+    {
+      "country_id": "HRV",
+      "n_pixels": 639,
+      "population": 30576.244816003018
+    },
+    {
+      "country_id": "HTI",
+      "n_pixels": 193,
+      "population": 63503.74804932428
+    },
+    {
+      "country_id": "HUN",
+      "n_pixels": 24,
+      "population": 587.2504720110666
+    },
+    {
+      "country_id": "IDN",
+      "n_pixels": 6177,
+      "population": 990619.7481711231
+    },
+    {
+      "country_id": "IMN",
+      "n_pixels": 18,
+      "population": 715.5477290154619
+    },
+    {
+      "country_id": "IND",
+      "n_pixels": 1081,
+      "population": 393119.8238412185
+    },
+    {
+      "country_id": "IRL",
+      "n_pixels": 791,
+      "population": 21931.38904412511
+    },
+    {
+      "country_id": "IRN",
+      "n_pixels": 214,
+      "population": 28740.28297515231
+    },
+    {
+      "country_id": "IRQ",
+      "n_pixels": 43,
+      "population": 2087.061997177442
+    },
+    {
+      "country_id": "ISL",
+      "n_pixels": 463,
+      "population": 13304.344578806966
+    },
+    {
+      "country_id": "ISR",
+      "n_pixels": 61,
+      "population": 43214.28541704292
+    },
+    {
+      "country_id": "ITA",
+      "n_pixels": 1026,
+      "population": 203591.17349558923
+    },
+    {
+      "country_id": "JAM",
+      "n_pixels": 54,
+      "population": 10231.396094883617
+    },
+    {
+      "country_id": "JOR",
+      "n_pixels": 20,
+      "population": 834.1898753643036
+    },
+    {
+      "country_id": "JPN",
+      "n_pixels": 2372,
+      "population": 314143.96850286605
+    },
+    {
+      "country_id": "KAZ",
+      "n_pixels": 49,
+      "population": 1706.1261308474518
+    },
+    {
+      "country_id": "KEN",
+      "n_pixels": 195,
+      "population": 41679.77596514719
+    },
+    {
+      "country_id": "KGZ",
+      "n_pixels": 88,
+      "population": 10912.769798518633
+    },
+    {
+      "country_id": "KHM",
+      "n_pixels": 146,
+      "population": 20739.27360109587
+    },
+    {
+      "country_id": "KOR",
+      "n_pixels": 865,
+      "population": 107686.01483151093
+    },
+    {
+      "country_id": "KWT",
+      "n_pixels": 28,
+      "population": 19249.85483114794
+    },
+    {
+      "country_id": "LAO",
+      "n_pixels": 68,
+      "population": 2202.2754174024385
+    },
+    {
+      "country_id": "LBN",
+      "n_pixels": 40,
+      "population": 40931.265414441004
+    },
+    {
+      "country_id": "LBR",
+      "n_pixels": 102,
+      "population": 34293.51755285713
+    },
+    {
+      "country_id": "LBY",
+      "n_pixels": 134,
+      "population": 10171.649005336141
+    },
+    {
+      "country_id": "LIE",
+      "n_pixels": 4,
+      "population": 414.4553535580635
+    },
+    {
+      "country_id": "LKA",
+      "n_pixels": 230,
+      "population": 96952.726594667
+    },
+    {
+      "country_id": "LSO",
+      "n_pixels": 7,
+      "population": 1184.7263727195073
+    },
+    {
+      "country_id": "LTU",
+      "n_pixels": 51,
+      "population": 1430.1513934732575
+    },
+    {
+      "country_id": "LUX",
+      "n_pixels": 18,
+      "population": 2963.9973566375625
+    },
+    {
+      "country_id": "LVA",
+      "n_pixels": 105,
+      "population": 1032.5688209520679
+    },
+    {
+      "country_id": "MAR",
+      "n_pixels": 175,
+      "population": 71045.4101085561
+    },
+    {
+      "country_id": "MDA",
+      "n_pixels": 5,
+      "population": 317.98434271664786
+    },
+    {
+      "country_id": "MDG",
+      "n_pixels": 536,
+      "population": 63820.41538376328
+    },
+    {
+      "country_id": "MDV",
+      "n_pixels": 181,
+      "population": 113279.32064169289
+    },
+    {
+      "country_id": "MEX",
+      "n_pixels": 896,
+      "population": 81258.17213397834
+    },
+    {
+      "country_id": "MHL",
+      "n_pixels": 56,
+      "population": 4038.0329014443964
+    },
+    {
+      "country_id": "MKD",
+      "n_pixels": 20,
+      "population": 172.4915243269353
+    },
+    {
+      "country_id": "MLI",
+      "n_pixels": 111,
+      "population": 2231.9366052360906
+    },
+    {
+      "country_id": "MLT",
+      "n_pixels": 28,
+      "population": 9533.115865707397
+    },
+    {
+      "country_id": "MMR",
+      "n_pixels": 717,
+      "population": 170879.9289678241
+    },
+    {
+      "country_id": "MNE",
+      "n_pixels": 38,
+      "population": 5309.997934639473
+    },
+    {
+      "country_id": "MNG",
+      "n_pixels": 7,
+      "population": 45.455275362357824
+    },
+    {
+      "country_id": "MOZ",
+      "n_pixels": 423,
+      "population": 43022.48644959354
+    },
+    {
+      "country_id": "MRT",
+      "n_pixels": 59,
+      "population": 4068.7984798377092
+    },
+    {
+      "country_id": "MUS",
+      "n_pixels": 37,
+      "population": 4865.861392306187
+    },
+    {
+      "country_id": "MWI",
+      "n_pixels": 77,
+      "population": 14065.337613441061
+    },
+    {
+      "country_id": "MYS",
+      "n_pixels": 620,
+      "population": 84101.81043795738
+    },
+    {
+      "country_id": "NAM",
+      "n_pixels": 96,
+      "population": 4730.262690604017
+    },
+    {
+      "country_id": "NCL",
+      "n_pixels": 99,
+      "population": 6369.950217500746
+    },
+    {
+      "country_id": "NER",
+      "n_pixels": 77,
+      "population": 5053.324137698878
+    },
+    {
+      "country_id": "NGA",
+      "n_pixels": 262,
+      "population": 51046.17826088847
+    },
+    {
+      "country_id": "NIC",
+      "n_pixels": 169,
+      "population": 6147.554499805971
+    },
+    {
+      "country_id": "NLD",
+      "n_pixels": 243,
+      "population": 36384.42565887303
+    },
+    {
+      "country_id": "NOR",
+      "n_pixels": 3150,
+      "population": 67952.58274337027
+    },
+    {
+      "country_id": "NPL",
+      "n_pixels": 125,
+      "population": 70564.89434343595
+    },
+    {
+      "country_id": "NRU",
+      "n_pixels": 2,
+      "population": 228.44933414459229
+    },
+    {
+      "country_id": "NZL",
+      "n_pixels": 614,
+      "population": 35454.57235131611
+    },
+    {
+      "country_id": "OMN",
+      "n_pixels": 201,
+      "population": 38423.482275642404
+    },
+    {
+      "country_id": "PAK",
+      "n_pixels": 252,
+      "population": 53936.8193839432
+    },
+    {
+      "country_id": "PAN",
+      "n_pixels": 358,
+      "population": 25156.76146385169
+    },
+    {
+      "country_id": "PER",
+      "n_pixels": 289,
+      "population": 59429.42829218129
+    },
+    {
+      "country_id": "PHL",
+      "n_pixels": 2657,
+      "population": 1342231.6128084029
+    },
+    {
+      "country_id": "PLW",
+      "n_pixels": 8,
+      "population": 122.15162026882172
+    },
+    {
+      "country_id": "PNG",
+      "n_pixels": 1053,
+      "population": 124771.95086873061
+    },
+    {
+      "country_id": "POL",
+      "n_pixels": 170,
+      "population": 9032.753079204876
+    },
+    {
+      "country_id": "PRK",
+      "n_pixels": 241,
+      "population": 29409.39041675234
+    },
+    {
+      "country_id": "PRT",
+      "n_pixels": 255,
+      "population": 23637.728007167345
+    },
+    {
+      "country_id": "PRY",
+      "n_pixels": 82,
+      "population": 6311.3460881571855
+    },
+    {
+      "country_id": "QAT",
+      "n_pixels": 63,
+      "population": 920.5165237530225
+    },
+    {
+      "country_id": "ROU",
+      "n_pixels": 79,
+      "population": 3135.5778656751318
+    },
+    {
+      "country_id": "RUS",
+      "n_pixels": 1018,
+      "population": 79449.4074326513
+    },
+    {
+      "country_id": "RWA",
+      "n_pixels": 16,
+      "population": 2561.667104244232
+    },
+    {
+      "country_id": "SAU",
+      "n_pixels": 343,
+      "population": 62974.82940983619
+    },
+    {
+      "country_id": "SDN",
+      "n_pixels": 62,
+      "population": 3253.906203004041
+    },
+    {
+      "country_id": "SEN",
+      "n_pixels": 127,
+      "population": 64485.91077056655
+    },
+    {
+      "country_id": "SGP",
+      "n_pixels": 14,
+      "population": 5599.503419651184
+    },
+    {
+      "country_id": "SLB",
+      "n_pixels": 547,
+      "population": 39800.37951169371
+    },
+    {
+      "country_id": "SLE",
+      "n_pixels": 134,
+      "population": 20211.227992202086
+    },
+    {
+      "country_id": "SLV",
+      "n_pixels": 96,
+      "population": 14090.547890432197
+    },
+    {
+      "country_id": "SOM",
+      "n_pixels": 174,
+      "population": 29018.063263013784
+    },
+    {
+      "country_id": "SRB",
+      "n_pixels": 63,
+      "population": 522.8909835953668
+    },
+    {
+      "country_id": "SSD",
+      "n_pixels": 66,
+      "population": 5589.968365973647
+    },
+    {
+      "country_id": "STP",
+      "n_pixels": 19,
+      "population": 2203.8855447769165
+    },
+    {
+      "country_id": "SUR",
+      "n_pixels": 14,
+      "population": 508.49264662370155
+    },
+    {
+      "country_id": "SVK",
+      "n_pixels": 44,
+      "population": 1060.856011524801
+    },
+    {
+      "country_id": "SVN",
+      "n_pixels": 69,
+      "population": 8516.117163221774
+    },
+    {
+      "country_id": "SWE",
+      "n_pixels": 1381,
+      "population": 51142.53062221942
+    },
+    {
+      "country_id": "SYC",
+      "n_pixels": 38,
+      "population": 4157.469295218587
+    },
+    {
+      "country_id": "SYR",
+      "n_pixels": 61,
+      "population": 72292.0496150557
+    },
+    {
+      "country_id": "TCD",
+      "n_pixels": 92,
+      "population": 12099.204516353664
+    },
+    {
+      "country_id": "TGO",
+      "n_pixels": 57,
+      "population": 7839.8161870274735
+    },
+    {
+      "country_id": "THA",
+      "n_pixels": 621,
+      "population": 91405.10604651974
+    },
+    {
+      "country_id": "TJK",
+      "n_pixels": 70,
+      "population": 8708.065622836855
+    },
+    {
+      "country_id": "TKM",
+      "n_pixels": 56,
+      "population": 1608.0377973954955
+    },
+    {
+      "country_id": "TLS",
+      "n_pixels": 79,
+      "population": 7932.573651776185
+    },
+    {
+      "country_id": "TON",
+      "n_pixels": 51,
+      "population": 4321.782106781378
+    },
+    {
+      "country_id": "TUN",
+      "n_pixels": 201,
+      "population": 41733.50186924667
+    },
+    {
+      "country_id": "TUR",
+      "n_pixels": 884,
+      "population": 341369.7492502862
+    },
+    {
+      "country_id": "TZA",
+      "n_pixels": 366,
+      "population": 56852.15476479301
+    },
+    {
+      "country_id": "UGA",
+      "n_pixels": 73,
+      "population": 17664.41491830536
+    },
+    {
+      "country_id": "UKR",
+      "n_pixels": 450,
+      "population": 34612.15759483762
+    },
+    {
+      "country_id": "URY",
+      "n_pixels": 113,
+      "population": 8802.408005319096
+    },
+    {
+      "country_id": "USA",
+      "n_pixels": 3044,
+      "population": 489264.2446366516
+    },
+    {
+      "country_id": "UZB",
+      "n_pixels": 142,
+      "population": 17553.055349528924
+    },
+    {
+      "country_id": "VEN",
+      "n_pixels": 370,
+      "population": 48097.99043102761
+    },
+    {
+      "country_id": "VNM",
+      "n_pixels": 722,
+      "population": 142490.39625970795
+    },
+    {
+      "country_id": "VUT",
+      "n_pixels": 197,
+      "population": 14074.634674952238
+    },
+    {
+      "country_id": "WSM",
+      "n_pixels": 39,
+      "population": 5197.105257928406
+    },
+    {
+      "country_id": "YEM",
+      "n_pixels": 141,
+      "population": 79354.8428834983
+    },
+    {
+      "country_id": "ZAF",
+      "n_pixels": 431,
+      "population": 51294.47325255965
+    },
+    {
+      "country_id": "ZMB",
+      "n_pixels": 200,
+      "population": 16487.61297768342
+    },
+    {
+      "country_id": "ZWE",
+      "n_pixels": 85,
+      "population": 2137.7055675664074
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE",
+  "missing_cells": 65175,
+  "missing_population": 11032472.288402231,
+  "countries_success": 183,
+  "failed": {},
+  "seconds": 3092.3744621276855,
+  "peak_rss_gib": 1.7383270263671875
+}

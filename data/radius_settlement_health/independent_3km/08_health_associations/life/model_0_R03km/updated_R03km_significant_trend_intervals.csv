@@ -1,0 +1,3 @@
+Trend,Start_X_Model_Scale,End_X_Model_Scale,N_Grid_Points,Analysis_Group,Outcome,Exposure,Start_X_Display,End_X_Display
+increasing,-0.4741642722056636,0.08465575488580601,51,Health,Life_Expectancy,Composite_Accessibility,-0.4741642722056636,0.08465575488580601
+increasing,1.571117026949115,2.129937054040585,51,Health,Life_Expectancy,Composite_Accessibility,1.571117026949115,2.129937054040585

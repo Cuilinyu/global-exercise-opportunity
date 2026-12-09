@@ -1,0 +1,19 @@
+{
+  "country_id": "ETH",
+  "n_cells": 785295,
+  "classified_cells": 785211,
+  "missing_cells": 84,
+  "population": 123693343.43715373,
+  "classified_population": 123688454.483498,
+  "missing_population": 4888.95365570531,
+  "classification_coverage": 0.9999604752081247,
+  "n_units": 92,
+  "overlapping_units_conflicting_zones": 13,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

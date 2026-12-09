@@ -1,0 +1,9 @@
+{
+  "status": "SUCCESS",
+  "version": "fault_isolation_fixture",
+  "source_files": [
+    "07_development_associations/development_GAM_statistics_R05km.csv"
+  ],
+  "cells": 84,
+  "payload_sha256": "3654c3a50f53c9c1eb965d77553f971eef714074faa562e0441303402b444841"
+}

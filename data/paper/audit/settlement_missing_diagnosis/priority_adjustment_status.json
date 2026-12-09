@@ -1,0 +1,60 @@
+{
+  "status": "RUNNING",
+  "actual_countries_with_saved_success": 58,
+  "loop_state": {
+    "status": "RUNNING",
+    "countries_total": 183,
+    "countries_success": 56,
+    "countries_failed": {},
+    "current_country": "GAB",
+    "seconds": 1142.7417097091675,
+    "peak_rss_gib": 0.8494987487792969
+  },
+  "current_step": {
+    "country_id": "SAU",
+    "step": "boundaries_complete",
+    "seconds": 25.933271107962355,
+    "read_boundaries": 40,
+    "buffer_missing": 343,
+    "updated_unix": 1795574003.5116444
+  },
+  "original_completed_countries_preserved": [
+    "AFG",
+    "ALB",
+    "DZA",
+    "AGO"
+  ],
+  "optimization_validation": {
+    "status": "PASS",
+    "checks": [
+      {
+        "country_id": "AFG",
+        "n_missing": 12,
+        "inside_and_buffer_exact_agreement": true
+      },
+      {
+        "country_id": "ALB",
+        "n_missing": 50,
+        "inside_and_buffer_exact_agreement": true
+      },
+      {
+        "country_id": "DZA",
+        "n_missing": 189,
+        "inside_and_buffer_exact_agreement": true
+      },
+      {
+        "country_id": "AGO",
+        "n_missing": 192,
+        "inside_and_buffer_exact_agreement": true
+      },
+      {
+        "batch_vs_single_raster_samples": 50,
+        "exact_value_and_nodata_agreement": true
+      },
+      {
+        "shared_admin_boundary_union_test": true
+      }
+    ],
+    "scope": "Predicates at all saved missing points in four completed countries and exact sample values/masks, plus shared-boundary control; no formal data modified"
+  }
+}

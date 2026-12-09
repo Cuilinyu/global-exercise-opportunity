@@ -1,0 +1,10 @@
+{
+  "intervals": [
+    "x<0.50",
+    "0.50<=x<1.00",
+    "1.00<=x<=1.20",
+    "x>1.20"
+  ],
+  "denominator": "valid SDI population; missing reference/unknown settlement is NoData, not zero",
+  "zeros": "valid zero retained for single intensity; CSDI uses original epsilon=1e-4"
+}

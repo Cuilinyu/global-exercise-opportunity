@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    "Log_GDP",
+    "Urbanization_Rate",
+    "Log_Vehicle_Ownership"
+  ],
+  "n_reference": 165,
+  "mean": [
+    8.858466789671667,
+    61.0729696969697,
+    5.002957356494592
+  ],
+  "std_population": [
+    1.488511732775802,
+    22.59905056263238,
+    1.3577564684165242
+  ],
+  "loadings": [
+    0.5983849297862096,
+    0.5442314898516203,
+    0.588003028273357
+  ],
+  "explained_variance": 0.8141574358549147,
+  "reference_before_outcome_filter_and_CV": true,
+  "imputation": false
+}

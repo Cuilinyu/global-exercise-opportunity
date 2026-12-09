@@ -1,0 +1,559 @@
+Continent,Country,Type,Value,total_population
+Africa,Algeria,High_Intensity_Sports,0.482572,45048720
+Africa,Algeria,Low_Intensity_Sports,1.014594,45048720
+Africa,Algeria,Medium_Intensity_Sports,0.475999,45048720
+Africa,Angola,High_Intensity_Sports,0.087767,34995296
+Africa,Angola,Low_Intensity_Sports,0.386436,34995296
+Africa,Angola,Medium_Intensity_Sports,0.082772,34995296
+Africa,Benin,High_Intensity_Sports,0.085021,13561461
+Africa,Benin,Low_Intensity_Sports,0.432098,13561461
+Africa,Benin,Medium_Intensity_Sports,0.115155,13561461
+Africa,Botswana,High_Intensity_Sports,0.978896,2417060
+Africa,Botswana,Low_Intensity_Sports,6.310242,2417060
+Africa,Botswana,Medium_Intensity_Sports,1.717097,2417060
+Africa,Burkina_Faso,High_Intensity_Sports,0.203602,22250928
+Africa,Burkina_Faso,Low_Intensity_Sports,0.262288,22250928
+Africa,Burkina_Faso,Medium_Intensity_Sports,0.075997,22250928
+Africa,Burundi,High_Intensity_Sports,0.208,13137971
+Africa,Burundi,Low_Intensity_Sports,0.049848,13137971
+Africa,Burundi,Medium_Intensity_Sports,0.010166,13137971
+Africa,Cameroon,High_Intensity_Sports,0.14164,27251826
+Africa,Cameroon,Low_Intensity_Sports,0.15887,27251826
+Africa,Cameroon,Medium_Intensity_Sports,0.127072,27251826
+Africa,Cape_Verde,High_Intensity_Sports,1.565233,511334
+Africa,Cape_Verde,Low_Intensity_Sports,1.45347,511334
+Africa,Cape_Verde,Medium_Intensity_Sports,0.680718,511334
+Africa,Central_African_Republic,High_Intensity_Sports,0.110024,5129910
+Africa,Central_African_Republic,Low_Intensity_Sports,0.046709,5129910
+Africa,Central_African_Republic,Medium_Intensity_Sports,0.026308,5129910
+Africa,Chad,High_Intensity_Sports,0.042183,18130638
+Africa,Chad,Low_Intensity_Sports,0.321903,18130638
+Africa,Chad,Medium_Intensity_Sports,0.046951,18130638
+Africa,Comores,High_Intensity_Sports,0.802092,800138
+Africa,Comores,Low_Intensity_Sports,0.061125,800138
+Africa,Comores,Medium_Intensity_Sports,0.040273,800138
+Africa,Congo_Brazzaville,High_Intensity_Sports,0.108831,5942165
+Africa,Congo_Brazzaville,Low_Intensity_Sports,0.08466,5942165
+Africa,Congo_Brazzaville,Medium_Intensity_Sports,0.263952,5942165
+Africa,Congo_Democratic_Republic,High_Intensity_Sports,0.079934,100525392
+Africa,Congo_Democratic_Republic,Low_Intensity_Sports,0.093888,100525392
+Africa,Congo_Democratic_Republic,Medium_Intensity_Sports,0.017736,100525392
+Africa,Djibouti,High_Intensity_Sports,0.19983,1105800
+Africa,Djibouti,Low_Intensity_Sports,0.341497,1105800
+Africa,Djibouti,Medium_Intensity_Sports,0.225496,1105800
+Africa,Egypt,High_Intensity_Sports,0.053408,111588752
+Africa,Egypt,Low_Intensity_Sports,0.354358,111588752
+Africa,Egypt,Medium_Intensity_Sports,0.2254,111588752
+Africa,Equatorial_Guinea,High_Intensity_Sports,0.209728,1772318
+Africa,Equatorial_Guinea,Low_Intensity_Sports,0.664439,1772318
+Africa,Equatorial_Guinea,Medium_Intensity_Sports,0.392875,1772318
+Africa,Eritrea,High_Intensity_Sports,0.095299,3354387
+Africa,Eritrea,Low_Intensity_Sports,0.266003,3354387
+Africa,Eritrea,Medium_Intensity_Sports,0.059859,3354387
+Africa,Ethiopia,High_Intensity_Sports,0.016371,123699480
+Africa,Ethiopia,Low_Intensity_Sports,0.175029,123699480
+Africa,Ethiopia,Medium_Intensity_Sports,0.032266,123699480
+Africa,Gabon,High_Intensity_Sports,0.4953,2359449
+Africa,Gabon,Low_Intensity_Sports,0.235695,2359449
+Africa,Gabon,Medium_Intensity_Sports,0.521178,2359449
+Africa,Gambia,High_Intensity_Sports,0.389316,2576815
+Africa,Gambia,Low_Intensity_Sports,1.024924,2576815
+Africa,Gambia,Medium_Intensity_Sports,0.10934,2576815
+Africa,Ghana,High_Intensity_Sports,0.592268,32773560
+Africa,Ghana,Low_Intensity_Sports,0.177214,32773560
+Africa,Ghana,Medium_Intensity_Sports,0.08516,32773560
+Africa,Guinea,High_Intensity_Sports,0.169857,13858596
+Africa,Guinea,Low_Intensity_Sports,0.19973,13858596
+Africa,Guinea,Medium_Intensity_Sports,0.063896,13858596
+Africa,Guinea_Bissau,High_Intensity_Sports,0.175606,2060260
+Africa,Guinea_Bissau,Low_Intensity_Sports,1.049991,2060260
+Africa,Guinea_Bissau,Medium_Intensity_Sports,0.060261,2060260
+Africa,Ivory_Coast,High_Intensity_Sports,0.170151,29992174
+Africa,Ivory_Coast,Low_Intensity_Sports,1.181612,29992174
+Africa,Ivory_Coast,Medium_Intensity_Sports,0.169203,29992174
+Africa,Kenya,High_Intensity_Sports,0.079899,53595164
+Africa,Kenya,Low_Intensity_Sports,3.375368,53595164
+Africa,Kenya,Medium_Intensity_Sports,0.233512,53595164
+Africa,Lesotho,High_Intensity_Sports,0.998715,2273471
+Africa,Lesotho,Low_Intensity_Sports,3.192421,2273471
+Africa,Lesotho,Medium_Intensity_Sports,0.276943,2273471
+Africa,Liberia,High_Intensity_Sports,0.428501,5280285
+Africa,Liberia,Low_Intensity_Sports,0.220757,5280285
+Africa,Liberia,Medium_Intensity_Sports,0.033094,5280285
+Africa,Libya,High_Intensity_Sports,0.524028,7160231
+Africa,Libya,Low_Intensity_Sports,1.691984,7160231
+Africa,Libya,Medium_Intensity_Sports,0.778639,7160231
+Africa,Madagascar,High_Intensity_Sports,0.119136,29967528
+Africa,Madagascar,Low_Intensity_Sports,0.381705,29967528
+Africa,Madagascar,Medium_Intensity_Sports,0.060816,29967528
+Africa,Malawi,High_Intensity_Sports,0.080574,20295342
+Africa,Malawi,Low_Intensity_Sports,0.376719,20295342
+Africa,Malawi,Medium_Intensity_Sports,0.06436,20295342
+Africa,Mali,High_Intensity_Sports,0.153234,22726970
+Africa,Mali,Low_Intensity_Sports,0.254149,22726970
+Africa,Mali,Medium_Intensity_Sports,0.064315,22726970
+Africa,Mauritania,High_Intensity_Sports,0.147267,4789144
+Africa,Mauritania,Low_Intensity_Sports,2.296971,4789144
+Africa,Mauritania,Medium_Intensity_Sports,0.126732,4789144
+Africa,Mauritius,High_Intensity_Sports,1.404802,1275747
+Africa,Mauritius,Low_Intensity_Sports,1.555143,1275747
+Africa,Mauritius,Medium_Intensity_Sports,1.103119,1275747
+Africa,Morocco,High_Intensity_Sports,0.21153,37052416
+Africa,Morocco,Low_Intensity_Sports,2.053287,37052416
+Africa,Morocco,Medium_Intensity_Sports,0.405051,37052416
+Africa,Mozambique,High_Intensity_Sports,0.101796,32093408
+Africa,Mozambique,Low_Intensity_Sports,0.145582,32093408
+Africa,Mozambique,Medium_Intensity_Sports,0.057837,32093408
+Africa,Namibia,High_Intensity_Sports,0.701668,2848709
+Africa,Namibia,Low_Intensity_Sports,2.880656,2848709
+Africa,Namibia,Medium_Intensity_Sports,2.459945,2848709
+Africa,Niger,High_Intensity_Sports,0.030776,24791348
+Africa,Niger,Low_Intensity_Sports,0.360319,24791348
+Africa,Niger,Medium_Intensity_Sports,0.059286,24791348
+Africa,Nigeria,High_Intensity_Sports,0.019498,220677344
+Africa,Nigeria,Low_Intensity_Sports,0.233967,220677344
+Africa,Nigeria,Medium_Intensity_Sports,0.030889,220677344
+Africa,Rwanda,High_Intensity_Sports,0.037255,13491452
+Africa,Rwanda,Low_Intensity_Sports,0.189182,13491452
+Africa,Rwanda,Medium_Intensity_Sports,0.082811,13491452
+Africa,Sao_Tome_And_Principe,High_Intensity_Sports,0.793637,215874
+Africa,Sao_Tome_And_Principe,Low_Intensity_Sports,0.655737,215874
+Africa,Sao_Tome_And_Principe,Medium_Intensity_Sports,0.29086,215874
+Africa,Senegal,High_Intensity_Sports,0.433648,17323104
+Africa,Senegal,Low_Intensity_Sports,0.718202,17323104
+Africa,Senegal,Medium_Intensity_Sports,0.285196,17323104
+Africa,Seychelles,High_Intensity_Sports,1.063183,117178
+Africa,Seychelles,Low_Intensity_Sports,5.856685,117178
+Africa,Seychelles,Medium_Intensity_Sports,1.964746,117178
+Africa,Sierra_Leone,High_Intensity_Sports,0.074989,8158122
+Africa,Sierra_Leone,Low_Intensity_Sports,0.322054,8158122
+Africa,Sierra_Leone,Medium_Intensity_Sports,0.01295,8158122
+Africa,Somalia,High_Intensity_Sports,0.039714,17409164
+Africa,Somalia,Low_Intensity_Sports,0.036223,17409164
+Africa,Somalia,Medium_Intensity_Sports,0.012978,17409164
+Africa,South_Africa,High_Intensity_Sports,0.489446,61912796
+Africa,South_Africa,Low_Intensity_Sports,3.94389,61912796
+Africa,South_Africa,Medium_Intensity_Sports,1.811085,61912796
+Africa,South_Sudan,High_Intensity_Sports,0.089382,10870027
+Africa,South_Sudan,Low_Intensity_Sports,0.099251,10870027
+Africa,South_Sudan,Medium_Intensity_Sports,0.032597,10870027
+Africa,Sudan,High_Intensity_Sports,0.058978,48601032
+Africa,Sudan,Low_Intensity_Sports,0.314323,48601032
+Africa,Sudan,Medium_Intensity_Sports,0.047327,48601032
+Africa,Tanzania,High_Intensity_Sports,0.296746,63679560
+Africa,Tanzania,Low_Intensity_Sports,1.12069,63679560
+Africa,Tanzania,Medium_Intensity_Sports,0.037971,63679560
+Africa,Togo,High_Intensity_Sports,0.380779,8953004
+Africa,Togo,Low_Intensity_Sports,0.298145,8953004
+Africa,Togo,Medium_Intensity_Sports,0.080544,8953004
+Africa,Tunisia,High_Intensity_Sports,0.472441,12034402
+Africa,Tunisia,Low_Intensity_Sports,10.749191,12034402
+Africa,Tunisia,Medium_Intensity_Sports,1.058358,12034402
+Africa,Uganda,High_Intensity_Sports,0.055285,46553184
+Africa,Uganda,Low_Intensity_Sports,0.177221,46553184
+Africa,Uganda,Medium_Intensity_Sports,0.120053,46553184
+Africa,Zambia,High_Intensity_Sports,1.02387,19826866
+Africa,Zambia,Low_Intensity_Sports,0.26873,19826866
+Africa,Zambia,Medium_Intensity_Sports,0.168462,19826866
+Africa,Zimbabwe,High_Intensity_Sports,0.248815,15920076
+Africa,Zimbabwe,Low_Intensity_Sports,0.795942,15920076
+Africa,Zimbabwe,Medium_Intensity_Sports,1.038295,15920076
+Asia,Afghanistan,High_Intensity_Sports,0.012948,40292816
+Asia,Afghanistan,Low_Intensity_Sports,0.364736,40292816
+Asia,Afghanistan,Medium_Intensity_Sports,0.034122,40292816
+Asia,Armenia,High_Intensity_Sports,0.540019,2859401
+Asia,Armenia,Low_Intensity_Sports,3.879056,2859401
+Asia,Armenia,Medium_Intensity_Sports,2.503791,2859401
+Asia,Azerbaijan,High_Intensity_Sports,0.113336,10258164
+Asia,Azerbaijan,Low_Intensity_Sports,4.462273,10258164
+Asia,Azerbaijan,Medium_Intensity_Sports,0.99572,10258164
+Asia,Bahrain,High_Intensity_Sports,0.411592,1279016
+Asia,Bahrain,Low_Intensity_Sports,1.80295,1279016
+Asia,Bahrain,Medium_Intensity_Sports,2.468251,1279016
+Asia,Bangladesh,High_Intensity_Sports,0.01377,168104128
+Asia,Bangladesh,Low_Intensity_Sports,0.468101,168104128
+Asia,Bangladesh,Medium_Intensity_Sports,0.088242,168104128
+Asia,Bhutan,High_Intensity_Sports,0.738594,777052
+Asia,Bhutan,Low_Intensity_Sports,1.688795,777052
+Asia,Bhutan,Medium_Intensity_Sports,0.160943,777052
+Asia,Brunei Darussalam,High_Intensity_Sports,1.609922,450715
+Asia,Brunei Darussalam,Low_Intensity_Sports,7.38554,450715
+Asia,Brunei Darussalam,Medium_Intensity_Sports,1.025822,450715
+Asia,Cambodia,High_Intensity_Sports,0.033506,17035752
+Asia,Cambodia,Low_Intensity_Sports,0.532764,17035752
+Asia,Cambodia,Medium_Intensity_Sports,0.240765,17035752
+Asia,China,High_Intensity_Sports,0.13864,1409166464
+Asia,China,Low_Intensity_Sports,5.623712,1409166464
+Asia,China,Medium_Intensity_Sports,0.331859,1409166464
+Asia,East_Timor,High_Intensity_Sports,0.431652,1350591
+Asia,East_Timor,Low_Intensity_Sports,0.561264,1350591
+Asia,East_Timor,Medium_Intensity_Sports,2.314868,1350591
+Asia,India,High_Intensity_Sports,0.018216,1403399296
+Asia,India,Low_Intensity_Sports,0.305241,1403399296
+Asia,India,Medium_Intensity_Sports,0.068807,1403399296
+Asia,Indonesia,High_Intensity_Sports,0.151513,276361184
+Asia,Indonesia,Low_Intensity_Sports,2.668725,276361184
+Asia,Indonesia,Medium_Intensity_Sports,0.138391,276361184
+Asia,Iran,High_Intensity_Sports,0.265867,88903552
+Asia,Iran,Low_Intensity_Sports,20.526102,88903552
+Asia,Iran,Medium_Intensity_Sports,0.82542,88903552
+Asia,Iraq,High_Intensity_Sports,0.193589,43549440
+Asia,Iraq,Low_Intensity_Sports,1.285065,43549440
+Asia,Iraq,Medium_Intensity_Sports,0.206305,43549440
+Asia,Israel,High_Intensity_Sports,0.825911,8834456
+Asia,Israel,Low_Intensity_Sports,10.078829,8834456
+Asia,Israel,Medium_Intensity_Sports,0.710085,8834456
+Asia,Japan,High_Intensity_Sports,0.818681,124905872
+Asia,Japan,Low_Intensity_Sports,11.273344,124905872
+Asia,Japan,Medium_Intensity_Sports,4.707899,124905872
+Asia,Jordan,High_Intensity_Sports,0.064062,11163266
+Asia,Jordan,Low_Intensity_Sports,0.626925,11163266
+Asia,Jordan,Medium_Intensity_Sports,0.237648,11163266
+Asia,Kazakhstan,High_Intensity_Sports,0.582696,19870654
+Asia,Kazakhstan,Low_Intensity_Sports,5.681737,19870654
+Asia,Kazakhstan,Medium_Intensity_Sports,2.220752,19870654
+Asia,Kuwait,High_Intensity_Sports,0.278611,4351144
+Asia,Kuwait,Low_Intensity_Sports,1.932313,4351144
+Asia,Kuwait,Medium_Intensity_Sports,1.352918,4351144
+Asia,Kyrgyzstan,High_Intensity_Sports,1.51752,6841089
+Asia,Kyrgyzstan,Low_Intensity_Sports,11.219447,6841089
+Asia,Kyrgyzstan,Medium_Intensity_Sports,1.379293,6841089
+Asia,Laos,High_Intensity_Sports,0.111142,7482453
+Asia,Laos,Low_Intensity_Sports,0.502553,7482453
+Asia,Laos,Medium_Intensity_Sports,0.233535,7482453
+Asia,Lebanon,High_Intensity_Sports,0.164777,5704813
+Asia,Lebanon,Low_Intensity_Sports,0.632674,5704813
+Asia,Lebanon,Medium_Intensity_Sports,1.362258,5704813
+Asia,Malaysia,High_Intensity_Sports,0.598362,34356356
+Asia,Malaysia,Low_Intensity_Sports,5.688701,34356356
+Asia,Malaysia,Medium_Intensity_Sports,0.958412,34356356
+Asia,Maldives,High_Intensity_Sports,3.083786,371183
+Asia,Maldives,Low_Intensity_Sports,1.871828,371183
+Asia,Maldives,Medium_Intensity_Sports,0.98215,371183
+Asia,Mongolia,High_Intensity_Sports,0.205197,3362435
+Asia,Mongolia,Low_Intensity_Sports,4.62779,3362435
+Asia,Mongolia,Medium_Intensity_Sports,0.488571,3362435
+Asia,Myanmar,High_Intensity_Sports,0.107843,53365200
+Asia,Myanmar,Low_Intensity_Sports,0.69551,53365200
+Asia,Myanmar,Medium_Intensity_Sports,0.259114,53365200
+Asia,Nepal,High_Intensity_Sports,0.058662,29632904
+Asia,Nepal,Low_Intensity_Sports,0.724357,29632904
+Asia,Nepal,Medium_Intensity_Sports,0.173932,29632904
+Asia,North_Korea,High_Intensity_Sports,0.590804,26183094
+Asia,North_Korea,Low_Intensity_Sports,0.88201,26183094
+Asia,North_Korea,Medium_Intensity_Sports,0.128695,26183094
+Asia,Oman,High_Intensity_Sports,0.585609,4497535
+Asia,Oman,Low_Intensity_Sports,3.799776,4497535
+Asia,Oman,Medium_Intensity_Sports,3.125465,4497535
+Asia,Pakistan,High_Intensity_Sports,0.012941,235941120
+Asia,Pakistan,Low_Intensity_Sports,0.310121,235941120
+Asia,Pakistan,Medium_Intensity_Sports,0.078152,235941120
+Asia,Philippines,High_Intensity_Sports,0.117109,110869360
+Asia,Philippines,Low_Intensity_Sports,0.503772,110869360
+Asia,Philippines,Medium_Intensity_Sports,0.327047,110869360
+Asia,Qatar,High_Intensity_Sports,0.522011,2838042
+Asia,Qatar,Low_Intensity_Sports,5.268066,2838042
+Asia,Qatar,Medium_Intensity_Sports,9.156298,2838042
+Asia,Saudi Arabia,High_Intensity_Sports,0.395691,31438648
+Asia,Saudi Arabia,Low_Intensity_Sports,9.169375,31438648
+Asia,Saudi Arabia,Medium_Intensity_Sports,1.953173,31438648
+Asia,Singapore,High_Intensity_Sports,0.473258,5503695
+Asia,Singapore,Low_Intensity_Sports,5.344123,5503695
+Asia,Singapore,Medium_Intensity_Sports,1.044438,5503695
+Asia,South_Korea,High_Intensity_Sports,0.808025,51111264
+Asia,South_Korea,Low_Intensity_Sports,21.305647,51111264
+Asia,South_Korea,Medium_Intensity_Sports,1.471003,51111264
+Asia,Sri_Lanka,High_Intensity_Sports,0.044964,22607222
+Asia,Sri_Lanka,Low_Intensity_Sports,0.773671,22607222
+Asia,Sri_Lanka,Medium_Intensity_Sports,0.543206,22607222
+Asia,Syria,High_Intensity_Sports,0.081183,21664012
+Asia,Syria,Low_Intensity_Sports,0.674216,21664012
+Asia,Syria,Medium_Intensity_Sports,0.229967,21664012
+Asia,Tajikistan,High_Intensity_Sports,0.104073,10061750
+Asia,Tajikistan,Low_Intensity_Sports,1.025227,10061750
+Asia,Tajikistan,Medium_Intensity_Sports,0.30469,10061750
+Asia,Thailand,High_Intensity_Sports,0.136804,71670416
+Asia,Thailand,Low_Intensity_Sports,4.079343,71670416
+Asia,Thailand,Medium_Intensity_Sports,0.46407,71670416
+Asia,Turkmenistan,High_Intensity_Sports,0.247465,7160255
+Asia,Turkmenistan,Low_Intensity_Sports,2.388629,7160255
+Asia,Turkmenistan,Medium_Intensity_Sports,1.394895,7160255
+Asia,United Arab Emirates,High_Intensity_Sports,0.439985,9898612
+Asia,United Arab Emirates,Low_Intensity_Sports,6.614039,9898612
+Asia,United Arab Emirates,Medium_Intensity_Sports,6.079894,9898612
+Asia,Uzbekistan,High_Intensity_Sports,0.53634,34554380
+Asia,Uzbekistan,Low_Intensity_Sports,1.248169,34554380
+Asia,Uzbekistan,Medium_Intensity_Sports,0.370555,34554380
+Asia,Vietnam,High_Intensity_Sports,0.092532,99133904
+Asia,Vietnam,Low_Intensity_Sports,0.685158,99133904
+Asia,Vietnam,Medium_Intensity_Sports,0.156212,99133904
+Asia,Yemen,High_Intensity_Sports,0.028247,37586504
+Asia,Yemen,Low_Intensity_Sports,0.096041,37586504
+Asia,Yemen,Medium_Intensity_Sports,0.035906,37586504
+Central America,Bahamas,High_Intensity_Sports,1.597544,388432
+Central America,Bahamas,Low_Intensity_Sports,28.758963,388432
+Central America,Bahamas,Medium_Intensity_Sports,7.511553,388432
+Central America,Belize,High_Intensity_Sports,4.141656,389803
+Central America,Belize,Low_Intensity_Sports,21.905049,389803
+Central America,Belize,Medium_Intensity_Sports,4.945882,389803
+Central America,Costa_Rica,High_Intensity_Sports,4.103723,5056870
+Central America,Costa_Rica,Low_Intensity_Sports,6.430442,5056870
+Central America,Costa_Rica,Medium_Intensity_Sports,0.715399,5056870
+Central America,Cuba,High_Intensity_Sports,0.339632,11065796
+Central America,Cuba,Low_Intensity_Sports,3.335103,11065796
+Central America,Cuba,Medium_Intensity_Sports,1.777151,11065796
+Central America,Dominican Republic,High_Intensity_Sports,0.177318,11119148
+Central America,Dominican Republic,Low_Intensity_Sports,1.317523,11119148
+Central America,Dominican Republic,Medium_Intensity_Sports,1.626129,11119148
+Central America,El_Salvador,High_Intensity_Sports,0.993056,6252639
+Central America,El_Salvador,Low_Intensity_Sports,1.967058,6252639
+Central America,El_Salvador,Medium_Intensity_Sports,0.234185,6252639
+Central America,Guatemala,High_Intensity_Sports,0.369287,17702552
+Central America,Guatemala,Low_Intensity_Sports,0.949683,17702552
+Central America,Guatemala,Medium_Intensity_Sports,0.202231,17702552
+Central America,Haiti,High_Intensity_Sports,0.151217,11338924
+Central America,Haiti,Low_Intensity_Sports,0.413175,11338924
+Central America,Haiti,Medium_Intensity_Sports,0.014018,11338924
+Central America,Honduras,High_Intensity_Sports,0.743455,10345860
+Central America,Honduras,Low_Intensity_Sports,1.049517,10345860
+Central America,Honduras,Medium_Intensity_Sports,0.223951,10345860
+Central America,Jamaica,High_Intensity_Sports,0.422507,2817088
+Central America,Jamaica,Low_Intensity_Sports,2.149225,2817088
+Central America,Jamaica,Medium_Intensity_Sports,0.760638,2817088
+Central America,Nicaragua,High_Intensity_Sports,0.242462,6674377
+Central America,Nicaragua,Low_Intensity_Sports,6.887113,6674377
+Central America,Nicaragua,Medium_Intensity_Sports,0.693864,6674377
+Central America,Panama,High_Intensity_Sports,0.691495,4332081
+Central America,Panama,Low_Intensity_Sports,2.585938,4332081
+Central America,Panama,Medium_Intensity_Sports,1.239105,4332081
+Europe,Albania,High_Intensity_Sports,0.792519,2828374
+Europe,Albania,Low_Intensity_Sports,3.58442,2828374
+Europe,Albania,Medium_Intensity_Sports,0.979017,2828374
+Europe,Andorra,High_Intensity_Sports,1.639104,79116
+Europe,Andorra,Low_Intensity_Sports,8.678772,79116
+Europe,Andorra,Medium_Intensity_Sports,111.058722,79116
+Europe,Austria,High_Intensity_Sports,28.796501,8993251
+Europe,Austria,Low_Intensity_Sports,13.226635,8993251
+Europe,Austria,Medium_Intensity_Sports,167.725258,8993251
+Europe,Belarus,High_Intensity_Sports,1.763666,9201012
+Europe,Belarus,Low_Intensity_Sports,13.018775,9201012
+Europe,Belarus,Medium_Intensity_Sports,1.311233,9201012
+Europe,Belgium,High_Intensity_Sports,4.916318,11585005
+Europe,Belgium,Low_Intensity_Sports,19.987349,11585005
+Europe,Belgium,Medium_Intensity_Sports,5.855245,11585005
+Europe,Bosnia_Herzegovina,High_Intensity_Sports,2.265234,3214336
+Europe,Bosnia_Herzegovina,Low_Intensity_Sports,3.768159,3214336
+Europe,Bosnia_Herzegovina,Medium_Intensity_Sports,1.720178,3214336
+Europe,Bulgaria,High_Intensity_Sports,1.857732,6812813
+Europe,Bulgaria,Low_Intensity_Sports,16.006462,6812813
+Europe,Bulgaria,Medium_Intensity_Sports,7.722659,6812813
+Europe,Croatia,High_Intensity_Sports,4.558165,3884502
+Europe,Croatia,Low_Intensity_Sports,8.157315,3884502
+Europe,Croatia,Medium_Intensity_Sports,3.149638,3884502
+Europe,Cyprus,High_Intensity_Sports,3.352623,1296162
+Europe,Cyprus,Low_Intensity_Sports,7.498378,1296162
+Europe,Cyprus,Medium_Intensity_Sports,2.922615,1296162
+Europe,Czech_Republic,High_Intensity_Sports,5.422305,10518545
+Europe,Czech_Republic,Low_Intensity_Sports,24.424219,10518545
+Europe,Czech_Republic,Medium_Intensity_Sports,7.341717,10518545
+Europe,Denmark,High_Intensity_Sports,8.012403,5849729
+Europe,Denmark,Low_Intensity_Sports,39.977016,5849729
+Europe,Denmark,Medium_Intensity_Sports,14.394457,5849729
+Europe,Estonia,High_Intensity_Sports,3.599955,1330139
+Europe,Estonia,Low_Intensity_Sports,25.431407,1330139
+Europe,Estonia,Medium_Intensity_Sports,13.503679,1330139
+Europe,Faroe_Islands,High_Intensity_Sports,8.620335,45624
+Europe,Faroe_Islands,Low_Intensity_Sports,12.499053,45624
+Europe,Faroe_Islands,Medium_Intensity_Sports,2.713373,45624
+Europe,Finland,High_Intensity_Sports,7.242546,5482080
+Europe,Finland,Low_Intensity_Sports,42.13334,5482080
+Europe,Finland,Medium_Intensity_Sports,51.866259,5482080
+Europe,France,High_Intensity_Sports,6.646954,66098524
+Europe,France,Low_Intensity_Sports,15.138465,66098524
+Europe,France,Medium_Intensity_Sports,44.349245,66098524
+Europe,Georgia,High_Intensity_Sports,0.833729,3774200
+Europe,Georgia,Low_Intensity_Sports,9.612102,3774200
+Europe,Georgia,Medium_Intensity_Sports,8.91066,3774200
+Europe,Germany_Latest,High_Intensity_Sports,5.691617,83708840
+Europe,Germany_Latest,Low_Intensity_Sports,14.796585,83708840
+Europe,Germany_Latest,Medium_Intensity_Sports,10.193477,83708840
+Europe,Greece,High_Intensity_Sports,2.713717,10352117
+Europe,Greece,Low_Intensity_Sports,5.105901,10352117
+Europe,Greece,Medium_Intensity_Sports,2.718573,10352117
+Europe,Hungary,High_Intensity_Sports,3.215369,9685380
+Europe,Hungary,Low_Intensity_Sports,15.885417,9685380
+Europe,Hungary,Medium_Intensity_Sports,4.194678,9685380
+Europe,Iceland,High_Intensity_Sports,6.012643,365858
+Europe,Iceland,Low_Intensity_Sports,18.259474,365858
+Europe,Iceland,Medium_Intensity_Sports,12.551325,365858
+Europe,Ireland_And_Northern_Ireland,High_Intensity_Sports,18.521709,5038981
+Europe,Ireland_And_Northern_Ireland,Low_Intensity_Sports,27.044344,5038981
+Europe,Ireland_And_Northern_Ireland,Medium_Intensity_Sports,28.429643,5038981
+Europe,Isle_Of_Man,High_Intensity_Sports,5.421606,82583
+Europe,Isle_Of_Man,Low_Intensity_Sports,38.439406,82583
+Europe,Isle_Of_Man,Medium_Intensity_Sports,23.450406,82583
+Europe,Italy,High_Intensity_Sports,3.549925,59491532
+Europe,Italy,Low_Intensity_Sports,13.113017,59491532
+Europe,Italy,Medium_Intensity_Sports,27.993552,59491532
+Europe,Latvia,High_Intensity_Sports,2.480241,1875151
+Europe,Latvia,Low_Intensity_Sports,37.338296,1875151
+Europe,Latvia,Medium_Intensity_Sports,4.585867,1875151
+Europe,Liechtenstein,High_Intensity_Sports,8.68871,39136
+Europe,Liechtenstein,Low_Intensity_Sports,4.843021,39136
+Europe,Liechtenstein,Medium_Intensity_Sports,97.971062,39136
+Europe,Lithuania,High_Intensity_Sports,2.27464,2790666
+Europe,Lithuania,Low_Intensity_Sports,17.337932,2790666
+Europe,Lithuania,Medium_Intensity_Sports,1.967847,2790666
+Europe,Luxembourg,High_Intensity_Sports,3.882524,645112
+Europe,Luxembourg,Low_Intensity_Sports,13.029289,645112
+Europe,Luxembourg,Medium_Intensity_Sports,4.110285,645112
+Europe,Macedonia,High_Intensity_Sports,1.310254,1844374
+Europe,Macedonia,Low_Intensity_Sports,4.206865,1844374
+Europe,Macedonia,Medium_Intensity_Sports,1.943944,1844374
+Europe,Malta,High_Intensity_Sports,1.45021,515587
+Europe,Malta,Low_Intensity_Sports,7.840104,515587
+Europe,Malta,Medium_Intensity_Sports,1.356685,515587
+Europe,Moldova,High_Intensity_Sports,1.920522,2999164
+Europe,Moldova,Low_Intensity_Sports,25.255665,2999164
+Europe,Moldova,Medium_Intensity_Sports,1.740144,2999164
+Europe,Monaco,High_Intensity_Sports,1.562735,38474
+Europe,Monaco,Low_Intensity_Sports,5.312772,38474
+Europe,Monaco,Medium_Intensity_Sports,0.576065,38474
+Europe,Montenegro,High_Intensity_Sports,1.552971,589327
+Europe,Montenegro,Low_Intensity_Sports,3.645384,589327
+Europe,Montenegro,Medium_Intensity_Sports,16.311389,589327
+Europe,Netherlands,High_Intensity_Sports,5.954287,17711624
+Europe,Netherlands,Low_Intensity_Sports,25.507302,17711624
+Europe,Netherlands,Medium_Intensity_Sports,5.105659,17711624
+Europe,Norway,High_Intensity_Sports,9.217356,5222734
+Europe,Norway,Low_Intensity_Sports,12.400403,5222734
+Europe,Norway,Medium_Intensity_Sports,23.589521,5222734
+Europe,Poland,High_Intensity_Sports,2.985548,37951376
+Europe,Poland,Low_Intensity_Sports,14.040689,37951376
+Europe,Poland,Medium_Intensity_Sports,3.164105,37951376
+Europe,Portugal,High_Intensity_Sports,3.133987,10243121
+Europe,Portugal,Low_Intensity_Sports,11.26891,10243121
+Europe,Portugal,Medium_Intensity_Sports,3.349974,10243121
+Europe,Romania,High_Intensity_Sports,1.492307,19159416
+Europe,Romania,Low_Intensity_Sports,5.733749,19159416
+Europe,Romania,Medium_Intensity_Sports,2.395332,19159416
+Europe,Russia,High_Intensity_Sports,1.229553,145193856
+Europe,Russia,Low_Intensity_Sports,8.93036,145193856
+Europe,Russia,Medium_Intensity_Sports,1.899915,145193856
+Europe,Serbia,High_Intensity_Sports,2.200048,6794039
+Europe,Serbia,Low_Intensity_Sports,5.881804,6794039
+Europe,Serbia,Medium_Intensity_Sports,5.043586,6794039
+Europe,Slovakia,High_Intensity_Sports,7.92628,5429852
+Europe,Slovakia,Low_Intensity_Sports,13.5674,5429852
+Europe,Slovakia,Medium_Intensity_Sports,10.514836,5429852
+Europe,Slovenia,High_Intensity_Sports,7.308282,2111089
+Europe,Slovenia,Low_Intensity_Sports,5.918436,2111089
+Europe,Slovenia,Medium_Intensity_Sports,22.635401,2111089
+Europe,Spain,High_Intensity_Sports,3.507304,47419000
+Europe,Spain,Low_Intensity_Sports,12.259177,47419000
+Europe,Spain,Medium_Intensity_Sports,5.988011,47419000
+Europe,Sweden,High_Intensity_Sports,6.416366,10288990
+Europe,Sweden,Low_Intensity_Sports,17.966992,10288990
+Europe,Sweden,Medium_Intensity_Sports,35.171059,10288990
+Europe,Switzerland,High_Intensity_Sports,7.518214,8741311
+Europe,Switzerland,Low_Intensity_Sports,7.807496,8741311
+Europe,Switzerland,Medium_Intensity_Sports,187.774837,8741311
+Europe,Turkey,High_Intensity_Sports,0.758172,86663736
+Europe,Turkey,Low_Intensity_Sports,3.29198,86663736
+Europe,Turkey,Medium_Intensity_Sports,1.127367,86663736
+Europe,Ukraine,High_Intensity_Sports,1.254912,44024720
+Europe,Ukraine,Low_Intensity_Sports,17.231012,44024720
+Europe,Ukraine,Medium_Intensity_Sports,1.209729,44024720
+Europe,United_Kingdom,High_Intensity_Sports,3.69622,67749336
+Europe,United_Kingdom,Low_Intensity_Sports,36.676428,67749336
+Europe,United_Kingdom,Medium_Intensity_Sports,6.572294,67749336
+North America,Canada,High_Intensity_Sports,4.010662,38482196
+North America,Canada,Low_Intensity_Sports,92.592229,38482196
+North America,Canada,Medium_Intensity_Sports,40.493502,38482196
+North America,Mexico,High_Intensity_Sports,0.761084,127954048
+North America,Mexico,Low_Intensity_Sports,3.936072,127954048
+North America,Mexico,Medium_Intensity_Sports,0.91803,127954048
+North America,Us,High_Intensity_Sports,2.813541,339494464
+North America,Us,Low_Intensity_Sports,84.297521,339494464
+North America,Us,Medium_Intensity_Sports,12.028687,339494464
+Oceania,Australia,High_Intensity_Sports,5.725674,25945410
+Oceania,Australia,Low_Intensity_Sports,77.642413,25945410
+Oceania,Australia,Medium_Intensity_Sports,19.533584,25945410
+Oceania,Cook_Islands,High_Intensity_Sports,10.321305,10800
+Oceania,Cook_Islands,Low_Intensity_Sports,14.09467,10800
+Oceania,Cook_Islands,Medium_Intensity_Sports,8.311742,10800
+Oceania,Fiji,High_Intensity_Sports,0.405534,887375
+Oceania,Fiji,Low_Intensity_Sports,1.449316,887375
+Oceania,Fiji,Medium_Intensity_Sports,0.427374,887375
+Oceania,Marshall_Islands,High_Intensity_Sports,2.802894,17479
+Oceania,Marshall_Islands,Low_Intensity_Sports,22.740944,17479
+Oceania,Marshall_Islands,Medium_Intensity_Sports,16.140281,17479
+Oceania,Micronesia,High_Intensity_Sports,0.392222,70628
+Oceania,Micronesia,Low_Intensity_Sports,0.438613,70628
+Oceania,Micronesia,Medium_Intensity_Sports,1.27847,70628
+Oceania,Nauru,High_Intensity_Sports,4.690537,7838
+Oceania,Nauru,Low_Intensity_Sports,25.35767,7838
+Oceania,Nauru,Medium_Intensity_Sports,0.461676,7838
+Oceania,New_Caledonia,High_Intensity_Sports,4.828694,253592
+Oceania,New_Caledonia,Low_Intensity_Sports,59.468298,253592
+Oceania,New_Caledonia,Medium_Intensity_Sports,11.298671,253592
+Oceania,New_Zealand,High_Intensity_Sports,11.248253,5089898
+Oceania,New_Zealand,Low_Intensity_Sports,88.224264,5089898
+Oceania,New_Zealand,Medium_Intensity_Sports,16.467744,5089898
+Oceania,Niue,High_Intensity_Sports,0.241771,1823
+Oceania,Niue,Low_Intensity_Sports,85.920465,1823
+Oceania,Niue,Medium_Intensity_Sports,0.005865,1823
+Oceania,Palau,High_Intensity_Sports,0.056829,15779
+Oceania,Palau,Low_Intensity_Sports,3.755175,15779
+Oceania,Palau,Medium_Intensity_Sports,2.531679,15779
+Oceania,Papua_New_Guinea,High_Intensity_Sports,0.234067,9900235
+Oceania,Papua_New_Guinea,Low_Intensity_Sports,2.079046,9900235
+Oceania,Papua_New_Guinea,Medium_Intensity_Sports,0.088139,9900235
+Oceania,Samoa,High_Intensity_Sports,1.682809,205520
+Oceania,Samoa,Low_Intensity_Sports,8.506627,205520
+Oceania,Samoa,Medium_Intensity_Sports,3.746001,205520
+Oceania,Solomon_Islands,High_Intensity_Sports,0.13404,720418
+Oceania,Solomon_Islands,Low_Intensity_Sports,0.355706,720418
+Oceania,Solomon_Islands,Medium_Intensity_Sports,0.088237,720418
+Oceania,Tonga,High_Intensity_Sports,2.62067,99042
+Oceania,Tonga,Low_Intensity_Sports,7.084827,99042
+Oceania,Tonga,Medium_Intensity_Sports,0.487048,99042
+Oceania,Vanuatu,High_Intensity_Sports,0.95867,292854
+Oceania,Vanuatu,Low_Intensity_Sports,12.168915,292854
+Oceania,Vanuatu,Medium_Intensity_Sports,1.613174,292854
+South America,Argentina,High_Intensity_Sports,2.852842,45335068
+South America,Argentina,Low_Intensity_Sports,10.314351,45335068
+South America,Argentina,Medium_Intensity_Sports,5.727923,45335068
+South America,Bolivia,High_Intensity_Sports,3.002914,11960764
+South America,Bolivia,Low_Intensity_Sports,8.654728,11960764
+South America,Bolivia,Medium_Intensity_Sports,1.122728,11960764
+South America,Brazil,High_Intensity_Sports,1.164818,209636448
+South America,Brazil,Low_Intensity_Sports,6.196021,209636448
+South America,Brazil,Medium_Intensity_Sports,0.785455,209636448
+South America,Chile,High_Intensity_Sports,2.215175,19449230
+South America,Chile,Low_Intensity_Sports,5.822465,19449230
+South America,Chile,Medium_Intensity_Sports,3.157794,19449230
+South America,Colombia,High_Intensity_Sports,0.63154,51391368
+South America,Colombia,Low_Intensity_Sports,3.247959,51391368
+South America,Colombia,Medium_Intensity_Sports,0.378303,51391368
+South America,Ecuador,High_Intensity_Sports,0.901929,17708236
+South America,Ecuador,Low_Intensity_Sports,3.892612,17708236
+South America,Ecuador,Medium_Intensity_Sports,0.642925,17708236
+South America,Guyana,High_Intensity_Sports,1.545575,802216
+South America,Guyana,Low_Intensity_Sports,3.858816,802216
+South America,Guyana,Medium_Intensity_Sports,2.562865,802216
+South America,Paraguay,High_Intensity_Sports,1.212908,6713549
+South America,Paraguay,Low_Intensity_Sports,6.946585,6713549
+South America,Paraguay,Medium_Intensity_Sports,1.833228,6713549
+South America,Peru,High_Intensity_Sports,1.174131,33244190
+South America,Peru,Low_Intensity_Sports,2.615646,33244190
+South America,Peru,Medium_Intensity_Sports,0.58479,33244190
+South America,Suriname,High_Intensity_Sports,1.440555,618154
+South America,Suriname,Low_Intensity_Sports,2.072505,618154
+South America,Suriname,Medium_Intensity_Sports,1.003892,618154
+South America,Uruguay,High_Intensity_Sports,2.354901,3379682
+South America,Uruguay,Low_Intensity_Sports,10.702921,3379682
+South America,Uruguay,Medium_Intensity_Sports,2.325014,3379682
+South America,Venezuela,High_Intensity_Sports,0.291824,28113514
+South America,Venezuela,Low_Intensity_Sports,3.097246,28113514
+South America,Venezuela,Medium_Intensity_Sports,1.289497,28113514

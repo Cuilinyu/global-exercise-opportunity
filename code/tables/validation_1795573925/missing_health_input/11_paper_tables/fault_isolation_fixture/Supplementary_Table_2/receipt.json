@@ -1,0 +1,28 @@
+{
+  "status": "SUCCESS",
+  "version": "fault_isolation_fixture",
+  "source_files": [
+    "07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/cphi/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/cphi/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/cphi/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/cphi/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/inactivity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/inactivity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/inactivity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/inactivity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/life/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/life/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/life/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/life/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/obesity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/obesity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/obesity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "08_health_associations/obesity/model_3_R05km/updated_R05km_significant_trend_intervals.csv"
+  ],
+  "cells": 28,
+  "payload_sha256": "5f8225b8bbe352138c371e48626a246e483eb7f6184066f6cf61dc60c6f6bbde"
+}

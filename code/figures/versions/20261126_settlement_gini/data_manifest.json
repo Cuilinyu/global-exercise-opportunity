@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "path": "D:\\科研小组\\Codex工作区\\2026-11-25_阶段性论文表格生成\\source_snapshot\\02_accessibility\\settlement_accessibility_all_levels_R05km.csv",
+      "sha256": "e679a4849835833c0fde7d2f21c8501309b140ba0e7b29870257907db1a02045"
+    },
+    {
+      "path": "D:\\科研小组\\Codex工作区\\2026-11-25_阶段性论文表格生成\\source_snapshot\\04_Gini\\national_composite_gini_R05km.csv",
+      "sha256": "05fda34f9d366d7fad18ecdab10247fab28322034bc801d6f6e14510b47c6b3f"
+    }
+  ],
+  "settlement_points": 63,
+  "Gini_countries": 186,
+  "Gini_intensity_points": 558,
+  "composite_source": "saved national_composite_gini_R05km.csv; no old weights",
+  "scope": "settlement means use saved population weights; national Gini boxplots give each country one observation; Global pools all 186 countries",
+  "original_scripts_updated": [
+    "outputs/legacy_models\\SEOA_boxscatter - 副本.py",
+    "D:\\科研小组\\代码\\画图\\gini_picture - 副本.py"
+  ],
+  "settlement_transformation": "saved log1p_winsorized population-weighted means; original scope confirmed in 04_spatial_statistics/urban_suburban_rural_accessibility_tables1.py; no log of aggregate mean"
+}

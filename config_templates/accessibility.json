@@ -1,0 +1,1 @@
+{"base":"inputs/raw","output":"outputs/SEOA_radius_sensitivity_v1","workers":2,"soft_gib":24,"budget_gib":32,"reserve_gib":128,"worker_gib":12,"batch":1000,"max_neighbors":1000000}

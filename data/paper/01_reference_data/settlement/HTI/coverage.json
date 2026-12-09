@@ -1,0 +1,19 @@
+{
+  "country_id": "HTI",
+  "n_cells": 30953,
+  "classified_cells": 30760,
+  "missing_cells": 193,
+  "population": 11338923.631866237,
+  "classified_population": 11275419.883816913,
+  "missing_population": 63503.748049324284,
+  "classification_coverage": 0.9943994906297051,
+  "n_units": 41,
+  "overlapping_units_conflicting_zones": 0,
+  "overlap_rule": "first lexicographic city, matching original merge(first)",
+  "unknown_code": 0,
+  "rural_code": 1,
+  "suburban_code": 2,
+  "urban_code": 3,
+  "reclassification": "only missing labels, original LongNTL2022 bilinear .009deg city grids and original MultiOtsu recipe; existing valid labels must reproduce exactly before filling",
+  "population_resampled": false
+}

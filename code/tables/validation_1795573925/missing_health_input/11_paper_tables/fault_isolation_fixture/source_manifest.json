@@ -1,0 +1,224 @@
+{
+  "05_population_quartiles/global_CSEOA_thresholds_R05km.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/05_population_quartiles/global_CSEOA_thresholds_R05km.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/05_population_quartiles/global_CSEOA_thresholds_R05km.json",
+    "sha256": "e59ed4d17a711cfc384a9532acab03cd4d52a8ff746a12bc26159e0143e87a8a",
+    "bytes": 459
+  },
+  "03_SDI/SDI_population_interval_definition.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/03_SDI/SDI_population_interval_definition.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/03_SDI/SDI_population_interval_definition.json",
+    "sha256": "ee5360edeebd644c41bf6ed4d4b0b309b74a5a7b22d46ce89f6184c022ced5be",
+    "bytes": 279
+  },
+  "01_reference_data/CSEOA_parameters_R05km.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/01_reference_data/CSEOA_parameters_R05km.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/01_reference_data/CSEOA_parameters_R05km.json",
+    "sha256": "ca7cb475ee07bc9a14ffd956149c067045bd4976b8fe43731242ec613e1658a1",
+    "bytes": 1574
+  },
+  "03_SDI/CSDI_parameters_R05km.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/03_SDI/CSDI_parameters_R05km.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/03_SDI/CSDI_parameters_R05km.json",
+    "sha256": "f50dfad343b8cfab1e7ec2bd681002a28c8b010b6bd49f7f7ffad16542686d8d",
+    "bytes": 1595
+  },
+  "03_SDI/country_settlement_SDI_references_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/03_SDI/country_settlement_SDI_references_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/03_SDI/country_settlement_SDI_references_R05km.csv",
+    "sha256": "43900111f5080671178ea005adb9a4250b74c19c5a2e18a57fa132ae3c11da29",
+    "bytes": 316716
+  },
+  "02_accessibility/settlement_accessibility_all_levels_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/02_accessibility/settlement_accessibility_all_levels_R05km.csv",
+    "sha256": "e679a4849835833c0fde7d2f21c8501309b140ba0e7b29870257907db1a02045",
+    "bytes": 1618444
+  },
+  "05_population_quartiles/all_levels_population_quantile_groups_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/05_population_quartiles/all_levels_population_quantile_groups_R05km.csv",
+    "sha256": "72fcf3e0c4dd4ab474f98beaa07f05cee7045811366a789d5af4b62cf99e22d1",
+    "bytes": 73922
+  },
+  "04_Gini/gini_group_summary_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/04_Gini/gini_group_summary_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/04_Gini/gini_group_summary_R05km.csv",
+    "sha256": "b8b92e4058a269134a17f49803b2226072624508abf7cf72d9b8f27a0041d519",
+    "bytes": 4371
+  },
+  "03_SDI/SDI_all_levels_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/03_SDI/SDI_all_levels_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/03_SDI/SDI_all_levels_R05km.csv",
+    "sha256": "0d046a17565c0afee0fde061cf0cbd3edb78c79a03855bfda764898dbbbe9731",
+    "bytes": 1160488
+  },
+  "audit/settlement_missing_population_summary.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/audit/settlement_missing_population_summary.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/audit/settlement_missing_population_summary.json",
+    "sha256": "cde985ac57a5dfb296557f1972d5b624401e467efb8d0e17116a2d534f7bee32",
+    "bytes": 21132
+  },
+  "01_reference_data/settlement_coverage_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/01_reference_data/settlement_coverage_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/01_reference_data/settlement_coverage_R05km.csv",
+    "sha256": "8317833638510fdcdb077955c0b78e1b88a70cff08a2ae684447fbb679519a56",
+    "bytes": 62717
+  },
+  "01_reference_data/global_north_south_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/01_reference_data/global_north_south_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/01_reference_data/global_north_south_R05km.csv",
+    "sha256": "66c208254b85425a750816dfb67793fe06b79e09bfe68a8d1bcb03f870a78753",
+    "bytes": 29736
+  },
+  "06_country_configuration/representative_country_candidates_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/06_country_configuration/representative_country_candidates_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/06_country_configuration/representative_country_candidates_R05km.csv",
+    "sha256": "a743d4e9f113c298b6daa646a02e8299d67d525a910f14b3aec4bc21033d53c2",
+    "bytes": 5899
+  },
+  "06_country_configuration/classification_parameters_R05km.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/06_country_configuration/classification_parameters_R05km.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/06_country_configuration/classification_parameters_R05km.json",
+    "sha256": "d559959b80caf5f103721c13250eff3221ab600a5ce5d10182e959012823b2b6",
+    "bytes": 677
+  },
+  "06_country_configuration/all_27_combinations_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/06_country_configuration/all_27_combinations_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/06_country_configuration/all_27_combinations_R05km.csv",
+    "sha256": "0f34e1154314f9f79ed94e771d777df31677c8eb61444f01dab0e9ad31b5d712",
+    "bytes": 250
+  },
+  "06_country_configuration/representative_coverage_review.json": {
+    "source": "code/tables/validation_1795573925/missing_health_input/06_country_configuration/representative_coverage_review.json",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/06_country_configuration/representative_coverage_review.json",
+    "sha256": "70df58b6ee49ce9bc708eb0d6fd3e5f029ccd8efb1ece865b09df60e031f93f0",
+    "bytes": 160
+  },
+  "07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/07_development_associations/development/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "1dab21ff273d7b8fe3b3966264873951a3add347e4f2061badb1550e63c4eed5",
+    "bytes": 445
+  },
+  "08_health_associations/cphi/model_0_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/cphi/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/cphi/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "b3e936ff93994f17a800452ae248874bd09457079f7c9047003a105b319752bf",
+    "bytes": 247
+  },
+  "08_health_associations/inactivity/model_0_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/inactivity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/inactivity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "370aa99ac168c4c1b4de870368faa905e2da925bcc59b698f8327d9372feea7c",
+    "bytes": 278
+  },
+  "08_health_associations/life/model_0_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/life/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/life/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "5e68528afa4049c1fb6dc366cdf7003e57b960b70165461ae18b2b54079d8ed6",
+    "bytes": 401
+  },
+  "08_health_associations/obesity/model_0_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/obesity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/obesity/model_0_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "b1a411143660436ed8192edfdac6a35843c6c72c32316cd918d83baf9ceb77df",
+    "bytes": 394
+  },
+  "07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/07_development_associations/development/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "f1bd1dc00f69bddcd32ba186b84cc9a77a29ff0c7cab67bcd5f9a0a5f5a9099d",
+    "bytes": 482
+  },
+  "08_health_associations/cphi/model_1_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/cphi/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/cphi/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "5d1d0db89c59dbd25d77535690d1582a4db9a509c65ae0568b46088c48b03119",
+    "bytes": 259
+  },
+  "08_health_associations/inactivity/model_1_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/inactivity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/inactivity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "ae24afc0b5db3d3ef4bb7a50983ac8a3df31653ce2875b1c5f4554eabed77239",
+    "bytes": 291
+  },
+  "08_health_associations/life/model_1_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/life/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/life/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "e60fc40b42486aafed79325b99ea8b8630b58362b92c3a6b8db31eef14aba488",
+    "bytes": 268
+  },
+  "08_health_associations/obesity/model_1_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/obesity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/obesity/model_1_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "1147df8b90aee56d2aebf03b917d3ddcbb1e44465b31249013ccbff36c89dfc9",
+    "bytes": 415
+  },
+  "07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/07_development_associations/development/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "24b64b247749850f83b1aa7f1a56f76afcc07407712df9b5360782790ded0e27",
+    "bytes": 492
+  },
+  "08_health_associations/cphi/model_2_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/cphi/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/cphi/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "03c2155969cc1c383a56b76f11096ef2306e903168eb4bdd5e40593a0f1d5aeb",
+    "bytes": 262
+  },
+  "08_health_associations/inactivity/model_2_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/inactivity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/inactivity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "990f8e14249b99c00794045e0bf4f167488302a6de98d024b347fec35595b788",
+    "bytes": 289
+  },
+  "08_health_associations/life/model_2_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/life/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/life/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "1c3f00128b28dee15b8db452082dc769b4cc6d8ce839ffb5e0a6f9a144c90084",
+    "bytes": 425
+  },
+  "08_health_associations/obesity/model_2_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/obesity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/obesity/model_2_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "b53156b72e9a51ec511534be4662dec8863fb8beb1139fa5426d00e8ef4696dd",
+    "bytes": 419
+  },
+  "07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/07_development_associations/development/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "ca18c846cc924ab4272554b5b0a71d2012e64eaaf1bad2f4e1c0208ae3dbdd9f",
+    "bytes": 480
+  },
+  "08_health_associations/cphi/model_3_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/cphi/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/cphi/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "8221a665a168c292577d669d62d6e0365d143b8f6941a28b9eee38e38cdb6c0e",
+    "bytes": 389
+  },
+  "08_health_associations/inactivity/model_3_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/inactivity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/inactivity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "25cd0194c43f40533e6dfc42512834a4b27928f563740c1c9ee351d221633c46",
+    "bytes": 287
+  },
+  "08_health_associations/life/model_3_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/life/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/life/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "e2aa600d2461ae58f00437bad9c852f6d9e86b857475f779ec688126282be63c",
+    "bytes": 419
+  },
+  "08_health_associations/obesity/model_3_R05km/updated_R05km_significant_trend_intervals.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/08_health_associations/obesity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/08_health_associations/obesity/model_3_R05km/updated_R05km_significant_trend_intervals.csv",
+    "sha256": "89291e95762c36e1eb11b7335cb018084acb5700615b4280e964d9264256c6ca",
+    "bytes": 269
+  },
+  "07_development_associations/development_GAM_statistics_R05km.csv": {
+    "source": "code/tables/validation_1795573925/missing_health_input/07_development_associations/development_GAM_statistics_R05km.csv",
+    "snapshot": "code/tables/validation_1795573925/missing_health_input/11_paper_tables/fault_isolation_fixture/inputs/07_development_associations/development_GAM_statistics_R05km.csv",
+    "sha256": "cd77662069cb696399f553efb99a0dacf6baf09caace16a3f4c3c9981f3eeaca",
+    "bytes": 3774
+  }
+}

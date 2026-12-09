@@ -1,0 +1,261 @@
+{
+  "authority": {
+    "main_pdf": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0sport_opportunity_submission_NC_word_synced_v2.pdf",
+    "supplementary_pdf": "D:\\科研小组\\论文初稿英语\\NHB_论文\\NHB-2.0sport_opportunity_submission_NC_supplementary_word_synced_v3.pdf",
+    "countries": 186,
+    "new_radius_m": 5000,
+    "npy_row_index": 2,
+    "stage": "collection_only_no_recomputation"
+  },
+  "CSEOA": {
+    "transform": "ln(1+raw nonnegative H/M/L SEOA)",
+    "winsor_quantiles": [
+      0.001,
+      0.999
+    ],
+    "reference": "global common valid HML and positive population; implementation sample discrepancy M02",
+    "standardization": "population weighted mean and std",
+    "PCA": "population weighted covariance, eigenvectors, orient PC1; weights abs(loadings)/sum(abs(loadings))",
+    "old_HML_weights": [
+      0.337002,
+      0.3336,
+      0.329398
+    ],
+    "old_weights_fixed_for_new_data": false,
+    "national": "population-weighted mean of gridded composite; no national PCA or extra log",
+    "implementation_versions": {
+      "weight_confirm": "common valid samples, random max2million seed42",
+      "intensity_xuanran_tif_sum": "independent downsampled clipping SAMPLE_SIZE1500; hardcoded old weights; recomputes population mean/std"
+    },
+    "blocked_until": "single frozen reference/clip/mean/std/weight parameter artifact agreed"
+  },
+  "Table1_population_bins": {
+    "source": "continent_country_population_accessibility_tables.py/global_population_thresholds",
+    "quantile_weight": "valid population, histogram algorithm; do not substitute area quantiles",
+    "bottom50": "sum bottom10,10_25,25_50 population bins",
+    "top25": "75_90+top10 bins",
+    "ties": "preserve original classify boundary ownership; not forced exact50/25 percent",
+    "denominator": "indicator-valid population"
+  },
+  "Gini": {
+    "country": "corrected 5km HML Gini from city interiors with multiplicity",
+    "composite": "new CSEOA weights dot national HML Gini; all3 required",
+    "continent_global": "equal country mean; not pooled population Gini or Gini(CSEOA)",
+    "Turkey": "Europe",
+    "Central America": "North America",
+    "legacy_wrong_weights": "SDI weights in earlier gini_picture/regional_gini; reject for current Table1"
+  },
+  "SDI": {
+    "groups": [
+      "country",
+      "settlement",
+      "intensity"
+    ],
+    "reference_values": "positive valid accessibility in country-settlement unit tiles",
+    "cap": "max(unweighted P95(values),0.01)",
+    "reference": "arithmetic mean of clip(values,0,cap)",
+    "single_SDI": "clip(nonnegative accessibility,0,cap)/reference",
+    "zero": "keep valid0 for SDI output",
+    "unit_overlap_reference": "old unit samples accumulate before mosaic; duplicates may enter reference",
+    "access_mosaic": "max",
+    "zone_mosaic": "first",
+    "PCA_reference": "common strictly positive SDI, valid positive population; ln, .001/.999 winsor, population standardization",
+    "zero_floor_at_composition": 0.0001,
+    "old_HML_weights": [
+      0.338806,
+      0.334024,
+      0.32717
+    ],
+    "old_PC1_explained": 0.5834,
+    "composition": "exp(sum(w_k * ln(max(SDI_k,epsilon)) / std_k)); anchor1 at SDI_H=M=L=1",
+    "intervals": [
+      "SDI<0.50",
+      "0.50<=SDI<1.00",
+      "1.00<=SDI<=1.20",
+      "SDI>1.20"
+    ],
+    "statistics_denominator": "common indicator-valid positive population; preserve statistics script scoped seen dedup",
+    "legacy_map_class_bins_not_population_intervals": [
+      0.25,
+      0.5,
+      0.8,
+      1.2,
+      2.0
+    ]
+  },
+  "UrbanRural": {
+    "light": "2022 LongNTL",
+    "resampling": "bilinear to each city/administrative processing grid",
+    "valid_light_bounds": [
+      0.1,
+      500
+    ],
+    "transform": "log1p",
+    "method": "three-class multi-Otsu",
+    "threshold_inverse": "expm1",
+    "min_valid_pixels": 100,
+    "too_few": "all rural",
+    "fallback": "raw-light P33 and P67 on ValueError",
+    "codes": {
+      "1": "Rural",
+      "2": "Suburban",
+      "3": "Urban"
+    },
+    "reuse": "six old mask samples have different affine transform than new NPY population grid; no direct index reuse"
+  },
+  "Table2": {
+    "GDP_year": 2022,
+    "threshold_USD": 13845,
+    "N_rule": ">= threshold",
+    "S_rule": "< threshold",
+    "old_counts": {
+      "N": 62,
+      "S": 124
+    },
+    "UNSD_supplement_USD": {
+      "Eritrea": 699,
+      "South_Sudan": 395,
+      "Yemen": 168,
+      "Cuba": 13302,
+      "Cook_Islands": 19654
+    },
+    "Niue": "NZD22323 * USD0.6361/NZD; fiscal-year/calendar-year mismatch retained in provenance",
+    "North_Korea": "S by authorized judgement; not fabricated observed GDP",
+    "HML_scale": "grid log1p then global sampled .001/.999 clipping, weighted by corresponding valid settlement population",
+    "CSEOA_scale": "raw composite index",
+    "forbidden_alternatives": [
+      "raw m2/person mean",
+      "ln(1+national_mean) GAM input",
+      "normalized Fig2 plotting values",
+      "equal-country means"
+    ]
+  },
+  "CountryTypes": {
+    "provenance_check": "legacy source186 countries, all3 labels186/186 exact match",
+    "transform": "ln(raw positive country mean); NOT log1p",
+    "normalization": "separate minmax per intensity",
+    "cutoffs": {
+      "L": "z<.25",
+      "M": ".25<=z<.75",
+      "H": "z>=.75"
+    },
+    "source_order": "L-M-H",
+    "paper_order": "H-M-L",
+    "theoretical": 27,
+    "old_observed": 16,
+    "force_new_count": false,
+    "representatives": "select_country_examples.py hardcodes 24 purposively selected countries; checks uniqueness and coverage of all observed labels; no proportional sampling; author review required after new labels",
+    "highest": "legacy unscaled HML argmax reproduces11H21M154L; found inset script hardcodes these, ties rule not documented"
+  },
+  "GAM": {
+    "development": "s(ln GDP)+s(urbanization)+s(ln(1+vehicle)); exposures as specified in source",
+    "health_HML": "ln(1+raw national SEOA)",
+    "health_CSEOA": "national population weighted grid CSEOA unchanged",
+    "Development_PC1": "standardize lnGDP,urbanization,ln(1+vehicle); PCA among accessibility-covered complete development cases BEFORE outcome complete-case filtering and CV; not refitted in folds",
+    "no_statistical_imputation": true,
+    "year_selection": "preserve per-source loaders; some WDI/vehicle use nearest available year<=target, not statistical imputation",
+    "main_model": {
+      "inactivity": "s(exposure)+s(DevelopmentPC1)+continent linear dummy FE",
+      "obesity": "ln(obesity)~s(exposure)+s(DevelopmentPC1)",
+      "life": "life~s(exposure)+s(DevelopmentPC1)",
+      "CPHI": "CPHI_distance~s(exposure)+s(DevelopmentPC1)"
+    },
+    "n_splines": 8,
+    "obesity_small_sample_rule": "6 if n<50",
+    "spline_order": {
+      "value": 3,
+      "source": "implicit pygam.s default, observed on server0.12.0; not explicitly set in scripts"
+    },
+    "lambda": {
+      "development": 5.0,
+      "inactivity": 5.0,
+      "obesity": 5.0,
+      "life": 5.0,
+      "CPHI": 0.6
+    },
+    "other_main_max_iter": 300,
+    "CV": {
+      "folds": 5,
+      "shuffle": true,
+      "seed": 42,
+      "metric": "pooled out-of-fold coefficient of determination; keep in-sample R2 separate"
+    },
+    "years": {
+      "CPHI_components": 2021,
+      "inactivity": 2021,
+      "life_target": 2022,
+      "obesity_target": 2022,
+      "socio_target": 2022
+    },
+    "old_primary_N": {
+      "inactivity": 156,
+      "obesity": 164,
+      "life": 166,
+      "CPHI": 163
+    },
+    "force_new_N": false
+  },
+  "TrendIntervals": {
+    "bootstrap_country_resamples": 300,
+    "seed": 20260927,
+    "prediction_grid_points": 301,
+    "grid_domain": "observed min..max, interpret only predictorP5..P95",
+    "derivative": "np.gradient(display-scale partial curve, model-scale x_grid)",
+    "CI": "pointwise2.5th/97.5th bootstrap derivative percentiles",
+    "min_consecutive_grid_points": 6,
+    "increase": "lowerCI>0",
+    "decrease": "upperCI<0",
+    "merge": "consecutive same-sign only, no bridging nonsignificant gaps",
+    "inverse_x": {
+      "lnGDP": "exp",
+      "ln1pVehicle": "expm1",
+      "ln1pHML": "expm1",
+      "CSEOA": "identity"
+    },
+    "inactivity_source": "same continent-FE model for N,R2,CVR2,EDF,P and intervals",
+    "bootstrap_failed_refits": "source skips failed fits, reports number successful; do not silently label unsuccessful count as300"
+  },
+  "CPHI": {
+    "year": 2021,
+    "components": [
+      "life expectancy",
+      "physical inactivity",
+      "obesity"
+    ],
+    "robust_bounds": [
+      0.025,
+      0.975
+    ],
+    "direction": [
+      "positive",
+      "reverse",
+      "reverse"
+    ],
+    "formula": "1-sqrt(mean((1-normalized_health_component)^2)); source also exports100*score",
+    "reference_country_set": "192 complete health cases in saved construction; do not restrict normalization to186 or new outcome samples",
+    "historical_evidence": "192 countries reconstructed, maxdifference<=7.11e-15 on0..100 scale"
+  },
+  "resources": {
+    "GPU": false,
+    "default_analysis_workers": 1,
+    "library_threads": 1,
+    "project_memory_gib": 32,
+    "reserve_system_gib": 128,
+    "resource_adaptation_needed": "weight_confirm REPROJECT_THREADS4 and urbanrural import-time cache settings must be capped without formula changes"
+  },
+  "environment_observed": {
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "rasterio": "1.4.4",
+    "geopandas": "1.1.3",
+    "shapely": "2.1.2",
+    "pygam": "0.12.0",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3",
+    "scikit-image": "0.26.0",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.10.8",
+    "psutil": "7.2.2"
+  },
+  "execution": "No new2SFCA, CSEOA, SDI, GAM, tables, figures or manuscript edits executed"
+}

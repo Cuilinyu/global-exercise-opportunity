@@ -1,0 +1,34 @@
+{
+  "script": "inputs/archive/reference_data/数据/数据来源\\composite health index.py",
+  "recomputed_countries": 192,
+  "saved_countries": 192,
+  "same_country_set": true,
+  "max_absolute_difference": {
+    "Life_expectancy": 0.0,
+    "Inactivity": 0.0,
+    "Obesity": 0.0,
+    "H_LE": 1.1102230246251565e-16,
+    "H_Inactivity": 1.1102230246251565e-16,
+    "H_Obesity": 1.1102230246251565e-16,
+    "CHI_arithmetic": 5.551115123125783e-17,
+    "CHI_geometric": 9.71445146547012e-17,
+    "CHI_distance": 8.326672684688674e-17,
+    "CHI_arithmetic_100": 7.105427357601002e-15,
+    "CHI_geometric_100": 7.105427357601002e-15,
+    "CHI_distance_100": 7.105427357601002e-15
+  },
+  "normalization_bounds": {
+    "Life_expectancy": {
+      "lower": 56.7446,
+      "upper": 83.16859756097563
+    },
+    "Inactivity": {
+      "lower": 8.2415,
+      "upper": 56.518249999999995
+    },
+    "Obesity": {
+      "lower": 4.074000000000001,
+      "upper": 46.83575
+    }
+  }
+}

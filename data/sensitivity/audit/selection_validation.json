@@ -1,0 +1,11 @@
+{
+  "pass_all": true,
+  "resolved_groups": 59,
+  "excluded_cells": 59,
+  "sampled_cache_identity_checks": 1060,
+  "source_npy_modified": false,
+  "retained_nonduplicate_buffers": 74071,
+  "actual_fit_sample_count": 146466,
+  "all_15_inputs_share_mask": true,
+  "original_sample_positions_reused": true
+}

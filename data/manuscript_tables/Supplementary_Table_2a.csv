@@ -1,0 +1,11 @@
+Scheme,Radius (km),Country ρ,Grid ρ,Grid MAE
+Shared,1,0.993,0.781,0.329
+Shared,3,0.999,0.941,0.137
+Shared,5,1.000,1.000,0.000
+Shared,7,0.999,0.965,0.096
+Shared,10,0.998,0.926,0.157
+Independent,1,0.993,0.781,0.368
+Independent,3,0.999,0.941,0.156
+Independent,5,1.000,1.000,0.000
+Independent,7,0.999,0.965,0.107
+Independent,10,0.998,0.926,0.168
